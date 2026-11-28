@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-11-27T21:53:13.700Z",
+  "scannedAt": "2026-11-28T20:49:55.472Z",
   "companies": [
     "Analysis Group",
     "Cornerstone Research",
@@ -449,18 +449,18 @@
           "source": "Workday:fticonsulting/FTIConsultingCareers",
           "origin": "seeded",
           "ok": true,
-          "count": 222
+          "count": 221
         }
       ],
       "failedSeededBoards": [],
-      "jobsSeen": 222,
+      "jobsSeen": 221,
       "relevantInternships": 4,
       "entryLevelRoles": 0,
       "rejectedByReason": {
         "outside firm scope (econ)": 69,
         "non-economics practice": 87,
         "not an internship or entry-level role": 19,
-        "non-economics function": 43
+        "non-economics function": 42
       }
     },
     {
@@ -571,15 +571,15 @@
           "source": "Workday:guidehouse/External",
           "origin": "seeded",
           "ok": true,
-          "count": 908
+          "count": 910
         }
       ],
       "failedSeededBoards": [],
-      "jobsSeen": 908,
+      "jobsSeen": 910,
       "relevantInternships": 0,
       "entryLevelRoles": 0,
       "rejectedByReason": {
-        "outside firm scope (econ)": 792,
+        "outside firm scope (econ)": 794,
         "not an internship or entry-level role": 39,
         "non-economics function": 46,
         "non-economics practice": 31
@@ -1002,15 +1002,15 @@
           "source": "Lever:stanford",
           "origin": "guessed",
           "ok": true,
-          "count": 1
+          "count": 6
         }
       ],
       "failedSeededBoards": [],
-      "jobsSeen": 1,
+      "jobsSeen": 6,
       "relevantInternships": 0,
       "entryLevelRoles": 0,
       "rejectedByReason": {
-        "not an internship or entry-level role": 1
+        "not an internship or entry-level role": 6
       }
     },
     {
@@ -1313,15 +1313,15 @@
           "source": "Pinpoint:careers.auroraer.com",
           "origin": "seeded",
           "ok": true,
-          "count": 85
+          "count": 84
         }
       ],
       "failedSeededBoards": [],
-      "jobsSeen": 85,
+      "jobsSeen": 84,
       "relevantInternships": 4,
       "entryLevelRoles": 4,
       "rejectedByReason": {
-        "not an internship or entry-level role": 68,
+        "not an internship or entry-level role": 67,
         "non-economics function": 7,
         "non-economics practice": 2
       }
@@ -2432,15 +2432,15 @@
           "source": "Greenhouse:acumen",
           "origin": "guessed",
           "ok": true,
-          "count": 9
+          "count": 8
         }
       ],
       "failedSeededBoards": [],
-      "jobsSeen": 9,
+      "jobsSeen": 8,
       "relevantInternships": 0,
       "entryLevelRoles": 0,
       "rejectedByReason": {
-        "not an internship or entry-level role": 8,
+        "not an internship or entry-level role": 7,
         "non-economics function": 1
       }
     },
@@ -2772,21 +2772,21 @@
           "source": "Oracle:ehzq/CX_1",
           "origin": "seeded",
           "ok": true,
-          "count": 165
+          "count": 164
         },
         {
           "source": "Oracle:ehzq/CX_4",
           "origin": "seeded",
           "ok": true,
-          "count": 157
+          "count": 156
         }
       ],
       "failedSeededBoards": [],
-      "jobsSeen": 322,
+      "jobsSeen": 320,
       "relevantInternships": 1,
       "entryLevelRoles": 0,
       "rejectedByReason": {
-        "outside firm scope (econ)": 248,
+        "outside firm scope (econ)": 246,
         "not an internship or entry-level role": 6,
         "non-economics practice": 37,
         "non-economics function": 30
@@ -2959,18 +2959,18 @@
           "source": "Workday:iqvia/IQVIA",
           "origin": "seeded",
           "ok": true,
-          "count": 1920
+          "count": 1923
         }
       ],
       "failedSeededBoards": [],
-      "jobsSeen": 1920,
+      "jobsSeen": 1923,
       "relevantInternships": 1,
       "entryLevelRoles": 0,
       "rejectedByReason": {
-        "outside firm scope (heor|health economics|outcomes research|market access|real world)": 1724,
-        "non-economics function": 141,
-        "not an internship or entry-level role": 43,
-        "non-economics practice": 11
+        "outside firm scope (heor|health economics|outcomes research|market access|real world)": 1727,
+        "non-economics practice": 12,
+        "non-economics function": 140,
+        "not an internship or entry-level role": 43
       }
     },
     {
@@ -3214,17 +3214,17 @@
           "source": "Workday:spgi/SPGI_Careers",
           "origin": "seeded",
           "ok": true,
-          "count": 357
+          "count": 358
         }
       ],
       "failedSeededBoards": [],
-      "jobsSeen": 357,
+      "jobsSeen": 358,
       "relevantInternships": 0,
       "entryLevelRoles": 0,
       "rejectedByReason": {
         "outside firm scope (econom)": 268,
-        "non-economics practice": 20,
-        "non-economics function": 69
+        "non-economics function": 70,
+        "non-economics practice": 20
       }
     }
   ]

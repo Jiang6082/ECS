@@ -1,6 +1,6 @@
 # Econ Consulting Internship Scan v2
 
-Scanned: 2026-11-27T21:54:56.546Z
+Scanned: 2026-11-28T20:51:51.283Z
 Firms searched: 232
 Career pages checked: 226
 Internship roles/leads retained: 102

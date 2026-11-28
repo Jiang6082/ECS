@@ -1,6 +1,6 @@
 # ECS Latest Econ Consulting Scan
 
-Last updated: 2026-11-27T21:54:56.546Z
+Last updated: 2026-11-28T20:51:51.283Z
 
 ## Summary
 
@@ -8,7 +8,7 @@ Last updated: 2026-11-27T21:54:56.546Z
 - Career pages checked: 226
 - Current internship roles: 102
 - Entry-level analyst roles: 34 ([list](econ_entry_level_roles.md))
-- New stable job URLs since previous scan: 1
+- New stable job URLs since previous scan: 3
 - No longer present since previous scan: 0
 - Firms with matching roles: 27
 - Confirmed no open postings: 8
@@ -32,9 +32,11 @@ Last updated: 2026-11-27T21:54:56.546Z
 
 _None._
 
-### Europe (1)
+### Europe (3)
 
-- **PwC (Economics / Transfer Pricing / Forensics)** - [Stage - Transfer Pricing - Roma [TAX]](https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Rome/Stage---Transfer-Pricing---Roma--TAX-_776731WD-1) - Rome
+- **Charles River Associates** - [Intern (European Competition practice)](https://job-boards.greenhouse.io/charlesriverassociates/jobs/8420886) - Paris, France
+- **Frontier Economics** - [2027 Economic Analyst Internship (Long-term) - Dublin](https://frontiereconomics.wd3.myworkdayjobs.com/Frontier_Economics_Careers/job/Dublin/XMLNAME-2027-Economic-Analyst-Intern--Long-term----Dublin_JR10246) - Dublin
+- **Frontier Economics** - [2027 Economic Internship (Short-term) - Dublin](https://frontiereconomics.wd3.myworkdayjobs.com/Frontier_Economics_Careers/job/Dublin/XMLNAME-2027-Economic-Intern--Short-term----Dublin_JR10245) - Dublin
 
 ### Asia (0)
 

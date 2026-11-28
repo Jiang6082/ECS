@@ -1,6 +1,6 @@
 # Econ Consulting Internship Scan (v1: ATS boards)
 
-Scanned: 2026-11-27T21:53:13.700Z
+Scanned: 2026-11-28T20:49:55.472Z
 Firms in universe: 232
 Firms with at least one live ATS board: 59
 Internship roles: 101

@@ -1,18 +1,38 @@
 {
-  "generatedAt": "2026-11-27T21:56:42.457Z",
-  "previousScanAt": "2026-11-26T22:15:31.878Z",
-  "currentScanAt": "2026-11-27T21:54:56.546Z",
-  "previousRows": 99,
+  "generatedAt": "2026-11-28T20:53:34.183Z",
+  "previousScanAt": "2026-11-27T21:54:56.546Z",
+  "currentScanAt": "2026-11-28T20:51:51.283Z",
+  "previousRows": 102,
   "currentRows": 102,
   "added": [
     {
-      "Company": "PwC (Economics / Transfer Pricing / Forensics)",
-      "Category": "Big 4 & Advisory Economics",
-      "Title": "Stage - Transfer Pricing - Roma [TAX]",
-      "Location": "Rome",
+      "Company": "Charles River Associates",
+      "Category": "Litigation, Antitrust & Damages",
+      "Title": "Intern (European Competition practice)",
+      "Location": "Paris, France",
       "Region": "Europe",
-      "URL": "https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Rome/Stage---Transfer-Pricing---Roma--TAX-_776731WD-1",
-      "Source": "Official ATS Workday:pwc/Global_Campus_Careers",
+      "URL": "https://job-boards.greenhouse.io/charlesriverassociates/jobs/8420886",
+      "Source": "Official ATS Greenhouse:charlesriverassociates",
+      "Status": "Confirmed official posting"
+    },
+    {
+      "Company": "Frontier Economics",
+      "Category": "Competition & Regulatory (Europe)",
+      "Title": "2027 Economic Analyst Internship (Long-term) - Dublin",
+      "Location": "Dublin",
+      "Region": "Europe",
+      "URL": "https://frontiereconomics.wd3.myworkdayjobs.com/Frontier_Economics_Careers/job/Dublin/XMLNAME-2027-Economic-Analyst-Intern--Long-term----Dublin_JR10246",
+      "Source": "Official ATS Workday:frontiereconomics/Frontier_Economics_Careers",
+      "Status": "Confirmed official posting"
+    },
+    {
+      "Company": "Frontier Economics",
+      "Category": "Competition & Regulatory (Europe)",
+      "Title": "2027 Economic Internship (Short-term) - Dublin",
+      "Location": "Dublin",
+      "Region": "Europe",
+      "URL": "https://frontiereconomics.wd3.myworkdayjobs.com/Frontier_Economics_Careers/job/Dublin/XMLNAME-2027-Economic-Intern--Short-term----Dublin_JR10245",
+      "Source": "Official ATS Workday:frontiereconomics/Frontier_Economics_Careers",
       "Status": "Confirmed official posting"
     }
   ],
