@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-11-28T20:49:55.472Z",
+  "scannedAt": "2026-11-29T21:13:50.520Z",
   "results": [
     {
       "company": "Analysis Group",
@@ -262,7 +262,7 @@
           "Location": "Paris, France",
           "URL": "https://fticonsulting.wd108.myworkdayjobs.com/CompassLexeconCareers/job/Paris-France/Intern---Competition-Practice---Paris_JR261357",
           "Source": "Official ATS Workday:fticonsulting/CompassLexeconCareers",
-          "PostedAt": "Posted 24 Days Ago",
+          "PostedAt": "Posted 25 Days Ago",
           "Notes": "timing not stated in title"
         },
         {
@@ -273,7 +273,7 @@
           "Location": "Milan, Italy",
           "URL": "https://fticonsulting.wd108.myworkdayjobs.com/CompassLexeconCareers/job/Milan-Italy/Intern---Competition-Practice---Milan_JR261355",
           "Source": "Official ATS Workday:fticonsulting/CompassLexeconCareers",
-          "PostedAt": "Posted 24 Days Ago",
+          "PostedAt": "Posted 25 Days Ago",
           "Notes": "timing not stated in title"
         },
         {
@@ -284,7 +284,7 @@
           "Location": "Madrid, Spain",
           "URL": "https://fticonsulting.wd108.myworkdayjobs.com/CompassLexeconCareers/job/Madrid-Spain/Intern---Competition-Practice---Madrid_JR261344",
           "Source": "Official ATS Workday:fticonsulting/CompassLexeconCareers",
-          "PostedAt": "Posted 24 Days Ago",
+          "PostedAt": "Posted 25 Days Ago",
           "Notes": "timing not stated in title"
         },
         {
@@ -295,7 +295,7 @@
           "Location": "London, United Kingdom",
           "URL": "https://fticonsulting.wd108.myworkdayjobs.com/CompassLexeconCareers/job/London-United-Kingdom/Summer-Intern---Competition-Practice---London_JR261342",
           "Source": "Official ATS Workday:fticonsulting/CompassLexeconCareers",
-          "PostedAt": "Posted 24 Days Ago",
+          "PostedAt": "Posted 25 Days Ago",
           "Notes": "timing: Summer"
         },
         {
@@ -306,7 +306,7 @@
           "Location": "Dusseldorf, Germany",
           "URL": "https://fticonsulting.wd108.myworkdayjobs.com/CompassLexeconCareers/job/Dusseldorf-Germany/Intern---Competition-Practice---Dsseldorf_JR261312",
           "Source": "Official ATS Workday:fticonsulting/CompassLexeconCareers",
-          "PostedAt": "Posted 24 Days Ago",
+          "PostedAt": "Posted 25 Days Ago",
           "Notes": "timing not stated in title"
         },
         {
@@ -317,7 +317,7 @@
           "Location": "Brussels, Belgium",
           "URL": "https://fticonsulting.wd108.myworkdayjobs.com/CompassLexeconCareers/job/Brussels-Belgium/Intern---Competition-Practice---Brussels_JR261310",
           "Source": "Official ATS Workday:fticonsulting/CompassLexeconCareers",
-          "PostedAt": "Posted 24 Days Ago",
+          "PostedAt": "Posted 25 Days Ago",
           "Notes": "timing not stated in title"
         },
         {
@@ -328,7 +328,7 @@
           "Location": "Berlin, Germany",
           "URL": "https://fticonsulting.wd108.myworkdayjobs.com/CompassLexeconCareers/job/Berlin-Germany/Intern---Competition-Practice---Berlin_JR261308",
           "Source": "Official ATS Workday:fticonsulting/CompassLexeconCareers",
-          "PostedAt": "Posted 24 Days Ago",
+          "PostedAt": "Posted 25 Days Ago",
           "Notes": "timing not stated in title"
         },
         {
@@ -764,7 +764,7 @@
           "Location": "2 Locations",
           "URL": "https://thinkbrg.wd5.myworkdayjobs.com/BRG_External_Career_Site/job/Washington-DC/Economist-Intern--2027_JR101164",
           "Source": "Official ATS Workday:thinkbrg/BRG_External_Career_Site",
-          "PostedAt": "Posted 17 Days Ago",
+          "PostedAt": "Posted 18 Days Ago",
           "Notes": "timing: 2027"
         },
         {
@@ -775,7 +775,7 @@
           "Location": "Johannesburg, SA",
           "URL": "https://thinkbrg.wd5.myworkdayjobs.com/BRG_External_Career_Site/job/Johannesburg-SA/Intern---Competition-Economics_JR101244",
           "Source": "Official ATS Workday:thinkbrg/BRG_External_Career_Site",
-          "PostedAt": "Posted 24 Days Ago",
+          "PostedAt": "Posted 25 Days Ago",
           "Notes": "timing not stated in title"
         },
         {
@@ -786,7 +786,7 @@
           "Location": "Remote - USA",
           "URL": "https://thinkbrg.wd5.myworkdayjobs.com/BRG_External_Career_Site/job/Remote---USA/Analyst--Product-Success_JR101217-1",
           "Source": "Official ATS Workday:thinkbrg/BRG_External_Career_Site",
-          "PostedAt": "Posted 25 Days Ago",
+          "PostedAt": "Posted 26 Days Ago",
           "Notes": "timing not stated in title"
         },
         {
@@ -843,15 +843,15 @@
           "source": "Workday:fticonsulting/FTIConsultingCareers",
           "origin": "seeded",
           "ok": true,
-          "count": 221
+          "count": 218
         }
       ],
-      "jobsSeen": 221,
+      "jobsSeen": 218,
       "rejected": {
-        "outside firm scope (econ)": 69,
-        "non-economics practice": 87,
+        "outside firm scope (econ)": 68,
+        "non-economics practice": 86,
         "not an internship or entry-level role": 19,
-        "non-economics function": 42
+        "non-economics function": 41
       },
       "matches": [
         {
@@ -862,7 +862,7 @@
           "Location": "Paris, France",
           "URL": "https://fticonsulting.wd108.myworkdayjobs.com/FTIConsultingCareers/job/Paris-France/ET-2027--Intern--Economic---Financial-Consulting_JR261872",
           "Source": "Official ATS Workday:fticonsulting/FTIConsultingCareers",
-          "PostedAt": "Posted 9 Days Ago",
+          "PostedAt": "Posted 10 Days Ago",
           "Notes": "timing: 2027"
         },
         {
@@ -873,7 +873,7 @@
           "Location": "Madrid, Spain",
           "URL": "https://fticonsulting.wd108.myworkdayjobs.com/FTIConsultingCareers/job/Madrid-Spain/Intern--Economic---Financial-Consulting_JR260682",
           "Source": "Official ATS Workday:fticonsulting/FTIConsultingCareers",
-          "PostedAt": "Posted 11 Days Ago",
+          "PostedAt": "Posted 12 Days Ago",
           "Notes": "timing not stated in title"
         },
         {
@@ -1209,14 +1209,14 @@
           "source": "Workday:guidehouse/External",
           "origin": "seeded",
           "ok": true,
-          "count": 910
+          "count": 877
         }
       ],
-      "jobsSeen": 910,
+      "jobsSeen": 877,
       "rejected": {
-        "outside firm scope (econ)": 794,
+        "outside firm scope (econ)": 762,
         "not an internship or entry-level role": 39,
-        "non-economics function": 46,
+        "non-economics function": 45,
         "non-economics practice": 31
       },
       "matches": []
@@ -1710,12 +1710,12 @@
           "source": "Lever:stanford",
           "origin": "guessed",
           "ok": true,
-          "count": 6
+          "count": 7
         }
       ],
-      "jobsSeen": 6,
+      "jobsSeen": 7,
       "rejected": {
-        "not an internship or entry-level role": 6
+        "not an internship or entry-level role": 7
       },
       "matches": []
     },
@@ -1893,7 +1893,7 @@
           "Location": "London",
           "URL": "https://frontiereconomics.wd3.myworkdayjobs.com/Frontier_Economics_Careers/job/London/XMLNAME-2027-Graduate-Economic-Analyst---London_JR10236",
           "Source": "Official ATS Workday:frontiereconomics/Frontier_Economics_Careers",
-          "PostedAt": "Posted Yesterday",
+          "PostedAt": "Posted 2 Days Ago",
           "Notes": "timing: 2027"
         },
         {
@@ -1904,7 +1904,7 @@
           "Location": "Dublin",
           "URL": "https://frontiereconomics.wd3.myworkdayjobs.com/Frontier_Economics_Careers/job/Dublin/XMLNAME-2027-Economic-Intern--Short-term----Dublin_JR10245",
           "Source": "Official ATS Workday:frontiereconomics/Frontier_Economics_Careers",
-          "PostedAt": "Posted Yesterday",
+          "PostedAt": "Posted 2 Days Ago",
           "Notes": "timing: 2027"
         },
         {
@@ -1915,7 +1915,7 @@
           "Location": "Dublin",
           "URL": "https://frontiereconomics.wd3.myworkdayjobs.com/Frontier_Economics_Careers/job/Dublin/XMLNAME-2027-Economic-Analyst-Intern--Long-term----Dublin_JR10246",
           "Source": "Official ATS Workday:frontiereconomics/Frontier_Economics_Careers",
-          "PostedAt": "Posted Yesterday",
+          "PostedAt": "Posted 2 Days Ago",
           "Notes": "timing: 2027"
         }
       ]
@@ -2763,13 +2763,13 @@
           "source": "Oracle:egpy/JoinAbt",
           "origin": "seeded",
           "ok": true,
-          "count": 16
+          "count": 11
         }
       ],
-      "jobsSeen": 16,
+      "jobsSeen": 11,
       "rejected": {
-        "outside firm scope (econ)": 14,
-        "non-economics function": 2
+        "outside firm scope (econ)": 10,
+        "non-economics function": 1
       },
       "matches": []
     },
@@ -2781,12 +2781,12 @@
           "source": "Workday:icf/ICFExternal_Career_Site",
           "origin": "seeded",
           "ok": true,
-          "count": 344
+          "count": 345
         }
       ],
-      "jobsSeen": 344,
+      "jobsSeen": 345,
       "rejected": {
-        "outside firm scope (econ)": 281,
+        "outside firm scope (econ)": 282,
         "not an internship or entry-level role": 23,
         "non-economics function": 27,
         "non-economics practice": 11
@@ -2800,7 +2800,7 @@
           "Location": "2 Locations",
           "URL": "https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/New-Delhi-India/Energy-Market-Intern_R2603883",
           "Source": "Official ATS Workday:icf/ICFExternal_Career_Site",
-          "PostedAt": "Posted 10 Days Ago",
+          "PostedAt": "Posted 11 Days Ago",
           "Notes": "timing not stated in title"
         },
         {
@@ -2895,12 +2895,12 @@
           "source": "Greenhouse:americaninstitutesforresearch",
           "origin": "guessed",
           "ok": true,
-          "count": 10
+          "count": 9
         }
       ],
-      "jobsSeen": 10,
+      "jobsSeen": 9,
       "rejected": {
-        "not an internship or entry-level role": 6,
+        "not an internship or entry-level role": 5,
         "outside firm scope (econ)": 4
       },
       "matches": []
@@ -3486,12 +3486,12 @@
           "source": "Workday:pwc/Global_Campus_Careers",
           "origin": "seeded",
           "ok": true,
-          "count": 1201
+          "count": 1200
         }
       ],
-      "jobsSeen": 1216,
+      "jobsSeen": 1215,
       "rejected": {
-        "outside firm scope (transfer pricing|econom|forensics? consulting|investigations|disputes)": 940,
+        "outside firm scope (transfer pricing|econom|forensics? consulting|investigations|disputes)": 939,
         "non-economics practice": 167,
         "PhD/MBA/JD-only": 1,
         "non-economics function": 56,
@@ -3508,7 +3508,7 @@
           "Location": "Rome",
           "URL": "https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Rome/Stage---Transfer-Pricing---Roma--TAX-_776731WD-1",
           "Source": "Official ATS Workday:pwc/Global_Campus_Careers",
-          "PostedAt": "Posted 2 Days Ago",
+          "PostedAt": "Posted 3 Days Ago",
           "Notes": "timing not stated in title"
         },
         {
@@ -3519,7 +3519,7 @@
           "Location": "Milan",
           "URL": "https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Milan/Stage---International-Tax---Transfer-Pricing---Milano--TAX-_774911WD",
           "Source": "Official ATS Workday:pwc/Global_Campus_Careers",
-          "PostedAt": "Posted 10 Days Ago",
+          "PostedAt": "Posted 11 Days Ago",
           "Notes": "timing not stated in title"
         },
         {
@@ -3530,7 +3530,7 @@
           "Location": "Milan",
           "URL": "https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Milan/Capital-Projects---Economics----ambito-Infrastrutture--Trasporti-e-Logistica---Intern----Milano--ADV-_765299WD",
           "Source": "Official ATS Workday:pwc/Global_Campus_Careers",
-          "PostedAt": "Posted 10 Days Ago",
+          "PostedAt": "Posted 11 Days Ago",
           "Notes": "timing not stated in title"
         },
         {
@@ -3541,7 +3541,7 @@
           "Location": "Brescia",
           "URL": "https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Brescia/Stage---International-Tax---Transfer-Pricing---Brescia--TAX-_773805WD",
           "Source": "Official ATS Workday:pwc/Global_Campus_Careers",
-          "PostedAt": "Posted 16 Days Ago",
+          "PostedAt": "Posted 17 Days Ago",
           "Notes": "timing not stated in title"
         },
         {
@@ -3552,7 +3552,7 @@
           "Location": "Rome",
           "URL": "https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Rome/Capital-Projects---Economics-Intern---ambito-Infrastrutture--Trasporti-e-Logistica---Roma_721760WD-3",
           "Source": "Official ATS Workday:pwc/Global_Campus_Careers",
-          "PostedAt": "Posted 25 Days Ago",
+          "PostedAt": "Posted 26 Days Ago",
           "Notes": "timing not stated in title"
         },
         {
@@ -3621,7 +3621,7 @@
           "source": "Oracle:ehzq/CX_1",
           "origin": "seeded",
           "ok": true,
-          "count": 164
+          "count": 163
         },
         {
           "source": "Oracle:ehzq/CX_4",
@@ -3630,26 +3630,14 @@
           "count": 156
         }
       ],
-      "jobsSeen": 320,
+      "jobsSeen": 319,
       "rejected": {
         "outside firm scope (econ)": 246,
         "not an internship or entry-level role": 6,
         "non-economics practice": 37,
         "non-economics function": 30
       },
-      "matches": [
-        {
-          "Company": "Grant Thornton (Transfer Pricing / Economics)",
-          "Category": "Transfer Pricing & Valuation",
-          "Track": "Internship",
-          "Title": "Transfer Pricing Intern - Summer 2027",
-          "Location": "New York, NY, United States",
-          "URL": "https://ehzq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/115709",
-          "Source": "Official ATS Oracle:ehzq/CX_1",
-          "PostedAt": "2026-11-12",
-          "Notes": "timing: Summer 2027"
-        }
-      ]
+      "matches": []
     },
     {
       "company": "BDO (Transfer Pricing)",
@@ -3893,13 +3881,13 @@
           "source": "Workday:iqvia/IQVIA",
           "origin": "seeded",
           "ok": true,
-          "count": 1923
+          "count": 1916
         }
       ],
-      "jobsSeen": 1923,
+      "jobsSeen": 1916,
       "rejected": {
-        "outside firm scope (heor|health economics|outcomes research|market access|real world)": 1727,
-        "non-economics practice": 12,
+        "outside firm scope (heor|health economics|outcomes research|market access|real world)": 1719,
+        "non-economics practice": 13,
         "non-economics function": 140,
         "not an internship or entry-level role": 43
       },
@@ -3999,12 +3987,12 @@
           "source": "Workday:trinitylifesciences/Trinity",
           "origin": "seeded",
           "ok": true,
-          "count": 63
+          "count": 62
         }
       ],
-      "jobsSeen": 63,
+      "jobsSeen": 62,
       "rejected": {
-        "outside firm scope (\\bvap\\b|value|access|pricing|heor|outcomes|evidence|health economics)": 30,
+        "outside firm scope (\\bvap\\b|value|access|pricing|heor|outcomes|evidence|health economics)": 29,
         "non-economics practice": 13,
         "not an internship or entry-level role": 15,
         "non-economics function": 4
@@ -4159,16 +4147,29 @@
           "source": "Workday:spgi/SPGI_Careers",
           "origin": "seeded",
           "ok": true,
-          "count": 358
+          "count": 359
         }
       ],
-      "jobsSeen": 358,
+      "jobsSeen": 359,
       "rejected": {
-        "outside firm scope (econom)": 268,
-        "non-economics function": 70,
-        "non-economics practice": 20
+        "outside firm scope (econom)": 267,
+        "non-economics function": 71,
+        "not an internship or entry-level role": 1,
+        "non-economics practice": 19
       },
-      "matches": []
+      "matches": [
+        {
+          "Company": "S&P Global (Economics)",
+          "Category": "Macro & Economic Research",
+          "Track": "Entry-level",
+          "Title": "Modeling Analyst- Assistant Economist",
+          "Location": "Mexico City, MX",
+          "URL": "https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/Mexico-City-MX/Modeling-Analyst--Assistant-Economist_332926-1",
+          "Source": "Official ATS Workday:spgi/SPGI_Careers",
+          "PostedAt": "Posted Today",
+          "Notes": "timing not stated in title"
+        }
+      ]
     }
   ]
 }

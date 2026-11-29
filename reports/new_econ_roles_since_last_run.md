@@ -1,10 +1,10 @@
 # New Econ Consulting Roles Since Last Run
 
-Previous scan: 2026-11-27T21:54:56.546Z
-Current scan: 2026-11-28T20:51:51.283Z
+Previous scan: 2026-11-28T20:51:51.283Z
+Current scan: 2026-11-29T21:15:20.713Z
 Previous rows: 102
-Current rows: 102
-New stable job URLs: 3
+Current rows: 101
+New stable job URLs: 0
 No longer present: 0
 
 ## New Roles By Region
@@ -13,11 +13,9 @@ No longer present: 0
 
 _None._
 
-### Europe (3)
+### Europe (0)
 
-- **Charles River Associates** - [Intern (European Competition practice)](https://job-boards.greenhouse.io/charlesriverassociates/jobs/8420886) - Paris, France - Confirmed official posting (Official ATS Greenhouse:charlesriverassociates)
-- **Frontier Economics** - [2027 Economic Analyst Internship (Long-term) - Dublin](https://frontiereconomics.wd3.myworkdayjobs.com/Frontier_Economics_Careers/job/Dublin/XMLNAME-2027-Economic-Analyst-Intern--Long-term----Dublin_JR10246) - Dublin - Confirmed official posting (Official ATS Workday:frontiereconomics/Frontier_Economics_Careers)
-- **Frontier Economics** - [2027 Economic Internship (Short-term) - Dublin](https://frontiereconomics.wd3.myworkdayjobs.com/Frontier_Economics_Careers/job/Dublin/XMLNAME-2027-Economic-Intern--Short-term----Dublin_JR10245) - Dublin - Confirmed official posting (Official ATS Workday:frontiereconomics/Frontier_Economics_Careers)
+_None._
 
 ### Asia (0)
 

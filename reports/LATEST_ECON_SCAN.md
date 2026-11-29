@@ -1,18 +1,18 @@
 # ECS Latest Econ Consulting Scan
 
-Last updated: 2026-11-28T20:51:51.283Z
+Last updated: 2026-11-29T21:15:20.713Z
 
 ## Summary
 
 - Firms searched: 232
 - Career pages checked: 226
-- Current internship roles: 102
-- Entry-level analyst roles: 34 ([list](econ_entry_level_roles.md))
-- New stable job URLs since previous scan: 3
+- Current internship roles: 101
+- Entry-level analyst roles: 35 ([list](econ_entry_level_roles.md))
+- New stable job URLs since previous scan: 0
 - No longer present since previous scan: 0
-- Firms with matching roles: 27
+- Firms with matching roles: 26
 - Confirmed no open postings: 8
-- Openings but no matching role: 27
+- Openings but no matching role: 28
 - Could not fully verify: 170
 
 ## Internships By Practice Area
@@ -20,8 +20,8 @@ Last updated: 2026-11-28T20:51:51.283Z
 - Litigation, Antitrust & Damages: 68
 - Policy & Research Economics: 7
 - Big 4 & Advisory Economics: 7
-- Transfer Pricing & Valuation: 6
 - Energy & Environmental Economics: 5
+- Transfer Pricing & Valuation: 5
 - Competition & Regulatory (Europe): 5
 - Health Economics & HEOR: 3
 - Macro & Economic Research: 1
@@ -32,11 +32,9 @@ Last updated: 2026-11-28T20:51:51.283Z
 
 _None._
 
-### Europe (3)
+### Europe (0)
 
-- **Charles River Associates** - [Intern (European Competition practice)](https://job-boards.greenhouse.io/charlesriverassociates/jobs/8420886) - Paris, France
-- **Frontier Economics** - [2027 Economic Analyst Internship (Long-term) - Dublin](https://frontiereconomics.wd3.myworkdayjobs.com/Frontier_Economics_Careers/job/Dublin/XMLNAME-2027-Economic-Analyst-Intern--Long-term----Dublin_JR10246) - Dublin
-- **Frontier Economics** - [2027 Economic Internship (Short-term) - Dublin](https://frontiereconomics.wd3.myworkdayjobs.com/Frontier_Economics_Careers/job/Dublin/XMLNAME-2027-Economic-Intern--Short-term----Dublin_JR10245) - Dublin
+_None._
 
 ### Asia (0)
 

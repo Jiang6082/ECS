@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-11-28T20:53:34.147Z",
-  "scanStartedAt": "2026-11-28T20:51:51.283Z",
+  "generatedAt": "2026-11-29T21:17:12.241Z",
+  "scanStartedAt": "2026-11-29T21:15:20.713Z",
   "sourceRosterEntries": 232,
   "canonicalCompanies": 232,
   "counts": {
-    "matching-role-found": 27,
+    "matching-role-found": 26,
     "confirmed-no-open-postings": 8,
-    "confirmed-openings-no-matching-role": 27,
+    "confirmed-openings-no-matching-role": 28,
     "could-not-fully-verify": 170
   },
   "companies": [
@@ -1012,7 +1012,7 @@
       "careerPages": [
         "https://frontier.edu/"
       ],
-      "livePages": 0,
+      "livePages": 1,
       "attemptedPages": 1,
       "jobsSeen": 0,
       "relevantRoles": 0
@@ -1218,7 +1218,7 @@
       "careerPages": [
         "https://www.wik.org/ueber-uns/karriere"
       ],
-      "livePages": 1,
+      "livePages": 0,
       "attemptedPages": 1,
       "jobsSeen": 0,
       "relevantRoles": 0
@@ -2288,7 +2288,7 @@
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 10,
+      "jobsSeen": 9,
       "relevantRoles": 0
     },
     {
@@ -2912,7 +2912,7 @@
         "Grant Thornton (Transfer Pricing / Economics)"
       ],
       "category": "Transfer Pricing & Valuation",
-      "status": "matching-role-found",
+      "status": "confirmed-openings-no-matching-role",
       "careerPages": [
         "https://www.grants.gov/",
         "https://grantable.co/grants"
@@ -3237,7 +3237,7 @@
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 46,
+      "jobsSeen": 48,
       "relevantRoles": 0
     },
     {
@@ -3252,7 +3252,7 @@
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 1021,
+      "jobsSeen": 1006,
       "relevantRoles": 0
     },
     {
