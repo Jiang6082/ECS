@@ -1,11 +1,15 @@
 # Closed / Removed Roles History
 
-Total closures recorded: 95
-Last updated: 2026-11-29T21:15:20.713Z
+Total closures recorded: 96
+Last updated: 2026-11-30T10:42:24.627Z
 
 Each role below was present in an earlier scan and absent in a later one. "Detected closed" is the first scan that no longer saw the posting; it actually came down sometime between the previous scan and that one. Roles later seen open again are annotated as reopened.
 
 ## Closures By Date Detected
+
+### 2026-11-30 (1)
+
+- **Grant Thornton (Transfer Pricing / Economics)** - [Transfer Pricing Intern - Summer 2027](https://ehzq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/115709) - New York, NY, United States
 
 ### 2026-11-26 (1)
 

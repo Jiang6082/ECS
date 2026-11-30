@@ -1,15 +1,15 @@
 # ECS Latest Econ Consulting Scan
 
-Last updated: 2026-11-29T21:15:20.713Z
+Last updated: 2026-11-30T10:42:24.627Z
 
 ## Summary
 
 - Firms searched: 232
 - Career pages checked: 226
-- Current internship roles: 101
+- Current internship roles: 100
 - Entry-level analyst roles: 35 ([list](econ_entry_level_roles.md))
 - New stable job URLs since previous scan: 0
-- No longer present since previous scan: 0
+- No longer present since previous scan: 1
 - Firms with matching roles: 26
 - Confirmed no open postings: 8
 - Openings but no matching role: 28
@@ -21,8 +21,8 @@ Last updated: 2026-11-29T21:15:20.713Z
 - Policy & Research Economics: 7
 - Big 4 & Advisory Economics: 7
 - Energy & Environmental Economics: 5
-- Transfer Pricing & Valuation: 5
 - Competition & Regulatory (Europe): 5
+- Transfer Pricing & Valuation: 4
 - Health Economics & HEOR: 3
 - Macro & Economic Research: 1
 
@@ -66,7 +66,7 @@ _None._
 
 ## No Longer Present
 
-_None._
+- **Grant Thornton (Transfer Pricing / Economics)** - [Transfer Pricing Intern - Summer 2027](https://ehzq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/115709) - New York, NY, United States
 
 ## Full Reports
 

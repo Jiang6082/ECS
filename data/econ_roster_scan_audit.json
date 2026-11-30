@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-29T21:17:12.241Z",
-  "scanStartedAt": "2026-11-29T21:15:20.713Z",
+  "generatedAt": "2026-11-30T10:44:09.497Z",
+  "scanStartedAt": "2026-11-30T10:42:24.627Z",
   "sourceRosterEntries": 232,
   "canonicalCompanies": 232,
   "counts": {
@@ -1012,7 +1012,7 @@
       "careerPages": [
         "https://frontier.edu/"
       ],
-      "livePages": 1,
+      "livePages": 0,
       "attemptedPages": 1,
       "jobsSeen": 0,
       "relevantRoles": 0
@@ -1147,7 +1147,7 @@
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 84,
+      "jobsSeen": 81,
       "relevantRoles": 8
     },
     {
@@ -1218,7 +1218,7 @@
       "careerPages": [
         "https://www.wik.org/ueber-uns/karriere"
       ],
-      "livePages": 0,
+      "livePages": 1,
       "attemptedPages": 1,
       "jobsSeen": 0,
       "relevantRoles": 0
@@ -1309,7 +1309,7 @@
       "careerPages": [
         "https://www.learlab.com/careers/vacancies/"
       ],
-      "livePages": 1,
+      "livePages": 0,
       "attemptedPages": 1,
       "jobsSeen": 0,
       "relevantRoles": 0
@@ -1504,7 +1504,7 @@
         "https://www.baringa.com/en/careers/experienced/",
         "https://job-boards.greenhouse.io/baringa"
       ],
-      "livePages": 3,
+      "livePages": 2,
       "attemptedPages": 3,
       "jobsSeen": 102,
       "relevantRoles": 0
@@ -2305,7 +2305,7 @@
       ],
       "livePages": 3,
       "attemptedPages": 3,
-      "jobsSeen": 5,
+      "jobsSeen": 6,
       "relevantRoles": 0
     },
     {
@@ -2719,7 +2719,7 @@
       "careerPages": [
         "https://www.scottmadden.com/careers/"
       ],
-      "livePages": 0,
+      "livePages": 1,
       "attemptedPages": 1,
       "jobsSeen": 0,
       "relevantRoles": 0
@@ -2934,8 +2934,8 @@
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 620,
-      "relevantRoles": 4
+      "jobsSeen": 617,
+      "relevantRoles": 3
     },
     {
       "company": "RSM (Transfer Pricing)",
@@ -3160,7 +3160,7 @@
       "careerPages": [
         "https://jobs.lever.co/avalerehealth"
       ],
-      "livePages": 1,
+      "livePages": 0,
       "attemptedPages": 1,
       "jobsSeen": 0,
       "relevantRoles": 0
@@ -3237,7 +3237,7 @@
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 48,
+      "jobsSeen": 47,
       "relevantRoles": 0
     },
     {
@@ -3252,7 +3252,7 @@
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 1006,
+      "jobsSeen": 992,
       "relevantRoles": 0
     },
     {

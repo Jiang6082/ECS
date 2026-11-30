@@ -1,11 +1,11 @@
 # New Econ Consulting Roles Since Last Run
 
-Previous scan: 2026-11-28T20:51:51.283Z
-Current scan: 2026-11-29T21:15:20.713Z
-Previous rows: 102
-Current rows: 101
+Previous scan: 2026-11-29T21:15:20.713Z
+Current scan: 2026-11-30T10:42:24.627Z
+Previous rows: 101
+Current rows: 100
 New stable job URLs: 0
-No longer present: 0
+No longer present: 1
 
 ## New Roles By Region
 
@@ -47,4 +47,4 @@ _None._
 
 ## No Longer Present
 
-_None._
+- **Grant Thornton (Transfer Pricing / Economics)** - [Transfer Pricing Intern - Summer 2027](https://ehzq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/115709)
