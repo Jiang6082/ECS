@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-11-30T10:44:09.497Z",
-  "scanStartedAt": "2026-11-30T10:42:24.627Z",
+  "generatedAt": "2026-12-01T03:47:00.294Z",
+  "scanStartedAt": "2026-12-01T03:45:18.763Z",
   "sourceRosterEntries": 232,
   "canonicalCompanies": 232,
   "counts": {
@@ -296,7 +296,7 @@
       ],
       "livePages": 3,
       "attemptedPages": 3,
-      "jobsSeen": 40,
+      "jobsSeen": 38,
       "relevantRoles": 0
     },
     {
@@ -951,7 +951,7 @@
       "careerPages": [
         "https://my.batestech.edu/"
       ],
-      "livePages": 0,
+      "livePages": 1,
       "attemptedPages": 1,
       "jobsSeen": 0,
       "relevantRoles": 0
@@ -966,7 +966,7 @@
       "careerPages": [
         "https://alvarezguitars.com/"
       ],
-      "livePages": 0,
+      "livePages": 1,
       "attemptedPages": 1,
       "jobsSeen": 0,
       "relevantRoles": 0
@@ -1012,7 +1012,7 @@
       "careerPages": [
         "https://frontier.edu/"
       ],
-      "livePages": 0,
+      "livePages": 1,
       "attemptedPages": 1,
       "jobsSeen": 0,
       "relevantRoles": 0
@@ -1309,7 +1309,7 @@
       "careerPages": [
         "https://www.learlab.com/careers/vacancies/"
       ],
-      "livePages": 0,
+      "livePages": 1,
       "attemptedPages": 1,
       "jobsSeen": 0,
       "relevantRoles": 0
@@ -1352,7 +1352,7 @@
       "careerPages": [
         "https://www.dotecon.com/careers"
       ],
-      "livePages": 1,
+      "livePages": 0,
       "attemptedPages": 1,
       "jobsSeen": 0,
       "relevantRoles": 0
@@ -1410,7 +1410,7 @@
       "careerPages": [
         "https://volterrakirkland.com/"
       ],
-      "livePages": 0,
+      "livePages": 1,
       "attemptedPages": 1,
       "jobsSeen": 0,
       "relevantRoles": 0
@@ -1487,9 +1487,9 @@
         "https://www.analysysmason.com/careers/your-career-journey/",
         "https://careers.smartrecruiters.com/AnalysysMason1"
       ],
-      "livePages": 1,
+      "livePages": 3,
       "attemptedPages": 3,
-      "jobsSeen": 40,
+      "jobsSeen": 44,
       "relevantRoles": 0
     },
     {
@@ -1504,7 +1504,7 @@
         "https://www.baringa.com/en/careers/experienced/",
         "https://job-boards.greenhouse.io/baringa"
       ],
-      "livePages": 2,
+      "livePages": 3,
       "attemptedPages": 3,
       "jobsSeen": 102,
       "relevantRoles": 0
@@ -1553,7 +1553,7 @@
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 26,
+      "jobsSeen": 27,
       "relevantRoles": 0
     },
     {
@@ -1767,7 +1767,7 @@
       "careerPages": [
         "https://asktheref.org/"
       ],
-      "livePages": 0,
+      "livePages": 1,
       "attemptedPages": 1,
       "jobsSeen": 0,
       "relevantRoles": 0
@@ -2530,7 +2530,7 @@
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 8,
+      "jobsSeen": 9,
       "relevantRoles": 0
     },
     {
@@ -2934,7 +2934,7 @@
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 617,
+      "jobsSeen": 632,
       "relevantRoles": 3
     },
     {
@@ -2949,7 +2949,7 @@
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 639,
+      "jobsSeen": 626,
       "relevantRoles": 0
     },
     {
@@ -3160,7 +3160,7 @@
       "careerPages": [
         "https://jobs.lever.co/avalerehealth"
       ],
-      "livePages": 0,
+      "livePages": 1,
       "attemptedPages": 1,
       "jobsSeen": 0,
       "relevantRoles": 0
@@ -3237,7 +3237,7 @@
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 47,
+      "jobsSeen": 48,
       "relevantRoles": 0
     },
     {
@@ -3252,7 +3252,7 @@
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 992,
+      "jobsSeen": 1001,
       "relevantRoles": 0
     },
     {

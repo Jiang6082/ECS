@@ -1,13 +1,13 @@
 # ECS Latest Econ Consulting Scan
 
-Last updated: 2026-11-30T10:42:24.627Z
+Last updated: 2026-12-01T03:45:18.763Z
 
 ## Summary
 
 - Firms searched: 232
 - Career pages checked: 226
-- Current internship roles: 100
-- Entry-level analyst roles: 35 ([list](econ_entry_level_roles.md))
+- Current internship roles: 105
+- Entry-level analyst roles: 36 ([list](econ_entry_level_roles.md))
 - New stable job URLs since previous scan: 0
 - No longer present since previous scan: 1
 - Firms with matching roles: 26
@@ -18,10 +18,10 @@ Last updated: 2026-11-30T10:42:24.627Z
 ## Internships By Practice Area
 
 - Litigation, Antitrust & Damages: 68
+- Competition & Regulatory (Europe): 10
 - Policy & Research Economics: 7
 - Big 4 & Advisory Economics: 7
 - Energy & Environmental Economics: 5
-- Competition & Regulatory (Europe): 5
 - Transfer Pricing & Valuation: 4
 - Health Economics & HEOR: 3
 - Macro & Economic Research: 1
@@ -66,7 +66,7 @@ _None._
 
 ## No Longer Present
 
-- **Grant Thornton (Transfer Pricing / Economics)** - [Transfer Pricing Intern - Summer 2027](https://ehzq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/115709) - New York, NY, United States
+- **BDO (Transfer Pricing)** - [Tax Intern, Transfer Pricing - Summer 2027 (Atlanta)](https://ebqb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BDOEntryLevelCareers/job/11775) - Atlanta, GA, United States
 
 ## Full Reports
 

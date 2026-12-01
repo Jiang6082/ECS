@@ -1,5 +1,16 @@
 [
   {
+    "Company": "BDO (Transfer Pricing)",
+    "Title": "Tax Intern, Transfer Pricing - Summer 2027 (Atlanta)",
+    "Location": "Atlanta, GA, United States",
+    "Region": "North America",
+    "URL": "https://ebqb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BDOEntryLevelCareers/job/11775",
+    "Source": "Official ATS Oracle:ebqb/BDOEntryLevelCareers",
+    "Status": "Confirmed official posting",
+    "lastSeenOpenAt": "2026-11-30T10:42:24.627Z",
+    "detectedClosedAt": "2026-12-01T03:45:18.763Z"
+  },
+  {
     "Company": "Grant Thornton (Transfer Pricing / Economics)",
     "Title": "Transfer Pricing Intern - Summer 2027",
     "Location": "New York, NY, United States",
@@ -140,7 +151,8 @@
     "Source": "Career page Greenhouse:secretariatadvisorsllc",
     "Status": "Confirmed official posting",
     "lastSeenOpenAt": "2026-11-17T21:41:09.230Z",
-    "detectedClosedAt": "2026-11-18T21:19:30.742Z"
+    "detectedClosedAt": "2026-11-18T21:19:30.742Z",
+    "reopenedAt": "2026-12-01T03:45:18.763Z"
   },
   {
     "Company": "Secretariat",
