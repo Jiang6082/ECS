@@ -1,9 +1,9 @@
 # New Econ Consulting Roles Since Last Run
 
-Previous scan: 2026-11-30T10:42:24.627Z
-Current scan: 2026-12-01T03:45:18.763Z
-Previous rows: 100
-Current rows: 105
+Previous scan: 2026-12-01T03:45:18.763Z
+Current scan: 2026-12-02T11:42:39.863Z
+Previous rows: 105
+Current rows: 59
 New stable job URLs: 0
 No longer present: 1
 
@@ -47,4 +47,4 @@ _None._
 
 ## No Longer Present
 
-- **BDO (Transfer Pricing)** - [Tax Intern, Transfer Pricing - Summer 2027 (Atlanta)](https://ebqb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BDOEntryLevelCareers/job/11775)
+- **Ankura** - [University Intern, Disputes & Economics - Financial Services Advisory](https://ankura.wd5.myworkdayjobs.com/Ankura/job/Washington-DC/University-Intern--Disputes---Economics---Financial-Services-Advisory_R104991)

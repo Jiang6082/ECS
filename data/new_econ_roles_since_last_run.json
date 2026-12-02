@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-01T03:47:00.334Z",
-  "previousScanAt": "2026-11-30T10:42:24.627Z",
-  "currentScanAt": "2026-12-01T03:45:18.763Z",
-  "previousRows": 100,
-  "currentRows": 105,
+  "generatedAt": "2026-12-02T11:43:43.788Z",
+  "previousScanAt": "2026-12-01T03:45:18.763Z",
+  "currentScanAt": "2026-12-02T11:42:39.863Z",
+  "previousRows": 105,
+  "currentRows": 59,
   "added": [],
   "removed": [
     {
-      "Company": "BDO (Transfer Pricing)",
-      "Category": "Transfer Pricing & Valuation",
-      "Title": "Tax Intern, Transfer Pricing - Summer 2027 (Atlanta)",
-      "Location": "Atlanta, GA, United States",
+      "Company": "Ankura",
+      "Category": "Litigation, Antitrust & Damages",
+      "Title": "University Intern, Disputes & Economics - Financial Services Advisory",
+      "Location": "Washington D.C.",
       "Region": "North America",
-      "URL": "https://ebqb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BDOEntryLevelCareers/job/11775",
-      "Source": "Official ATS Oracle:ebqb/BDOEntryLevelCareers",
+      "URL": "https://ankura.wd5.myworkdayjobs.com/Ankura/job/Washington-DC/University-Intern--Disputes---Economics---Financial-Services-Advisory_R104991",
+      "Source": "Official ATS Workday:ankura/Ankura",
       "Status": "Confirmed official posting"
     }
   ]

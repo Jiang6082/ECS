@@ -1,5 +1,16 @@
 [
   {
+    "Company": "Ankura",
+    "Title": "University Intern, Disputes & Economics - Financial Services Advisory",
+    "Location": "Washington D.C.",
+    "Region": "North America",
+    "URL": "https://ankura.wd5.myworkdayjobs.com/Ankura/job/Washington-DC/University-Intern--Disputes---Economics---Financial-Services-Advisory_R104991",
+    "Source": "Official ATS Workday:ankura/Ankura",
+    "Status": "Confirmed official posting",
+    "lastSeenOpenAt": "2026-12-01T03:45:18.763Z",
+    "detectedClosedAt": "2026-12-02T11:42:39.863Z"
+  },
+  {
     "Company": "BDO (Transfer Pricing)",
     "Title": "Tax Intern, Transfer Pricing - Summer 2027 (Atlanta)",
     "Location": "Atlanta, GA, United States",
@@ -721,7 +732,8 @@
     "Source": "Official ATS Workday:stout/Stout-Student-Careers",
     "Status": "Confirmed official posting",
     "lastSeenOpenAt": "2026-10-08T19:15:28.727Z",
-    "detectedClosedAt": "2026-10-09T11:19:17.139Z"
+    "detectedClosedAt": "2026-10-09T11:19:17.139Z",
+    "reopenedAt": "2026-12-02T11:42:39.863Z"
   },
   {
     "Company": "Stout",

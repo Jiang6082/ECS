@@ -1,30 +1,29 @@
 # ECS Latest Econ Consulting Scan
 
-Last updated: 2026-12-01T03:45:18.763Z
+Last updated: 2026-12-02T11:42:39.863Z
 
 ## Summary
 
 - Firms searched: 232
 - Career pages checked: 226
-- Current internship roles: 105
-- Entry-level analyst roles: 36 ([list](econ_entry_level_roles.md))
+- Current internship roles: 59
+- Entry-level analyst roles: 22 ([list](econ_entry_level_roles.md))
 - New stable job URLs since previous scan: 0
 - No longer present since previous scan: 1
-- Firms with matching roles: 26
+- Firms with matching roles: 18
 - Confirmed no open postings: 8
-- Openings but no matching role: 28
-- Could not fully verify: 170
+- Openings but no matching role: 25
+- Could not fully verify: 181
 
 ## Internships By Practice Area
 
-- Litigation, Antitrust & Damages: 68
-- Competition & Regulatory (Europe): 10
-- Policy & Research Economics: 7
-- Big 4 & Advisory Economics: 7
+- Litigation, Antitrust & Damages: 40
+- Policy & Research Economics: 6
 - Energy & Environmental Economics: 5
-- Transfer Pricing & Valuation: 4
-- Health Economics & HEOR: 3
+- Transfer Pricing & Valuation: 3
+- Competition & Regulatory (Europe): 3
 - Macro & Economic Research: 1
+- Health Economics & HEOR: 1
 
 ## New Roles Since Previous Scan
 
@@ -66,7 +65,7 @@ _None._
 
 ## No Longer Present
 
-- **BDO (Transfer Pricing)** - [Tax Intern, Transfer Pricing - Summer 2027 (Atlanta)](https://ebqb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BDOEntryLevelCareers/job/11775) - Atlanta, GA, United States
+- **Ankura** - [University Intern, Disputes & Economics - Financial Services Advisory](https://ankura.wd5.myworkdayjobs.com/Ankura/job/Washington-DC/University-Intern--Disputes---Economics---Financial-Services-Advisory_R104991) - Washington D.C.
 
 ## Full Reports
 
