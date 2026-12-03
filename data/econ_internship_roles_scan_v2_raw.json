@@ -1,5 +1,5 @@
 {
-  "searchedAt": "2026-12-02T11:42:39.863Z",
+  "searchedAt": "2026-12-03T15:47:15.852Z",
   "companies": [
     "Analysis Group",
     "Cornerstone Research",
@@ -235,7 +235,7 @@
     "S&P Global (Economics)"
   ],
   "careerPageDb": {
-    "generatedAt": "2026-12-02T11:42:39.864Z",
+    "generatedAt": "2026-12-03T15:47:15.853Z",
     "companies": {
       "Analysis Group": {
         "careerPages": [
@@ -2502,15 +2502,15 @@
       "boards": [
         {
           "source": "iCIMS:datasciencecareers-analysisgroup",
-          "jobsSeen": 4
+          "jobsSeen": 8
         },
         {
           "source": "iCIMS:professionalcareers-analysisgroup",
           "jobsSeen": 8
         }
       ],
-      "jobsSeen": 12,
-      "relevantRoles": 0
+      "jobsSeen": 16,
+      "relevantRoles": 2
     },
     {
       "company": "Cornerstone Research",
@@ -3263,14 +3263,14 @@
       "boards": [
         {
           "source": "SmartRecruiters:JSHeldLLC",
-          "jobsSeen": 105
+          "jobsSeen": 106
         },
         {
           "source": "SmartRecruiters:external-referrals",
           "jobsSeen": 0
         }
       ],
-      "jobsSeen": 105,
+      "jobsSeen": 106,
       "relevantRoles": 0
     },
     {
@@ -3553,11 +3553,11 @@
       "boards": [
         {
           "source": "Pinpoint:auroraer.pinpointhq.com",
-          "jobsSeen": 80
+          "jobsSeen": 77
         }
       ],
-      "jobsSeen": 80,
-      "relevantRoles": 8
+      "jobsSeen": 77,
+      "relevantRoles": 6
     },
     {
       "company": "Cornwall Insight",
@@ -3880,13 +3880,9 @@
       "company": "Baringa",
       "pageUrl": "https://www.baringa.com/en/careers/experienced/",
       "resolvedUrl": "https://www.baringa.com/en/careers/experienced/",
-      "pageOk": true,
-      "pageStatus": 200,
-      "atsTokens": {
-        "greenhouse_eu": [
-          "baringa"
-        ]
-      },
+      "pageOk": false,
+      "pageStatus": 0,
+      "atsTokens": {},
       "unsupportedAts": [],
       "boards": [],
       "jobsSeen": 0,
@@ -3910,10 +3906,10 @@
       "boards": [
         {
           "source": "Greenhouse:baringa",
-          "jobsSeen": 101
+          "jobsSeen": 99
         }
       ],
-      "jobsSeen": 101,
+      "jobsSeen": 99,
       "relevantRoles": 0
     },
     {
@@ -4490,10 +4486,10 @@
       "boards": [
         {
           "source": "Greenhouse:americaninstitutesforresearch",
-          "jobsSeen": 8
+          "jobsSeen": 11
         }
       ],
-      "jobsSeen": 8,
+      "jobsSeen": 11,
       "relevantRoles": 0
     },
     {
@@ -4524,8 +4520,8 @@
       "company": "Urban Institute",
       "pageUrl": "https://urban.wd115.myworkdayjobs.com/Urban-Careers/",
       "resolvedUrl": "https://urban.wd115.myworkdayjobs.com/Urban-Careers/",
-      "pageOk": true,
-      "pageStatus": 200,
+      "pageOk": false,
+      "pageStatus": 429,
       "atsTokens": {
         "workday": [
           {
@@ -4770,10 +4766,10 @@
       "boards": [
         {
           "source": "Greenhouse:acumen",
-          "jobsSeen": 10
+          "jobsSeen": 11
         }
       ],
-      "jobsSeen": 10,
+      "jobsSeen": 11,
       "relevantRoles": 0
     },
     {
@@ -5175,11 +5171,11 @@
       "boards": [
         {
           "source": "Oracle:ebqb/BDOExperiencedCareers",
-          "jobsSeen": 614
+          "jobsSeen": 633
         }
       ],
-      "jobsSeen": 614,
-      "relevantRoles": 3
+      "jobsSeen": 633,
+      "relevantRoles": 4
     },
     {
       "company": "RSM (Transfer Pricing)",
@@ -5196,8 +5192,13 @@
         ]
       },
       "unsupportedAts": [],
-      "boards": [],
-      "jobsSeen": 0,
+      "boards": [
+        {
+          "source": "Workday:rsm/RSMCareers",
+          "jobsSeen": 60
+        }
+      ],
+      "jobsSeen": 60,
       "relevantRoles": 0
     },
     {
@@ -5560,13 +5561,8 @@
         ]
       },
       "unsupportedAts": [],
-      "boards": [
-        {
-          "source": "Workday:myhrabc/Global",
-          "jobsSeen": 20
-        }
-      ],
-      "jobsSeen": 20,
+      "boards": [],
+      "jobsSeen": 0,
       "relevantRoles": 0
     },
     {
@@ -6169,12 +6165,38 @@
       "Category": "Litigation, Antitrust & Damages",
       "Track": "Internship",
       "Title": "Associate Intern - Health Care (HEOR, Epidemiology & Market Access) - Montreal / Toronto (2027 Start Date) | Stage - Responsable de projets - Économie de la santé, biostatistique, et épidémiologie - Montréal / Toronto (Date de début 2027)",
-      "Location": "Montreal, QC, CA | Toronto, ON, CA",
+      "Location": "Montreal / Toronto",
       "URL": "https://associatecareers-analysisgroup.icims.com/jobs/3066/job",
       "Source": "Official ATS iCIMS:associatecareers-analysisgroup",
       "PostedAt": "",
       "Notes": "timing: 2027",
       "Status": "Confirmed official posting",
+      "Region": "North America"
+    },
+    {
+      "Company": "Analysis Group",
+      "Category": "Litigation, Antitrust & Damages",
+      "Track": "Internship",
+      "Title": "Data Science Intern (Master's) - Boston (2027 Start Date)",
+      "Location": "US-MA-Boston",
+      "URL": "https://datasciencecareers-analysisgroup.icims.com/jobs/3287/job",
+      "Source": "Career page iCIMS:datasciencecareers-analysisgroup",
+      "Status": "Confirmed official posting",
+      "PostedAt": "",
+      "Notes": "career_page=https://www.analysisgroup.com/careers/ | timing: 2027",
+      "Region": "North America"
+    },
+    {
+      "Company": "Analysis Group",
+      "Category": "Litigation, Antitrust & Damages",
+      "Track": "Internship",
+      "Title": "Data Science Intern (Master's) - Montreal (2027 Start Date) | Stage - Scientifique des données (diplôme de maîtrise) - Montréal (Date de début 2027)",
+      "Location": "CA-QC-Montreal",
+      "URL": "https://datasciencecareers-analysisgroup.icims.com/jobs/3288/job",
+      "Source": "Career page iCIMS:datasciencecareers-analysisgroup",
+      "Status": "Confirmed official posting",
+      "PostedAt": "",
+      "Notes": "career_page=https://www.analysisgroup.com/careers/ | timing: 2027",
       "Region": "North America"
     },
     {
@@ -6207,19 +6229,6 @@
       "Company": "Analysis Group",
       "Category": "Litigation, Antitrust & Damages",
       "Track": "Internship",
-      "Title": "Summer Associate Intern - Generalist (MBA/MA) (2027 Start Date)",
-      "Location": "Boston, MA, US | Chicago, IL, US | Denver, CO, US | Los Angeles, CA, US | New York, NY, US | San Francisco, CA, US | Washington, DC, DC, US",
-      "URL": "https://associatecareers-analysisgroup.icims.com/jobs/3071/job",
-      "Source": "Official ATS iCIMS:associatecareers-analysisgroup",
-      "PostedAt": "",
-      "Notes": "timing: 2027",
-      "Status": "Confirmed official posting",
-      "Region": "North America"
-    },
-    {
-      "Company": "Analysis Group",
-      "Category": "Litigation, Antitrust & Damages",
-      "Track": "Internship",
       "Title": "Summer Associate Intern - Health Care (HEOR, Epidemiology & Market Access) (2027 Start Date)",
       "Location": "Boston, MA, US | Los Angeles, CA, US | New York, NY, US",
       "URL": "https://associatecareers-analysisgroup.icims.com/jobs/3067/job",
@@ -6241,19 +6250,6 @@
       "Notes": "timing: 2027",
       "Status": "Confirmed official posting",
       "Region": "North America"
-    },
-    {
-      "Company": "Aurora Energy Research",
-      "Category": "Energy & Environmental Economics",
-      "Track": "Internship",
-      "Title": "Energy Modelling Intern",
-      "Location": "São Paulo, Brazil",
-      "URL": "https://careers.auroraer.com/en/postings/a60abede-6bfd-4587-8367-6970c649d9da",
-      "Source": "Official ATS Pinpoint:careers.auroraer.com",
-      "PostedAt": "",
-      "Notes": "timing not stated in title",
-      "Status": "Confirmed official posting",
-      "Region": "South America"
     },
     {
       "Company": "Aurora Energy Research",
@@ -6303,6 +6299,19 @@
       "URL": "https://ebqb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BDOEntryLevelCareers/job/13676",
       "Source": "Official ATS Oracle:ebqb/BDOEntryLevelCareers",
       "PostedAt": "2026-10-29",
+      "Notes": "timing: Summer 2027",
+      "Status": "Confirmed official posting",
+      "Region": "North America"
+    },
+    {
+      "Company": "BDO (Transfer Pricing)",
+      "Category": "Transfer Pricing & Valuation",
+      "Track": "Internship",
+      "Title": "Tax Intern, Transfer Pricing - Summer 2027 (Boston)",
+      "Location": "Boston, MA, United States",
+      "URL": "https://ebqb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BDOEntryLevelCareers/job/11921",
+      "Source": "Official ATS Oracle:ebqb/BDOEntryLevelCareers",
+      "PostedAt": "2026-12-02",
       "Notes": "timing: Summer 2027",
       "Status": "Confirmed official posting",
       "Region": "North America"
@@ -6438,6 +6447,149 @@
       "Region": "Europe"
     },
     {
+      "Company": "Compass Lexecon",
+      "Category": "Litigation, Antitrust & Damages",
+      "Track": "Internship",
+      "Title": "Intern | Competition Practice | Berlin",
+      "Location": "Berlin, Germany",
+      "URL": "https://fticonsulting.wd108.myworkdayjobs.com/CompassLexeconCareers/job/Berlin-Germany/Intern---Competition-Practice---Berlin_JR261308",
+      "Source": "Official ATS Workday:fticonsulting/CompassLexeconCareers",
+      "PostedAt": "Posted 29 Days Ago",
+      "Notes": "timing not stated in title",
+      "Status": "Confirmed official posting",
+      "Region": "Europe"
+    },
+    {
+      "Company": "Compass Lexecon",
+      "Category": "Litigation, Antitrust & Damages",
+      "Track": "Internship",
+      "Title": "Intern | Competition Practice | Brussels",
+      "Location": "Brussels, Belgium",
+      "URL": "https://fticonsulting.wd108.myworkdayjobs.com/CompassLexeconCareers/job/Brussels-Belgium/Intern---Competition-Practice---Brussels_JR261310",
+      "Source": "Official ATS Workday:fticonsulting/CompassLexeconCareers",
+      "PostedAt": "Posted 29 Days Ago",
+      "Notes": "timing not stated in title",
+      "Status": "Confirmed official posting",
+      "Region": "Europe"
+    },
+    {
+      "Company": "Compass Lexecon",
+      "Category": "Litigation, Antitrust & Damages",
+      "Track": "Internship",
+      "Title": "Intern | Competition Practice | Düsseldorf",
+      "Location": "Dusseldorf, Germany",
+      "URL": "https://fticonsulting.wd108.myworkdayjobs.com/CompassLexeconCareers/job/Dusseldorf-Germany/Intern---Competition-Practice---Dsseldorf_JR261312",
+      "Source": "Official ATS Workday:fticonsulting/CompassLexeconCareers",
+      "PostedAt": "Posted 29 Days Ago",
+      "Notes": "timing not stated in title",
+      "Status": "Confirmed official posting",
+      "Region": "Europe"
+    },
+    {
+      "Company": "Compass Lexecon",
+      "Category": "Litigation, Antitrust & Damages",
+      "Track": "Internship",
+      "Title": "Intern | Competition Practice | Madrid",
+      "Location": "Madrid, Spain",
+      "URL": "https://fticonsulting.wd108.myworkdayjobs.com/CompassLexeconCareers/job/Madrid-Spain/Intern---Competition-Practice---Madrid_JR261344",
+      "Source": "Official ATS Workday:fticonsulting/CompassLexeconCareers",
+      "PostedAt": "Posted 29 Days Ago",
+      "Notes": "timing not stated in title",
+      "Status": "Confirmed official posting",
+      "Region": "Europe"
+    },
+    {
+      "Company": "Compass Lexecon",
+      "Category": "Litigation, Antitrust & Damages",
+      "Track": "Internship",
+      "Title": "Intern | Competition Practice | Milan",
+      "Location": "Milan, Italy",
+      "URL": "https://fticonsulting.wd108.myworkdayjobs.com/CompassLexeconCareers/job/Milan-Italy/Intern---Competition-Practice---Milan_JR261355",
+      "Source": "Official ATS Workday:fticonsulting/CompassLexeconCareers",
+      "PostedAt": "Posted 29 Days Ago",
+      "Notes": "timing not stated in title",
+      "Status": "Confirmed official posting",
+      "Region": "Europe"
+    },
+    {
+      "Company": "Compass Lexecon",
+      "Category": "Litigation, Antitrust & Damages",
+      "Track": "Internship",
+      "Title": "Intern | Competition Practice | Paris",
+      "Location": "Paris, France",
+      "URL": "https://fticonsulting.wd108.myworkdayjobs.com/CompassLexeconCareers/job/Paris-France/Intern---Competition-Practice---Paris_JR261357",
+      "Source": "Official ATS Workday:fticonsulting/CompassLexeconCareers",
+      "PostedAt": "Posted 29 Days Ago",
+      "Notes": "timing not stated in title",
+      "Status": "Confirmed official posting",
+      "Region": "Europe"
+    },
+    {
+      "Company": "Compass Lexecon",
+      "Category": "Litigation, Antitrust & Damages",
+      "Track": "Internship",
+      "Title": "Intern | Energy Practice | Berlin",
+      "Location": "Berlin, Germany",
+      "URL": "https://fticonsulting.wd108.myworkdayjobs.com/CompassLexeconCareers/job/Berlin-Germany/Intern---Energy-Practice---Berlin_JR260415",
+      "Source": "Official ATS Workday:fticonsulting/CompassLexeconCareers",
+      "PostedAt": "Posted 30+ Days Ago",
+      "Notes": "timing not stated in title",
+      "Status": "Confirmed official posting",
+      "Region": "Europe"
+    },
+    {
+      "Company": "Compass Lexecon",
+      "Category": "Litigation, Antitrust & Damages",
+      "Track": "Internship",
+      "Title": "Intern | Energy Practice | Helsinki",
+      "Location": "Helsinki, Finland",
+      "URL": "https://fticonsulting.wd108.myworkdayjobs.com/CompassLexeconCareers/job/Helsinki-Finland/Intern---Energy-Practice---Helsinki_JR260519",
+      "Source": "Official ATS Workday:fticonsulting/CompassLexeconCareers",
+      "PostedAt": "Posted 30+ Days Ago",
+      "Notes": "timing not stated in title",
+      "Status": "Confirmed official posting",
+      "Region": "Europe"
+    },
+    {
+      "Company": "Compass Lexecon",
+      "Category": "Litigation, Antitrust & Damages",
+      "Track": "Internship",
+      "Title": "Intern | Energy Practice | London",
+      "Location": "London, United Kingdom",
+      "URL": "https://fticonsulting.wd108.myworkdayjobs.com/CompassLexeconCareers/job/London-United-Kingdom/Intern---Energy-Practice---London_JR261417",
+      "Source": "Official ATS Workday:fticonsulting/CompassLexeconCareers",
+      "PostedAt": "Posted 30+ Days Ago",
+      "Notes": "timing not stated in title",
+      "Status": "Confirmed official posting",
+      "Region": "Europe"
+    },
+    {
+      "Company": "Compass Lexecon",
+      "Category": "Litigation, Antitrust & Damages",
+      "Track": "Internship",
+      "Title": "Intern | Energy Practice | Paris",
+      "Location": "Paris, France",
+      "URL": "https://fticonsulting.wd108.myworkdayjobs.com/CompassLexeconCareers/job/Paris-France/Intern---Energy-Practice---Paris_JR261413",
+      "Source": "Official ATS Workday:fticonsulting/CompassLexeconCareers",
+      "PostedAt": "Posted 30+ Days Ago",
+      "Notes": "timing not stated in title",
+      "Status": "Confirmed official posting",
+      "Region": "Europe"
+    },
+    {
+      "Company": "Compass Lexecon",
+      "Category": "Litigation, Antitrust & Damages",
+      "Track": "Internship",
+      "Title": "Summer Intern | Competition Practice | London",
+      "Location": "London, United Kingdom",
+      "URL": "https://fticonsulting.wd108.myworkdayjobs.com/CompassLexeconCareers/job/London-United-Kingdom/Summer-Intern---Competition-Practice---London_JR261342",
+      "Source": "Official ATS Workday:fticonsulting/CompassLexeconCareers",
+      "PostedAt": "Posted 29 Days Ago",
+      "Notes": "timing: Summer",
+      "Status": "Confirmed official posting",
+      "Region": "Europe"
+    },
+    {
       "Company": "Cornerstone Research",
       "Category": "Litigation, Antitrust & Damages",
       "Track": "Internship",
@@ -6475,6 +6627,84 @@
       "Notes": "timing: 2027",
       "Status": "Confirmed official posting",
       "Region": "North America"
+    },
+    {
+      "Company": "Frontier Economics",
+      "Category": "Competition & Regulatory (Europe)",
+      "Track": "Internship",
+      "Title": "2027 Economic Analyst Internship (Long-term) - Brussels",
+      "Location": "Brussels",
+      "URL": "https://frontiereconomics.wd3.myworkdayjobs.com/Frontier_Economics_Careers/job/Brussels/XMLNAME-2027-Economic-Analyst-Internship--Long-term----Brussels_JR10254",
+      "Source": "Official ATS Workday:frontiereconomics/Frontier_Economics_Careers",
+      "PostedAt": "Posted 2 Days Ago",
+      "Notes": "timing: 2027",
+      "Status": "Confirmed official posting",
+      "Region": "Europe"
+    },
+    {
+      "Company": "Frontier Economics",
+      "Category": "Competition & Regulatory (Europe)",
+      "Track": "Internship",
+      "Title": "2027 Economic Analyst Internship (Long-term) - Paris",
+      "Location": "Paris",
+      "URL": "https://frontiereconomics.wd3.myworkdayjobs.com/Frontier_Economics_Careers/job/Paris/XMLNAME-2027-Economic-Analyst-Internship--Long-term----Paris_JR10257",
+      "Source": "Official ATS Workday:frontiereconomics/Frontier_Economics_Careers",
+      "PostedAt": "Posted 3 Days Ago",
+      "Notes": "timing: 2027",
+      "Status": "Confirmed official posting",
+      "Region": "Europe"
+    },
+    {
+      "Company": "Frontier Economics",
+      "Category": "Competition & Regulatory (Europe)",
+      "Track": "Internship",
+      "Title": "2027 Economic Internship (Short-term) - Berlin",
+      "Location": "Berlin",
+      "URL": "https://frontiereconomics.wd3.myworkdayjobs.com/Frontier_Economics_Careers/job/Berlin/XMLNAME-2027-Economic-Internship--Short-term----Berlin_JR10259",
+      "Source": "Official ATS Workday:frontiereconomics/Frontier_Economics_Careers",
+      "PostedAt": "Posted 3 Days Ago",
+      "Notes": "timing: 2027",
+      "Status": "Confirmed official posting",
+      "Region": "Europe"
+    },
+    {
+      "Company": "Frontier Economics",
+      "Category": "Competition & Regulatory (Europe)",
+      "Track": "Internship",
+      "Title": "2027 Economic Internship (Short-term) - Brussels",
+      "Location": "Brussels",
+      "URL": "https://frontiereconomics.wd3.myworkdayjobs.com/Frontier_Economics_Careers/job/Brussels/XMLNAME-2027-Economic-Internship--Short-term----Brussels_JR10253",
+      "Source": "Official ATS Workday:frontiereconomics/Frontier_Economics_Careers",
+      "PostedAt": "Posted 2 Days Ago",
+      "Notes": "timing: 2027",
+      "Status": "Confirmed official posting",
+      "Region": "Europe"
+    },
+    {
+      "Company": "Frontier Economics",
+      "Category": "Competition & Regulatory (Europe)",
+      "Track": "Internship",
+      "Title": "2027 Economic Internship (Short-term) - Cologne",
+      "Location": "Cologne",
+      "URL": "https://frontiereconomics.wd3.myworkdayjobs.com/Frontier_Economics_Careers/job/Cologne/XMLNAME-2027-Economic-Internship--Short-term----Cologne_JR10249",
+      "Source": "Official ATS Workday:frontiereconomics/Frontier_Economics_Careers",
+      "PostedAt": "Posted 3 Days Ago",
+      "Notes": "timing: 2027",
+      "Status": "Confirmed official posting",
+      "Region": "Europe"
+    },
+    {
+      "Company": "FTI Consulting (Economic Consulting)",
+      "Category": "Litigation, Antitrust & Damages",
+      "Track": "Internship",
+      "Title": "Praktikant (m/w/d), Valuation & IP",
+      "Location": "2 Locations",
+      "URL": "https://fticonsulting.wd108.myworkdayjobs.com/FTIConsultingCareers/job/Frankfurt-Germany/Praktikant--m-w-d---Valuation---IP_JR260651",
+      "Source": "Official ATS Workday:fticonsulting/FTIConsultingCareers",
+      "PostedAt": "Posted Today",
+      "Notes": "timing not stated in title",
+      "Status": "Confirmed official posting",
+      "Region": "Remote / Unspecified"
     },
     {
       "Company": "HR&A Advisors",
@@ -6536,7 +6766,7 @@
       "Location": "2 Locations",
       "URL": "https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/New-Delhi-India/Energy-Market-Intern_R2603883",
       "Source": "Official ATS Workday:icf/ICFExternal_Career_Site",
-      "PostedAt": "Posted 14 Days Ago",
+      "PostedAt": "Posted 15 Days Ago",
       "Notes": "timing not stated in title",
       "Status": "Confirmed official posting",
       "Region": "Remote / Unspecified"
@@ -6724,19 +6954,6 @@
       "Region": "North America"
     },
     {
-      "Company": "Stout",
-      "Category": "Transfer Pricing & Valuation",
-      "Track": "Internship",
-      "Title": "Summer 2027 Intern - Disputes, Claims & Investigations: Cleveland, OH",
-      "Location": "",
-      "URL": "https://stout.wd5.myworkdayjobs.com/Stout-Student-Careers/job/Cleveland-OH/Summer-2027-Intern---Disputes--Claims---Investigations--Cleveland--OH_r2181-1",
-      "Source": "Official ATS Workday:stout/Stout-Student-Careers",
-      "PostedAt": "Posted 30+ Days Ago",
-      "Notes": "timing: Summer 2027",
-      "Status": "Confirmed official posting",
-      "Region": "Remote / Unspecified"
-    },
-    {
       "Company": "Technopolis Group",
       "Category": "Competition & Regulatory (Europe)",
       "Track": "Internship",
@@ -6872,19 +7089,6 @@
       "Company": "Analysis Group",
       "Category": "Litigation, Antitrust & Damages",
       "Track": "Entry-level",
-      "Title": "Analyst - Generalist - London (2027 Start Date)",
-      "Location": "London, UK",
-      "URL": "https://analystcareers-analysisgroup.icims.com/jobs/2956/job",
-      "Source": "Official ATS iCIMS:analystcareers-analysisgroup",
-      "PostedAt": "",
-      "Notes": "timing: 2027",
-      "Status": "Confirmed official posting",
-      "Region": "Europe"
-    },
-    {
-      "Company": "Analysis Group",
-      "Category": "Litigation, Antitrust & Damages",
-      "Track": "Entry-level",
       "Title": "Analyst - Health Care (HEOR, Epidemiology & Market Access) - Beijing (2027 Start Date)",
       "Location": "Beijing, CN",
       "URL": "https://analystcareers-analysisgroup.icims.com/jobs/2990/job",
@@ -6932,19 +7136,6 @@
       "Notes": "timing: 2028",
       "Status": "Confirmed official posting",
       "Region": "Asia"
-    },
-    {
-      "Company": "Aurora Energy Research",
-      "Category": "Energy & Environmental Economics",
-      "Track": "Entry-level",
-      "Title": "Research Analyst, China Market",
-      "Location": "Sydney, Australia",
-      "URL": "https://careers.auroraer.com/en/postings/a8d286fe-c290-4c3c-96ca-e8c991c30406",
-      "Source": "Official ATS Pinpoint:careers.auroraer.com",
-      "PostedAt": "",
-      "Notes": "timing not stated in title",
-      "Status": "Confirmed official posting",
-      "Region": "Oceania"
     },
     {
       "Company": "Aurora Energy Research",
@@ -7010,6 +7201,32 @@
       "Notes": "timing not stated in title",
       "Status": "Confirmed official posting",
       "Region": "North America"
+    },
+    {
+      "Company": "Frontier Economics",
+      "Category": "Competition & Regulatory (Europe)",
+      "Track": "Entry-level",
+      "Title": "2027 Graduate Economic Analyst - Brussels",
+      "Location": "Brussels",
+      "URL": "https://frontiereconomics.wd3.myworkdayjobs.com/Frontier_Economics_Careers/job/Brussels/XMLNAME-2027-Graduate-Economic-Analyst---Brussels_JR10255",
+      "Source": "Official ATS Workday:frontiereconomics/Frontier_Economics_Careers",
+      "PostedAt": "Posted 2 Days Ago",
+      "Notes": "timing: 2027",
+      "Status": "Confirmed official posting",
+      "Region": "Europe"
+    },
+    {
+      "Company": "Frontier Economics",
+      "Category": "Competition & Regulatory (Europe)",
+      "Track": "Entry-level",
+      "Title": "2027 Graduate Economic Analyst - Cologne",
+      "Location": "Cologne",
+      "URL": "https://frontiereconomics.wd3.myworkdayjobs.com/Frontier_Economics_Careers/job/Cologne/XMLNAME-2027-Graduate-Economic-Analyst---Cologne_JR10251",
+      "Source": "Official ATS Workday:frontiereconomics/Frontier_Economics_Careers",
+      "PostedAt": "Posted 3 Days Ago",
+      "Notes": "timing: 2027",
+      "Status": "Confirmed official posting",
+      "Region": "Europe"
     },
     {
       "Company": "HR&A Advisors",
@@ -7190,7 +7407,6 @@
     "Christensen Associates",
     "Christensen Associates Energy Consulting",
     "Coherent Economics",
-    "Compass Lexecon",
     "Concentric Energy Advisors",
     "Copenhagen Economics",
     "Cornwall Insight",
@@ -7232,12 +7448,10 @@
     "Estolano Advisors",
     "Europe Economics",
     "Evidera (Thermo Fisher)",
-    "FTI Consulting (Economic Consulting)",
     "Fathom Consulting",
     "Fideres",
     "Finnerty Economic Consulting",
     "First Economics",
-    "Frontier Economics",
     "Frontier Economics Australia",
     "Genesis Research Group",
     "Georgetown Economic Services",
@@ -7335,6 +7549,7 @@
     "ScottMadden",
     "Stanford Consulting Group",
     "Steer",
+    "Stout",
     "Summit Consulting",
     "Swiss Economics",
     "Synapse Energy Economics",
@@ -7366,7 +7581,8 @@
     "Cornwall Insight",
     "Economic & Planning Systems",
     "Edgeworth Economics",
-    "REMI"
+    "REMI",
+    "Stout"
   ],
   "confirmedNoMatchingRoles": [
     "Abt Global",
@@ -7380,7 +7596,6 @@
     "Econ One",
     "Fathom Consulting",
     "Fideres",
-    "Frontier Economics",
     "Grant Thornton (Transfer Pricing / Economics)",
     "HKA",
     "Health Management Associates",
@@ -7389,9 +7604,9 @@
     "Lumanity",
     "Nous Group",
     "SEO Amsterdam Economics",
-    "Stanford Consulting Group",
     "Synapse Energy Economics",
     "The Cadmus Group",
+    "Trinity Life Sciences",
     "Urban Institute",
     "Wakely Consulting Group"
   ],
@@ -7432,7 +7647,6 @@
     "Chemonics International",
     "Christensen Associates",
     "Christensen Associates Energy Consulting",
-    "Compass Lexecon",
     "Concentric Energy Advisors",
     "Copenhagen Economics",
     "Crowe (Transfer Pricing)",
@@ -7469,7 +7683,6 @@
     "Estolano Advisors",
     "Europe Economics",
     "Evidera (Thermo Fisher)",
-    "FTI Consulting (Economic Consulting)",
     "Finnerty Economic Consulting",
     "First Economics",
     "Frontier Economics Australia",
@@ -7558,6 +7771,7 @@
     "SQW",
     "Sapere Research Group",
     "ScottMadden",
+    "Stanford Consulting Group",
     "Steer",
     "Summit Consulting",
     "Swiss Economics",
@@ -7566,7 +7780,6 @@
     "The Centre for International Economics",
     "The Kenrich Group",
     "TischlerBise",
-    "Trinity Life Sciences",
     "Vega Economics",
     "Vista Analyse",
     "Vivid Economics (McKinsey)",

@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-02T11:43:43.741Z",
-  "scanStartedAt": "2026-12-02T11:42:39.863Z",
+  "generatedAt": "2026-12-03T15:48:29.471Z",
+  "scanStartedAt": "2026-12-03T15:47:15.852Z",
   "sourceRosterEntries": 232,
   "canonicalCompanies": 232,
   "counts": {
-    "matching-role-found": 18,
-    "confirmed-no-open-postings": 8,
-    "confirmed-openings-no-matching-role": 25,
-    "could-not-fully-verify": 181
+    "matching-role-found": 20,
+    "confirmed-no-open-postings": 9,
+    "confirmed-openings-no-matching-role": 24,
+    "could-not-fully-verify": 179
   },
   "companies": [
     {
@@ -22,8 +22,8 @@
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 12,
-      "relevantRoles": 0
+      "jobsSeen": 16,
+      "relevantRoles": 2
     },
     {
       "company": "Cornerstone Research",
@@ -46,7 +46,7 @@
         "Compass Lexecon"
       ],
       "category": "Litigation, Antitrust & Damages",
-      "status": "could-not-fully-verify",
+      "status": "matching-role-found",
       "careerPages": [
         "https://www.compasslexecon.com/careers/students-graduates"
       ],
@@ -166,7 +166,7 @@
         "FTI Consulting (Economic Consulting)"
       ],
       "category": "Litigation, Antitrust & Damages",
-      "status": "could-not-fully-verify",
+      "status": "matching-role-found",
       "careerPages": [
         "https://www.fticonsulting.com/careers"
       ],
@@ -288,7 +288,7 @@
         "Stout"
       ],
       "category": "Transfer Pricing & Valuation",
-      "status": "matching-role-found",
+      "status": "confirmed-no-open-postings",
       "careerPages": [
         "https://www.stout.com/en/careers",
         "https://www.stout.com/en/careers/search",
@@ -749,7 +749,7 @@
         "Stanford Consulting Group"
       ],
       "category": "Litigation, Antitrust & Damages",
-      "status": "confirmed-openings-no-matching-role",
+      "status": "could-not-fully-verify",
       "careerPages": [
         "https://www.stanford.edu/about",
         "https://careersearch.stanford.edu/hcmUI/CandidateExperience/en/sites/stanford/"
@@ -812,7 +812,7 @@
       ],
       "livePages": 1,
       "attemptedPages": 3,
-      "jobsSeen": 105,
+      "jobsSeen": 106,
       "relevantRoles": 0
     },
     {
@@ -1008,7 +1008,7 @@
         "Frontier Economics"
       ],
       "category": "Competition & Regulatory (Europe)",
-      "status": "confirmed-openings-no-matching-role",
+      "status": "matching-role-found",
       "careerPages": [
         "https://frontier.edu/"
       ],
@@ -1147,8 +1147,8 @@
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 80,
-      "relevantRoles": 8
+      "jobsSeen": 77,
+      "relevantRoles": 6
     },
     {
       "company": "Cornwall Insight",
@@ -1504,9 +1504,9 @@
         "https://www.baringa.com/en/careers/experienced/",
         "https://job-boards.greenhouse.io/baringa"
       ],
-      "livePages": 3,
+      "livePages": 2,
       "attemptedPages": 3,
-      "jobsSeen": 101,
+      "jobsSeen": 99,
       "relevantRoles": 0
     },
     {
@@ -2288,7 +2288,7 @@
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 8,
+      "jobsSeen": 11,
       "relevantRoles": 0
     },
     {
@@ -2303,7 +2303,7 @@
         "https://urban.wd115.myworkdayjobs.com/Urban-Careers/",
         "https://www.urban.org/tags/job-opportunities"
       ],
-      "livePages": 3,
+      "livePages": 2,
       "attemptedPages": 3,
       "jobsSeen": 6,
       "relevantRoles": 0
@@ -2530,7 +2530,7 @@
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 10,
+      "jobsSeen": 11,
       "relevantRoles": 0
     },
     {
@@ -2934,8 +2934,8 @@
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 614,
-      "relevantRoles": 3
+      "jobsSeen": 633,
+      "relevantRoles": 4
     },
     {
       "company": "RSM (Transfer Pricing)",
@@ -2949,7 +2949,7 @@
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 0,
+      "jobsSeen": 60,
       "relevantRoles": 0
     },
     {
@@ -3252,7 +3252,7 @@
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 20,
+      "jobsSeen": 0,
       "relevantRoles": 0
     },
     {
@@ -3261,7 +3261,7 @@
         "Trinity Life Sciences"
       ],
       "category": "Health Economics & HEOR",
-      "status": "could-not-fully-verify",
+      "status": "confirmed-openings-no-matching-role",
       "careerPages": [
         "https://www.trinitychurch.com/"
       ],

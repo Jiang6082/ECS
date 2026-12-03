@@ -1,5 +1,5 @@
 {
-  "searchedAt": "2026-12-02T11:42:39.863Z",
+  "searchedAt": "2026-12-03T15:47:15.852Z",
   "companies": [
     "Analysis Group",
     "Cornerstone Research",
@@ -303,15 +303,15 @@
       "boards": [
         {
           "source": "iCIMS:datasciencecareers-analysisgroup",
-          "jobsSeen": 4
+          "jobsSeen": 8
         },
         {
           "source": "iCIMS:professionalcareers-analysisgroup",
           "jobsSeen": 8
         }
       ],
-      "jobsSeen": 12,
-      "relevantRoles": 0
+      "jobsSeen": 16,
+      "relevantRoles": 2
     },
     {
       "company": "Cornerstone Research",
@@ -1064,14 +1064,14 @@
       "boards": [
         {
           "source": "SmartRecruiters:JSHeldLLC",
-          "jobsSeen": 105
+          "jobsSeen": 106
         },
         {
           "source": "SmartRecruiters:external-referrals",
           "jobsSeen": 0
         }
       ],
-      "jobsSeen": 105,
+      "jobsSeen": 106,
       "relevantRoles": 0
     },
     {
@@ -1354,11 +1354,11 @@
       "boards": [
         {
           "source": "Pinpoint:auroraer.pinpointhq.com",
-          "jobsSeen": 80
+          "jobsSeen": 77
         }
       ],
-      "jobsSeen": 80,
-      "relevantRoles": 8
+      "jobsSeen": 77,
+      "relevantRoles": 6
     },
     {
       "company": "Cornwall Insight",
@@ -1681,13 +1681,9 @@
       "company": "Baringa",
       "pageUrl": "https://www.baringa.com/en/careers/experienced/",
       "resolvedUrl": "https://www.baringa.com/en/careers/experienced/",
-      "pageOk": true,
-      "pageStatus": 200,
-      "atsTokens": {
-        "greenhouse_eu": [
-          "baringa"
-        ]
-      },
+      "pageOk": false,
+      "pageStatus": 0,
+      "atsTokens": {},
       "unsupportedAts": [],
       "boards": [],
       "jobsSeen": 0,
@@ -1711,10 +1707,10 @@
       "boards": [
         {
           "source": "Greenhouse:baringa",
-          "jobsSeen": 101
+          "jobsSeen": 99
         }
       ],
-      "jobsSeen": 101,
+      "jobsSeen": 99,
       "relevantRoles": 0
     },
     {
@@ -2291,10 +2287,10 @@
       "boards": [
         {
           "source": "Greenhouse:americaninstitutesforresearch",
-          "jobsSeen": 8
+          "jobsSeen": 11
         }
       ],
-      "jobsSeen": 8,
+      "jobsSeen": 11,
       "relevantRoles": 0
     },
     {
@@ -2325,8 +2321,8 @@
       "company": "Urban Institute",
       "pageUrl": "https://urban.wd115.myworkdayjobs.com/Urban-Careers/",
       "resolvedUrl": "https://urban.wd115.myworkdayjobs.com/Urban-Careers/",
-      "pageOk": true,
-      "pageStatus": 200,
+      "pageOk": false,
+      "pageStatus": 429,
       "atsTokens": {
         "workday": [
           {
@@ -2571,10 +2567,10 @@
       "boards": [
         {
           "source": "Greenhouse:acumen",
-          "jobsSeen": 10
+          "jobsSeen": 11
         }
       ],
-      "jobsSeen": 10,
+      "jobsSeen": 11,
       "relevantRoles": 0
     },
     {
@@ -2976,11 +2972,11 @@
       "boards": [
         {
           "source": "Oracle:ebqb/BDOExperiencedCareers",
-          "jobsSeen": 614
+          "jobsSeen": 633
         }
       ],
-      "jobsSeen": 614,
-      "relevantRoles": 3
+      "jobsSeen": 633,
+      "relevantRoles": 4
     },
     {
       "company": "RSM (Transfer Pricing)",
@@ -2997,8 +2993,13 @@
         ]
       },
       "unsupportedAts": [],
-      "boards": [],
-      "jobsSeen": 0,
+      "boards": [
+        {
+          "source": "Workday:rsm/RSMCareers",
+          "jobsSeen": 60
+        }
+      ],
+      "jobsSeen": 60,
       "relevantRoles": 0
     },
     {
@@ -3361,13 +3362,8 @@
         ]
       },
       "unsupportedAts": [],
-      "boards": [
-        {
-          "source": "Workday:myhrabc/Global",
-          "jobsSeen": 20
-        }
-      ],
-      "jobsSeen": 20,
+      "boards": [],
+      "jobsSeen": 0,
       "relevantRoles": 0
     },
     {
