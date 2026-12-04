@@ -1,299 +1,60 @@
 {
-  "generatedAt": "2026-12-03T15:48:29.525Z",
-  "previousScanAt": "2026-12-02T11:42:39.863Z",
-  "currentScanAt": "2026-12-03T15:47:15.852Z",
-  "previousRows": 59,
-  "currentRows": 76,
-  "added": [],
+  "generatedAt": "2026-12-04T21:27:46.436Z",
+  "previousScanAt": "2026-12-03T15:47:15.852Z",
+  "currentScanAt": "2026-12-04T21:26:35.459Z",
+  "previousRows": 76,
+  "currentRows": 60,
+  "added": [
+    {
+      "Company": "Analysis Group",
+      "Category": "Litigation, Antitrust & Damages",
+      "Title": "Data Science Intern (Master's) - Boston (2027 Start Date)",
+      "Location": "US-MA-Boston",
+      "Region": "North America",
+      "URL": "https://datasciencecareers-analysisgroup.icims.com/jobs/3287/job",
+      "Source": "Career page iCIMS:datasciencecareers-analysisgroup",
+      "Status": "Confirmed official posting"
+    },
+    {
+      "Company": "Analysis Group",
+      "Category": "Litigation, Antitrust & Damages",
+      "Title": "Data Science Intern (Master's) - Montreal (2027 Start Date) | Stage - Scientifique des données (diplôme de maîtrise) - Montréal (Date de début 2027)",
+      "Location": "CA-QC-Montreal",
+      "Region": "North America",
+      "URL": "https://datasciencecareers-analysisgroup.icims.com/jobs/3288/job",
+      "Source": "Career page iCIMS:datasciencecareers-analysisgroup",
+      "Status": "Confirmed official posting"
+    },
+    {
+      "Company": "BDO (Transfer Pricing)",
+      "Category": "Transfer Pricing & Valuation",
+      "Title": "Tax Intern, Transfer Pricing - Summer 2027 (Boston)",
+      "Location": "Boston, MA, United States",
+      "Region": "North America",
+      "URL": "https://ebqb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BDOEntryLevelCareers/job/11921",
+      "Source": "Official ATS Oracle:ebqb/BDOEntryLevelCareers",
+      "Status": "Confirmed official posting"
+    }
+  ],
   "removed": [
     {
-      "Company": "Ankura",
+      "Company": "Analysis Group",
       "Category": "Litigation, Antitrust & Damages",
-      "Title": "University Intern, Disputes & Economics",
-      "Location": "Los Angeles, CA",
+      "Title": "Summer Associate Intern - Generalist (MBA/MA) (2027 Start Date)",
+      "Location": "US-MA-Boston | US-IL-Chicago | US-TX-Dallas | US-CO-Denver | US-CA-Los Angeles | US-NY-New York | US-CA-San Francisco | US-DC-Washington, DC",
       "Region": "North America",
-      "URL": "https://ankura.wd5.myworkdayjobs.com/Ankura/job/Los-Angeles-CA/University-Intern--Disputes---Economics_R104987",
-      "Source": "Official ATS Workday:ankura/Ankura",
+      "URL": "https://associatecareers-analysisgroup.icims.com/jobs/3071/job",
+      "Source": "Official ATS iCIMS:associatecareers-analysisgroup",
       "Status": "Confirmed official posting"
     },
     {
-      "Company": "Ankura",
-      "Category": "Litigation, Antitrust & Damages",
-      "Title": "University Intern, Disputes & Economics - Financial Services Advisory",
-      "Location": "New York, NY",
-      "Region": "North America",
-      "URL": "https://ankura.wd5.myworkdayjobs.com/Ankura/job/New-York-NY/University-Intern--Disputes---Economics---Financial-Services-Advisory_R104990",
-      "Source": "Official ATS Workday:ankura/Ankura",
-      "Status": "Confirmed official posting"
-    },
-    {
-      "Company": "Ankura",
-      "Category": "Litigation, Antitrust & Damages",
-      "Title": "University Intern, Disputes & Economics - Financial Services Disputes",
-      "Location": "Washington D.C.",
-      "Region": "North America",
-      "URL": "https://ankura.wd5.myworkdayjobs.com/Ankura/job/Washington-DC/University-Intern--Disputes---Economics---Financial-Services-Disputes_R104993",
-      "Source": "Official ATS Workday:ankura/Ankura",
-      "Status": "Confirmed official posting"
-    },
-    {
-      "Company": "Ankura",
-      "Category": "Litigation, Antitrust & Damages",
-      "Title": "University Intern, Disputes & Economics - Financial Services Disputes",
-      "Location": "New York, NY",
-      "Region": "North America",
-      "URL": "https://ankura.wd5.myworkdayjobs.com/Ankura/job/New-York-NY/University-Intern--Disputes---Economics---Financial-Services-Disputes_R104995",
-      "Source": "Official ATS Workday:ankura/Ankura",
-      "Status": "Confirmed official posting"
-    },
-    {
-      "Company": "Ankura",
-      "Category": "Litigation, Antitrust & Damages",
-      "Title": "University Intern, Disputes & Economics - Valuation & Transaction Advisory",
-      "Location": "Chicago, IL",
-      "Region": "North America",
-      "URL": "https://ankura.wd5.myworkdayjobs.com/Ankura/job/Chicago-IL/University-Intern--Disputes---Economics---Valuation---Transaction-Advisory_R104985",
-      "Source": "Official ATS Workday:ankura/Ankura",
-      "Status": "Confirmed official posting"
-    },
-    {
-      "Company": "Berkeley Research Group",
-      "Category": "Litigation, Antitrust & Damages",
-      "Title": "Intern (m/f/d) - Competition Economics (E.CA)",
-      "Location": "Berlin, GER",
-      "Region": "Europe",
-      "URL": "https://thinkbrg.wd5.myworkdayjobs.com/BRG_External_Career_Site/job/Berlin-GER/Intern--m-f-d----Competition-Economics--ECA-_JR101044",
-      "Source": "Official ATS Workday:thinkbrg/BRG_External_Career_Site",
-      "Status": "Confirmed official posting"
-    },
-    {
-      "Company": "Berkeley Research Group",
-      "Category": "Litigation, Antitrust & Damages",
-      "Title": "Internship - Competition Economics (April 2027 Start)",
-      "Location": "Brussels, BEL",
-      "Region": "Europe",
-      "URL": "https://thinkbrg.wd5.myworkdayjobs.com/BRG_External_Career_Site/job/Brussels-BEL/Internship---Competition-Economics--April-2027-Start-_JR101116",
-      "Source": "Official ATS Workday:thinkbrg/BRG_External_Career_Site",
-      "Status": "Confirmed official posting"
-    },
-    {
-      "Company": "Berkeley Research Group",
-      "Category": "Litigation, Antitrust & Damages",
-      "Title": "Internship - Competition Economics (German Speaker)",
-      "Location": "Brussels, BEL",
-      "Region": "Europe",
-      "URL": "https://thinkbrg.wd5.myworkdayjobs.com/BRG_External_Career_Site/job/Brussels-BEL/Internship---Competition-Economics--German-Speaker-_JR100948",
-      "Source": "Official ATS Workday:thinkbrg/BRG_External_Career_Site",
-      "Status": "Confirmed official posting"
-    },
-    {
-      "Company": "PwC (Economics / Transfer Pricing / Forensics)",
-      "Category": "Big 4 & Advisory Economics",
-      "Title": "Tax - Transfer Pricing Off-Cycle Internship (Jan - Jun 27)",
-      "Location": "Singapore",
-      "Region": "Asia",
-      "URL": "https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Singapore/Tax---Transfer-Pricing-Off-Cycle-Internship--Jan---Jun-27-_742311WD",
-      "Source": "Official ATS Workday:pwc/Global_Campus_Careers",
-      "Status": "Confirmed official posting"
-    },
-    {
-      "Company": "PwC (Economics / Transfer Pricing / Forensics)",
-      "Category": "Big 4 & Advisory Economics",
-      "Title": "Transfer Pricing Intern – January 2027",
-      "Location": "Genève",
-      "Region": "Remote / Unspecified",
-      "URL": "https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Genve/Transfer-Pricing-Intern---January-2027_759675WD",
-      "Source": "Official ATS Workday:pwc/Global_Campus_Careers",
-      "Status": "Confirmed official posting"
-    },
-    {
-      "Company": "Trinity Life Sciences",
-      "Category": "Health Economics & HEOR",
-      "Title": "VAP Summer Associate (Waltham)",
-      "Location": "Waltham, MA - Headquarters",
-      "Region": "North America",
-      "URL": "https://trinitylifesciences.wd108.myworkdayjobs.com/Trinity/job/Waltham-MA---Headquarters/VAP-Summer-Associate--Waltham-_JR100763",
-      "Source": "Official ATS Workday:trinitylifesciences/Trinity",
-      "Status": "Confirmed official posting"
-    },
-    {
-      "Company": "PwC (Economics / Transfer Pricing / Forensics)",
-      "Category": "Big 4 & Advisory Economics",
-      "Title": "Capital Projects & Economics - ambito Infrastrutture, Trasporti e Logistica - Intern | Milano [ADV]",
-      "Location": "Milan",
-      "Region": "Europe",
-      "URL": "https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Milan/Capital-Projects---Economics----ambito-Infrastrutture--Trasporti-e-Logistica---Intern----Milano--ADV-_765299WD",
-      "Source": "Official ATS Workday:pwc/Global_Campus_Careers",
-      "Status": "Confirmed official posting"
-    },
-    {
-      "Company": "Ankura",
-      "Category": "Litigation, Antitrust & Damages",
-      "Title": "University Intern, Disputes & Economics - Healthcare and Life Sciences",
-      "Location": "Washington D.C.",
-      "Region": "North America",
-      "URL": "https://ankura.wd5.myworkdayjobs.com/Ankura/job/Washington-DC/University-Intern--Disputes---Economics---Healthcare-and-Life-Sciences_R104981",
-      "Source": "Official ATS Workday:ankura/Ankura",
-      "Status": "Confirmed official posting"
-    },
-    {
-      "Company": "Ankura",
-      "Category": "Litigation, Antitrust & Damages",
-      "Title": "University Intern, Disputes & Economics - Healthcare and Life Sciences",
-      "Location": "Chicago, IL",
-      "Region": "North America",
-      "URL": "https://ankura.wd5.myworkdayjobs.com/Ankura/job/Chicago-IL/University-Intern--Disputes---Economics---Healthcare-and-Life-Sciences_R104974",
-      "Source": "Official ATS Workday:ankura/Ankura",
-      "Status": "Confirmed official posting"
-    },
-    {
-      "Company": "FTI Consulting (Economic Consulting)",
-      "Category": "Litigation, Antitrust & Damages",
-      "Title": "2027 Intern (Energy), Economic Regulation Advisory",
-      "Location": "Paris, France",
-      "Region": "Europe",
-      "URL": "https://fticonsulting.wd108.myworkdayjobs.com/FTIConsultingCareers/job/Paris-France/XMLNAME-2027-Intern--Energy---Economic-Regulation-Advisory_JR260063",
-      "Source": "Official ATS Workday:fticonsulting/FTIConsultingCareers",
-      "Status": "Confirmed official posting"
-    },
-    {
-      "Company": "ICF",
-      "Category": "Policy & Research Economics",
-      "Title": "2027 Summer Intern, Energy Markets and Policy (Reston, VA; Arlington, VA)",
-      "Location": "2 Locations",
-      "Region": "Remote / Unspecified",
-      "URL": "https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/Reston-VA/XMLNAME-2027-Summer-Intern--Energy-Markets-and-Policy--Reston--VA--Arlington--VA-_R2603249",
-      "Source": "Official ATS Workday:icf/ICFExternal_Career_Site",
-      "Status": "Confirmed official posting"
-    },
-    {
-      "Company": "Stout",
-      "Category": "Transfer Pricing & Valuation",
-      "Title": "Summer 2027 Intern - Disputes, Claims & Investigations: Cleveland, OH",
-      "Location": "",
-      "Region": "Remote / Unspecified",
-      "URL": "https://stout.wd5.myworkdayjobs.com/Stout-Careers/job/Cleveland-OH/Summer-2027-Intern---Disputes--Claims---Investigations--Cleveland--OH_r2181-2",
-      "Source": "Official ATS Workday:stout/Stout-Careers",
-      "Status": "Confirmed official posting"
-    },
-    {
-      "Company": "Stout",
-      "Category": "Transfer Pricing & Valuation",
-      "Title": "Summer 2027 Intern - Disputes, Claims & Investigations: San Diego",
-      "Location": "",
-      "Region": "Remote / Unspecified",
-      "URL": "https://stout.wd5.myworkdayjobs.com/Stout-Careers/job/San-Diego-CA/Summer-2027-Intern---Disputes--Claims---Investigations--San-Diego_r2184-2",
-      "Source": "Official ATS Workday:stout/Stout-Careers",
-      "Status": "Confirmed official posting"
-    },
-    {
-      "Company": "IQVIA (HEOR)",
-      "Category": "Health Economics & HEOR",
-      "Title": "卫生经济与真实世界洞察实习生 Health Economics & Real World Insights Intern",
-      "Location": "2 Locations",
-      "Region": "Remote / Unspecified",
-      "URL": "https://iqvia.wd1.myworkdayjobs.com/IQVIA/job/Shanghai-China/-Health-Economics---Real-World-Insights-Intern_R1535897",
-      "Source": "Official ATS Workday:iqvia/IQVIA",
-      "Status": "Confirmed official posting"
-    },
-    {
-      "Company": "PwC (Economics / Transfer Pricing / Forensics)",
-      "Category": "Big 4 & Advisory Economics",
-      "Title": "Capital Projects & Economics - ambito Infrastrutture, Trasporti e Logistica - Intern | Roma [ADV]",
-      "Location": "Rome",
-      "Region": "Europe",
-      "URL": "https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Rome/Capital-Projects---Economics-Intern---ambito-Infrastrutture--Trasporti-e-Logistica---Roma_721760WD-3",
-      "Source": "Official ATS Workday:pwc/Global_Campus_Careers",
-      "Status": "Confirmed official posting"
-    },
-    {
-      "Company": "Berkeley Research Group",
-      "Category": "Litigation, Antitrust & Damages",
-      "Title": "Intern - Competition Economics",
-      "Location": "Johannesburg, SA",
-      "Region": "Africa",
-      "URL": "https://thinkbrg.wd5.myworkdayjobs.com/BRG_External_Career_Site/job/Johannesburg-SA/Intern---Competition-Economics_JR101244",
-      "Source": "Official ATS Workday:thinkbrg/BRG_External_Career_Site",
-      "Status": "Confirmed official posting"
-    },
-    {
-      "Company": "Berkeley Research Group",
-      "Category": "Litigation, Antitrust & Damages",
-      "Title": "Summer Economist- 2027",
-      "Location": "2 Locations",
-      "Region": "Remote / Unspecified",
-      "URL": "https://thinkbrg.wd5.myworkdayjobs.com/BRG_External_Career_Site/job/Washington-DC/Economist-Intern--2027_JR101164",
-      "Source": "Official ATS Workday:thinkbrg/BRG_External_Career_Site",
-      "Status": "Confirmed official posting"
-    },
-    {
-      "Company": "PwC (Economics / Transfer Pricing / Forensics)",
-      "Category": "Big 4 & Advisory Economics",
-      "Title": "Stage - International Tax & Transfer Pricing - Brescia [TAX]",
-      "Location": "Brescia",
-      "Region": "Remote / Unspecified",
-      "URL": "https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Brescia/Stage---International-Tax---Transfer-Pricing---Brescia--TAX-_773805WD",
-      "Source": "Official ATS Workday:pwc/Global_Campus_Careers",
-      "Status": "Confirmed official posting"
-    },
-    {
-      "Company": "FTI Consulting (Economic Consulting)",
-      "Category": "Litigation, Antitrust & Damages",
-      "Title": "2027 Intern, Economic & Financial Consulting",
-      "Location": "Paris, France",
-      "Region": "Europe",
-      "URL": "https://fticonsulting.wd108.myworkdayjobs.com/FTIConsultingCareers/job/Paris-France/ET-2027--Intern--Economic---Financial-Consulting_JR261872",
-      "Source": "Official ATS Workday:fticonsulting/FTIConsultingCareers",
-      "Status": "Confirmed official posting"
-    },
-    {
-      "Company": "FTI Consulting (Economic Consulting)",
-      "Category": "Litigation, Antitrust & Damages",
-      "Title": "Intern, Economic & Financial Consulting",
-      "Location": "Madrid, Spain",
-      "Region": "Europe",
-      "URL": "https://fticonsulting.wd108.myworkdayjobs.com/FTIConsultingCareers/job/Madrid-Spain/Intern--Economic---Financial-Consulting_JR260682",
-      "Source": "Official ATS Workday:fticonsulting/FTIConsultingCareers",
-      "Status": "Confirmed official posting"
-    },
-    {
-      "Company": "PwC (Economics / Transfer Pricing / Forensics)",
-      "Category": "Big 4 & Advisory Economics",
-      "Title": "Stage - International Tax & Transfer Pricing - Milano [TAX]",
-      "Location": "Milan",
-      "Region": "Europe",
-      "URL": "https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Milan/Stage---International-Tax---Transfer-Pricing---Milano--TAX-_774911WD",
-      "Source": "Official ATS Workday:pwc/Global_Campus_Careers",
-      "Status": "Confirmed official posting"
-    },
-    {
-      "Company": "PwC (Economics / Transfer Pricing / Forensics)",
-      "Category": "Big 4 & Advisory Economics",
-      "Title": "Stage - Transfer Pricing - Roma [TAX]",
-      "Location": "Rome",
-      "Region": "Europe",
-      "URL": "https://pwc.wd3.myworkdayjobs.com/Global_Campus_Careers/job/Rome/Stage---Transfer-Pricing---Roma--TAX-_776731WD-1",
-      "Source": "Official ATS Workday:pwc/Global_Campus_Careers",
-      "Status": "Confirmed official posting"
-    },
-    {
-      "Company": "Frontier Economics",
-      "Category": "Competition & Regulatory (Europe)",
-      "Title": "2027 Economic Analyst Internship (Long-term) - Dublin",
-      "Location": "Dublin",
-      "Region": "Europe",
-      "URL": "https://frontiereconomics.wd3.myworkdayjobs.com/Frontier_Economics_Careers/job/Dublin/XMLNAME-2027-Economic-Analyst-Intern--Long-term----Dublin_JR10246",
-      "Source": "Official ATS Workday:frontiereconomics/Frontier_Economics_Careers",
-      "Status": "Confirmed official posting"
-    },
-    {
-      "Company": "Frontier Economics",
-      "Category": "Competition & Regulatory (Europe)",
-      "Title": "2027 Economic Internship (Short-term) - Dublin",
-      "Location": "Dublin",
-      "Region": "Europe",
-      "URL": "https://frontiereconomics.wd3.myworkdayjobs.com/Frontier_Economics_Careers/job/Dublin/XMLNAME-2027-Economic-Intern--Short-term----Dublin_JR10245",
-      "Source": "Official ATS Workday:frontiereconomics/Frontier_Economics_Careers",
+      "Company": "Aurora Energy Research",
+      "Category": "Energy & Environmental Economics",
+      "Title": "Energy Modelling Intern",
+      "Location": "São Paulo, Brazil",
+      "Region": "South America",
+      "URL": "https://careers.auroraer.com/en/postings/a60abede-6bfd-4587-8367-6970c649d9da",
+      "Source": "Official ATS Pinpoint:careers.auroraer.com",
       "Status": "Confirmed official posting"
     }
   ]

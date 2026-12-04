@@ -1,7 +1,7 @@
 # Entry-Level Econ Consulting Analyst Roles
 
-Scanned: 2026-12-03T15:47:15.852Z
-Roles: 22
+Scanned: 2026-12-04T21:26:35.459Z
+Roles: 23
 
 Full-time analyst / research analyst / associate roles aimed at new graduates, found on the same official boards as the internship scan.
 
@@ -20,19 +20,19 @@ Full-time analyst / research analyst / associate roles aimed at new graduates, f
 - **Oxford Economics** - [Research Associate - Thought Leadership - New York](https://careers.oxfordeconomics.com/en/postings/9bcbcc7c-719c-4d1a-91f3-f19ebf654943) - New York, US - Confirmed official posting (Official ATS Pinpoint:careers.oxfordeconomics.com): timing not stated in title; graduation years mentioned: 2025, 2026
 - **The Cadmus Group** - [Water Policy Junior Analyst - Entry Level](https://careers-cadmusgroup.icims.com/jobs/3251/job) - Arlington, VA, US | Boston, MA, US | Waltham, MA, US - Confirmed official posting (Official ATS iCIMS:careers-cadmusgroup): timing not stated in title
 
-### Europe (5)
+### Europe (4)
 
 - **Aurora Energy Research** - [Research Associate, Ireland](https://careers.auroraer.com/en/postings/f8966b28-4438-40b1-b526-55230a4acc34) - Oxford, UK - Confirmed official posting (Official ATS Pinpoint:careers.auroraer.com): timing not stated in title
 - **Cornerstone Research** - [Analyst, Brussels](https://ugbe-chire.icims.com/jobs/4082/job) - BE-Brussels - Confirmed official posting (Career page iCIMS:ugbe-chire): career_page=https://www.cornerstone.com/careers/analyst/ | timing not stated in title
-- **Frontier Economics** - [2027 Graduate Economic Analyst - Brussels](https://frontiereconomics.wd3.myworkdayjobs.com/Frontier_Economics_Careers/job/Brussels/XMLNAME-2027-Graduate-Economic-Analyst---Brussels_JR10255) - Brussels - Confirmed official posting (Official ATS Workday:frontiereconomics/Frontier_Economics_Careers): timing: 2027
-- **Frontier Economics** - [2027 Graduate Economic Analyst - Cologne](https://frontiereconomics.wd3.myworkdayjobs.com/Frontier_Economics_Careers/job/Cologne/XMLNAME-2027-Graduate-Economic-Analyst---Cologne_JR10251) - Cologne - Confirmed official posting (Official ATS Workday:frontiereconomics/Frontier_Economics_Careers): timing: 2027
+- **Oxford Economics** - [Analyst, Europe Healthcare Strategic Insights](https://careers.oxfordeconomics.com/en/postings/0cfd6a4e-b9f1-42f4-9d1a-0872af06e41e) - Remote, Austria - Confirmed official posting (Official ATS Pinpoint:careers.oxfordeconomics.com): timing not stated in title
 - **The Brattle Group** - [Research Analyst - International Arbitration - Madrid - Immediate Start](https://job-boards.greenhouse.io/thebrattlegroup/jobs/4744137005) - Madrid, Spain - Confirmed official posting (Official ATS Greenhouse:thebrattlegroup): timing not stated in title
 
-### Asia (3)
+### Asia (4)
 
 - **Analysis Group** - [Analyst - Health Care (HEOR, Epidemiology & Market Access) - Beijing (2027 Start Date)](https://analystcareers-analysisgroup.icims.com/jobs/2990/job) - Beijing, CN - Confirmed official posting (Official ATS iCIMS:analystcareers-analysisgroup): timing: 2027
 - **Aurora Energy Research** - [2028 Graduate Analyst Opportunity (Tokyo)](https://careers.auroraer.com/en/postings/36016ed0-32b1-44ac-8d33-0f5ae74932c9) - Tokyo, Japan - Confirmed official posting (Official ATS Pinpoint:careers.auroraer.com): timing: 2028
 - **Aurora Energy Research** - [Research Associate](https://careers.auroraer.com/en/postings/f564f5e6-867d-4bed-92ec-7b8ca70ffe31) - Tokyo, Japan - Confirmed official posting (Official ATS Pinpoint:careers.auroraer.com): timing not stated in title
+- **Oxford Economics** - [Junior Analyst, Healthcare Strategic Insights (Vietnam)](https://careers.oxfordeconomics.com/en/postings/25259067-c285-4427-9154-c8a4e1caa1ae) - Remote, Vietnam - Confirmed official posting (Official ATS Pinpoint:careers.oxfordeconomics.com): timing not stated in title
 
 ### Oceania (0)
 
@@ -42,9 +42,9 @@ _None._
 
 _None._
 
-### South America (0)
+### South America (1)
 
-_None._
+- **Oxford Economics** - [Junior Analyst, LATAM Healthcare Strategic Insights](https://careers.oxfordeconomics.com/en/postings/af079626-7711-4f6e-869e-6d2aa98321fa) - Remote, Colombia - Confirmed official posting (Official ATS Pinpoint:careers.oxfordeconomics.com): timing not stated in title
 
 ### Africa (0)
 

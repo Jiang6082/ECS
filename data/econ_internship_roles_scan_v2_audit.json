@@ -1,5 +1,5 @@
 {
-  "searchedAt": "2026-12-03T15:47:15.852Z",
+  "searchedAt": "2026-12-04T21:26:35.459Z",
   "companies": [
     "Analysis Group",
     "Cornerstone Research",
@@ -702,16 +702,21 @@
         ]
       },
       "unsupportedAts": [],
-      "boards": [],
-      "jobsSeen": 0,
+      "boards": [
+        {
+          "source": "Workday:stout/Stout-Experienced-Careers",
+          "jobsSeen": 38
+        }
+      ],
+      "jobsSeen": 38,
       "relevantRoles": 0
     },
     {
       "company": "Stout",
       "pageUrl": "https://stout.wd5.myworkdayjobs.com/Stout-Careers",
       "resolvedUrl": "https://stout.wd5.myworkdayjobs.com/Stout-Careers",
-      "pageOk": false,
-      "pageStatus": 429,
+      "pageOk": true,
+      "pageStatus": 200,
       "atsTokens": {
         "workday": [
           {
@@ -1056,8 +1061,7 @@
       "pageStatus": 200,
       "atsTokens": {
         "smartrecruiters": [
-          "JSHeldLLC",
-          "external-referrals"
+          "JSHeldLLC"
         ]
       },
       "unsupportedAts": [],
@@ -1065,10 +1069,6 @@
         {
           "source": "SmartRecruiters:JSHeldLLC",
           "jobsSeen": 106
-        },
-        {
-          "source": "SmartRecruiters:external-referrals",
-          "jobsSeen": 0
         }
       ],
       "jobsSeen": 106,
@@ -1174,57 +1174,33 @@
       "company": "HKA",
       "pageUrl": "https://careers.hka.com/",
       "resolvedUrl": "https://careers.hka.com/",
-      "pageOk": true,
-      "pageStatus": 200,
-      "atsTokens": {
-        "teamtailor": [
-          "hka",
-          "www"
-        ]
-      },
+      "pageOk": false,
+      "pageStatus": 0,
+      "atsTokens": {},
       "unsupportedAts": [],
-      "boards": [
-        {
-          "source": "Teamtailor:hka",
-          "jobsSeen": 20
-        }
-      ],
-      "jobsSeen": 20,
+      "boards": [],
+      "jobsSeen": 0,
       "relevantRoles": 0
     },
     {
       "company": "HKA",
       "pageUrl": "https://careers.hka.com/jobs",
       "resolvedUrl": "https://careers.hka.com/jobs",
-      "pageOk": true,
-      "pageStatus": 200,
-      "atsTokens": {
-        "teamtailor": [
-          "hka",
-          "www"
-        ]
-      },
+      "pageOk": false,
+      "pageStatus": 0,
+      "atsTokens": {},
       "unsupportedAts": [],
-      "boards": [
-        {
-          "source": "Teamtailor:hka",
-          "jobsSeen": 20
-        }
-      ],
-      "jobsSeen": 20,
+      "boards": [],
+      "jobsSeen": 0,
       "relevantRoles": 0
     },
     {
       "company": "Oxera",
       "pageUrl": "https://careers.oxera.com/jobs",
       "resolvedUrl": "https://careers.oxera.com/jobs",
-      "pageOk": true,
-      "pageStatus": 200,
-      "atsTokens": {
-        "teamtailor": [
-          "www"
-        ]
-      },
+      "pageOk": false,
+      "pageStatus": 0,
+      "atsTokens": {},
       "unsupportedAts": [],
       "boards": [],
       "jobsSeen": 0,
@@ -1681,9 +1657,13 @@
       "company": "Baringa",
       "pageUrl": "https://www.baringa.com/en/careers/experienced/",
       "resolvedUrl": "https://www.baringa.com/en/careers/experienced/",
-      "pageOk": false,
-      "pageStatus": 0,
-      "atsTokens": {},
+      "pageOk": true,
+      "pageStatus": 200,
+      "atsTokens": {
+        "greenhouse_eu": [
+          "baringa"
+        ]
+      },
       "unsupportedAts": [],
       "boards": [],
       "jobsSeen": 0,
@@ -1707,10 +1687,10 @@
       "boards": [
         {
           "source": "Greenhouse:baringa",
-          "jobsSeen": 99
+          "jobsSeen": 100
         }
       ],
-      "jobsSeen": 99,
+      "jobsSeen": 100,
       "relevantRoles": 0
     },
     {
@@ -2287,10 +2267,10 @@
       "boards": [
         {
           "source": "Greenhouse:americaninstitutesforresearch",
-          "jobsSeen": 11
+          "jobsSeen": 10
         }
       ],
-      "jobsSeen": 11,
+      "jobsSeen": 10,
       "relevantRoles": 0
     },
     {
@@ -2308,21 +2288,16 @@
         ]
       },
       "unsupportedAts": [],
-      "boards": [
-        {
-          "source": "Workday:urban/Urban-Careers",
-          "jobsSeen": 6
-        }
-      ],
-      "jobsSeen": 6,
+      "boards": [],
+      "jobsSeen": 0,
       "relevantRoles": 0
     },
     {
       "company": "Urban Institute",
       "pageUrl": "https://urban.wd115.myworkdayjobs.com/Urban-Careers/",
       "resolvedUrl": "https://urban.wd115.myworkdayjobs.com/Urban-Careers/",
-      "pageOk": false,
-      "pageStatus": 429,
+      "pageOk": true,
+      "pageStatus": 200,
       "atsTokens": {
         "workday": [
           {
@@ -2567,10 +2542,10 @@
       "boards": [
         {
           "source": "Greenhouse:acumen",
-          "jobsSeen": 11
+          "jobsSeen": 13
         }
       ],
-      "jobsSeen": 11,
+      "jobsSeen": 13,
       "relevantRoles": 0
     },
     {
@@ -2930,8 +2905,8 @@
       "company": "Grant Thornton (Transfer Pricing / Economics)",
       "pageUrl": "https://www.grants.gov/",
       "resolvedUrl": "https://www.grants.gov/",
-      "pageOk": false,
-      "pageStatus": 0,
+      "pageOk": true,
+      "pageStatus": 200,
       "atsTokens": {},
       "unsupportedAts": [],
       "boards": [],
@@ -2972,10 +2947,10 @@
       "boards": [
         {
           "source": "Oracle:ebqb/BDOExperiencedCareers",
-          "jobsSeen": 633
+          "jobsSeen": 638
         }
       ],
-      "jobsSeen": 633,
+      "jobsSeen": 638,
       "relevantRoles": 4
     },
     {
@@ -2993,13 +2968,8 @@
         ]
       },
       "unsupportedAts": [],
-      "boards": [
-        {
-          "source": "Workday:rsm/RSMCareers",
-          "jobsSeen": 60
-        }
-      ],
-      "jobsSeen": 60,
+      "boards": [],
+      "jobsSeen": 0,
       "relevantRoles": 0
     },
     {
@@ -3210,8 +3180,8 @@
       "company": "IQVIA (HEOR)",
       "pageUrl": "https://iqvia.wd1.myworkdayjobs.com/IQVIA/",
       "resolvedUrl": "https://iqvia.wd1.myworkdayjobs.com/IQVIA/",
-      "pageOk": false,
-      "pageStatus": 429,
+      "pageOk": true,
+      "pageStatus": 200,
       "atsTokens": {
         "workday": [
           {

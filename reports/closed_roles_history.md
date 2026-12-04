@@ -1,11 +1,16 @@
 # Closed / Removed Roles History
 
-Total closures recorded: 123
-Last updated: 2026-12-03T15:47:15.852Z
+Total closures recorded: 125
+Last updated: 2026-12-04T21:26:35.459Z
 
 Each role below was present in an earlier scan and absent in a later one. "Detected closed" is the first scan that no longer saw the posting; it actually came down sometime between the previous scan and that one. Roles later seen open again are annotated as reopened.
 
 ## Closures By Date Detected
+
+### 2026-12-04 (2)
+
+- **Analysis Group** - [Summer Associate Intern - Generalist (MBA/MA) (2027 Start Date)](https://associatecareers-analysisgroup.icims.com/jobs/3071/job) - US-MA-Boston | US-IL-Chicago | US-TX-Dallas | US-CO-Denver | US-CA-Los Angeles | US-NY-New York | US-CA-San Francisco | US-DC-Washington, DC
+- **Aurora Energy Research** - [Energy Modelling Intern](https://careers.auroraer.com/en/postings/a60abede-6bfd-4587-8367-6970c649d9da) - São Paulo, Brazil
 
 ### 2026-12-03 (25)
 
