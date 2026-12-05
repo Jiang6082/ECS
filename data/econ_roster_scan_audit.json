@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-04T21:27:46.382Z",
-  "scanStartedAt": "2026-12-04T21:26:35.459Z",
+  "generatedAt": "2026-12-05T21:15:40.626Z",
+  "scanStartedAt": "2026-12-05T21:14:28.875Z",
   "sourceRosterEntries": 232,
   "canonicalCompanies": 232,
   "counts": {
-    "matching-role-found": 17,
-    "confirmed-no-open-postings": 8,
-    "confirmed-openings-no-matching-role": 26,
-    "could-not-fully-verify": 181
+    "matching-role-found": 18,
+    "confirmed-no-open-postings": 9,
+    "confirmed-openings-no-matching-role": 28,
+    "could-not-fully-verify": 177
   },
   "companies": [
     {
@@ -46,7 +46,7 @@
         "Compass Lexecon"
       ],
       "category": "Litigation, Antitrust & Damages",
-      "status": "could-not-fully-verify",
+      "status": "matching-role-found",
       "careerPages": [
         "https://www.compasslexecon.com/careers/students-graduates"
       ],
@@ -258,7 +258,7 @@
         "Guidehouse"
       ],
       "category": "Litigation, Antitrust & Damages",
-      "status": "confirmed-openings-no-matching-role",
+      "status": "could-not-fully-verify",
       "careerPages": [
         "https://guidehouse.com/careers/internship"
       ],
@@ -288,7 +288,7 @@
         "Stout"
       ],
       "category": "Transfer Pricing & Valuation",
-      "status": "confirmed-openings-no-matching-role",
+      "status": "confirmed-no-open-postings",
       "careerPages": [
         "https://www.stout.com/en/careers",
         "https://www.stout.com/en/careers/search",
@@ -296,7 +296,7 @@
       ],
       "livePages": 3,
       "attemptedPages": 3,
-      "jobsSeen": 38,
+      "jobsSeen": 0,
       "relevantRoles": 0
     },
     {
@@ -851,7 +851,7 @@
       "careerPages": [
         "https://www.summitsalonacademyportland.com/"
       ],
-      "livePages": 1,
+      "livePages": 0,
       "attemptedPages": 1,
       "jobsSeen": 0,
       "relevantRoles": 0
@@ -977,14 +977,14 @@
         "HKA"
       ],
       "category": "Litigation, Antitrust & Damages",
-      "status": "could-not-fully-verify",
+      "status": "confirmed-openings-no-matching-role",
       "careerPages": [
         "https://careers.hka.com/",
         "https://careers.hka.com/jobs"
       ],
-      "livePages": 0,
+      "livePages": 2,
       "attemptedPages": 2,
-      "jobsSeen": 0,
+      "jobsSeen": 20,
       "relevantRoles": 0
     },
     {
@@ -997,7 +997,7 @@
       "careerPages": [
         "https://careers.oxera.com/jobs"
       ],
-      "livePages": 0,
+      "livePages": 1,
       "attemptedPages": 1,
       "jobsSeen": 0,
       "relevantRoles": 0
@@ -1394,9 +1394,11 @@
       ],
       "category": "Macro & Economic Research",
       "status": "could-not-fully-verify",
-      "careerPages": [],
-      "livePages": 0,
-      "attemptedPages": 0,
+      "careerPages": [
+        "https://www.pantheonroma.com/en/"
+      ],
+      "livePages": 1,
+      "attemptedPages": 1,
       "jobsSeen": 0,
       "relevantRoles": 0
     },
@@ -1848,9 +1850,11 @@
       ],
       "category": "Competition & Regulatory (Europe)",
       "status": "could-not-fully-verify",
-      "careerPages": [],
-      "livePages": 0,
-      "attemptedPages": 0,
+      "careerPages": [
+        "https://www.biggarcountry.ca/"
+      ],
+      "livePages": 1,
+      "attemptedPages": 1,
       "jobsSeen": 0,
       "relevantRoles": 0
     },
@@ -2288,7 +2292,7 @@
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 10,
+      "jobsSeen": 11,
       "relevantRoles": 0
     },
     {
@@ -2303,7 +2307,7 @@
         "https://urban.wd115.myworkdayjobs.com/Urban-Careers/",
         "https://www.urban.org/tags/job-opportunities"
       ],
-      "livePages": 3,
+      "livePages": 1,
       "attemptedPages": 3,
       "jobsSeen": 6,
       "relevantRoles": 0
@@ -2365,7 +2369,7 @@
       "careerPages": [
         "https://econsultsolutions.com/careers/"
       ],
-      "livePages": 1,
+      "livePages": 0,
       "attemptedPages": 1,
       "jobsSeen": 0,
       "relevantRoles": 0
@@ -2530,7 +2534,7 @@
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 13,
+      "jobsSeen": 14,
       "relevantRoles": 0
     },
     {
@@ -2760,7 +2764,7 @@
         "Wood Mackenzie"
       ],
       "category": "Energy & Environmental Economics",
-      "status": "could-not-fully-verify",
+      "status": "confirmed-openings-no-matching-role",
       "careerPages": [
         "https://www.woodmac.com/careers/overview/",
         "https://woodmac.wd3.myworkdayjobs.com/woodmaccareers",
@@ -2934,7 +2938,7 @@
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 638,
+      "jobsSeen": 640,
       "relevantRoles": 4
     },
     {
@@ -3130,7 +3134,7 @@
         "https://jobs.iqvia.com/en",
         "https://iqvia.wd1.myworkdayjobs.com/IQVIA/"
       ],
-      "livePages": 1,
+      "livePages": 0,
       "attemptedPages": 2,
       "jobsSeen": 0,
       "relevantRoles": 0
@@ -3252,7 +3256,7 @@
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 0,
+      "jobsSeen": 40,
       "relevantRoles": 0
     },
     {
@@ -3261,7 +3265,7 @@
         "Trinity Life Sciences"
       ],
       "category": "Health Economics & HEOR",
-      "status": "could-not-fully-verify",
+      "status": "confirmed-openings-no-matching-role",
       "careerPages": [
         "https://www.trinitychurch.com/"
       ],
@@ -3429,7 +3433,7 @@
         "S&P Global (Economics)"
       ],
       "category": "Macro & Economic Research",
-      "status": "could-not-fully-verify",
+      "status": "confirmed-openings-no-matching-role",
       "careerPages": [],
       "livePages": 0,
       "attemptedPages": 0,

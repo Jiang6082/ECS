@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T21:26:35.461Z",
+  "generatedAt": "2026-12-05T21:14:28.876Z",
   "companies": {
     "Analysis Group": {
       "careerPages": [
@@ -533,8 +533,10 @@
       "updatedAt": "2026-09-27T00:00:00.000Z"
     },
     "Pantheon Macroeconomics": {
-      "careerPages": [],
-      "updatedAt": "2026-09-27T00:00:00.000Z"
+      "careerPages": [
+        "https://www.pantheonroma.com/en/"
+      ],
+      "updatedAt": "2026-12-05T21:14:28.876Z"
     },
     "Volterra Partners": {
       "careerPages": [
@@ -708,8 +710,10 @@
       "updatedAt": "2026-09-28T20:04:07.317Z"
     },
     "BiGGAR Economics": {
-      "careerPages": [],
-      "updatedAt": "2026-09-27T00:00:00.000Z"
+      "careerPages": [
+        "https://www.biggarcountry.ca/"
+      ],
+      "updatedAt": "2026-12-05T21:14:28.876Z"
     },
     "Metro Dynamics": {
       "careerPages": [

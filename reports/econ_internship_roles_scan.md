@@ -1,10 +1,10 @@
 # Econ Consulting Internship Scan (v1: ATS boards)
 
-Scanned: 2026-12-04T21:26:15.397Z
+Scanned: 2026-12-05T21:14:01.843Z
 Firms in universe: 232
-Firms with at least one live ATS board: 49
-Internship roles: 57
-Entry-level analyst roles: 22
+Firms with at least one live ATS board: 52
+Internship roles: 70
+Entry-level analyst roles: 23
 
 Criteria: open posting on an official ATS board; internship / summer analyst / summer associate / placement wording; economics-consulting function (large multi-practice firms must also match an economics, disputes, transfer-pricing, policy or HEOR keyword); excludes PhD/MBA/JD-only, recruiting events, and titles dated for past cycles.
 
@@ -35,8 +35,21 @@ Criteria: open posting on an official ATS board; internship / summer analyst / s
 - **Charles River Associates** — [Intern (European Competition practice)](https://job-boards.greenhouse.io/charlesriverassociates/jobs/8420886) — Paris, France (Official ATS Greenhouse:charlesriverassociates; timing not stated in title)
 - **Charles River Associates** — [Intern (European Competition practice) - m/f/d](https://job-boards.greenhouse.io/charlesriverassociates/jobs/5174914) — Munich, Germany (Official ATS Greenhouse:charlesriverassociates; timing not stated in title)
 - **Charles River Associates** — [Praktikant/in, Life Sciences Strategieberatung/Life Sciences Intern (2027 Start) - m/w/d](https://job-boards.greenhouse.io/charlesriverassociates/jobs/8300673) — Munich, Germany (Official ATS Greenhouse:charlesriverassociates; timing: 2027)
+- **Compass Lexecon** — [Intern | Competition Practice | Berlin](https://fticonsulting.wd108.myworkdayjobs.com/CompassLexeconCareers/job/Berlin-Germany/Intern---Competition-Practice---Berlin_JR261308) — Berlin, Germany (Official ATS Workday:fticonsulting/CompassLexeconCareers; timing not stated in title)
+- **Compass Lexecon** — [Intern | Competition Practice | Brussels](https://fticonsulting.wd108.myworkdayjobs.com/CompassLexeconCareers/job/Brussels-Belgium/Intern---Competition-Practice---Brussels_JR261310) — Brussels, Belgium (Official ATS Workday:fticonsulting/CompassLexeconCareers; timing not stated in title)
+- **Compass Lexecon** — [Intern | Competition Practice | Düsseldorf](https://fticonsulting.wd108.myworkdayjobs.com/CompassLexeconCareers/job/Dusseldorf-Germany/Intern---Competition-Practice---Dsseldorf_JR261312) — Dusseldorf, Germany (Official ATS Workday:fticonsulting/CompassLexeconCareers; timing not stated in title)
+- **Compass Lexecon** — [Intern | Competition Practice | Madrid](https://fticonsulting.wd108.myworkdayjobs.com/CompassLexeconCareers/job/Madrid-Spain/Intern---Competition-Practice---Madrid_JR261344) — Madrid, Spain (Official ATS Workday:fticonsulting/CompassLexeconCareers; timing not stated in title)
+- **Compass Lexecon** — [Intern | Competition Practice | Milan](https://fticonsulting.wd108.myworkdayjobs.com/CompassLexeconCareers/job/Milan-Italy/Intern---Competition-Practice---Milan_JR261355) — Milan, Italy (Official ATS Workday:fticonsulting/CompassLexeconCareers; timing not stated in title)
+- **Compass Lexecon** — [Intern | Competition Practice | Paris](https://fticonsulting.wd108.myworkdayjobs.com/CompassLexeconCareers/job/Paris-France/Intern---Competition-Practice---Paris_JR261357) — Paris, France (Official ATS Workday:fticonsulting/CompassLexeconCareers; timing not stated in title)
+- **Compass Lexecon** — [Intern | Energy Practice | Berlin](https://fticonsulting.wd108.myworkdayjobs.com/CompassLexeconCareers/job/Berlin-Germany/Intern---Energy-Practice---Berlin_JR260415) — Berlin, Germany (Official ATS Workday:fticonsulting/CompassLexeconCareers; timing not stated in title)
+- **Compass Lexecon** — [Intern | Energy Practice | Helsinki](https://fticonsulting.wd108.myworkdayjobs.com/CompassLexeconCareers/job/Helsinki-Finland/Intern---Energy-Practice---Helsinki_JR260519) — Helsinki, Finland (Official ATS Workday:fticonsulting/CompassLexeconCareers; timing not stated in title)
+- **Compass Lexecon** — [Intern | Energy Practice | London](https://fticonsulting.wd108.myworkdayjobs.com/CompassLexeconCareers/job/London-United-Kingdom/Intern---Energy-Practice---London_JR261417) — London, United Kingdom (Official ATS Workday:fticonsulting/CompassLexeconCareers; timing not stated in title)
+- **Compass Lexecon** — [Intern | Energy Practice | Paris](https://fticonsulting.wd108.myworkdayjobs.com/CompassLexeconCareers/job/Paris-France/Intern---Energy-Practice---Paris_JR261413) — Paris, France (Official ATS Workday:fticonsulting/CompassLexeconCareers; timing not stated in title)
+- **Compass Lexecon** — [Summer Intern | Competition Practice | London](https://fticonsulting.wd108.myworkdayjobs.com/CompassLexeconCareers/job/London-United-Kingdom/Summer-Intern---Competition-Practice---London_JR261342) — London, United Kingdom (Official ATS Workday:fticonsulting/CompassLexeconCareers; timing: Summer)
 - **E.CA Economics** — [Intern at Economics Consultancy (m/f/d)](https://e-ca.jobs.personio.de/job/369975) — Berlin (Official ATS Personio:e-ca; timing not stated in title)
 - **Energy + Environmental Economics (E3)** — [2027 Consulting Internship](https://jobs.lever.co/ethree/4e029b3e-2c44-4f90-a04c-3980f4dedd57) — San Francisco, CA; Boston, MA; New York, NY; Calgary, Alberta (Official ATS Lever:ethree; timing: 2027)
+- **FTI Consulting (Economic Consulting)** — [2027 Intern (Energy), Economic Regulation Advisory](https://fticonsulting.wd108.myworkdayjobs.com/FTIConsultingCareers/job/Paris-France/XMLNAME-2027-Intern--Energy---Economic-Regulation-Advisory_JR260063) — Paris, France (Official ATS Workday:fticonsulting/FTIConsultingCareers; timing: 2027)
+- **FTI Consulting (Economic Consulting)** — [2027 Intern, Economic & Financial Consulting](https://fticonsulting.wd108.myworkdayjobs.com/FTIConsultingCareers/job/Paris-France/ET-2027--Intern--Economic---Financial-Consulting_JR261872) — Paris, France (Official ATS Workday:fticonsulting/FTIConsultingCareers; timing: 2027)
 - **FTI Consulting (Economic Consulting)** — [Intern, Economic Consulting](https://fticonsulting.wd108.myworkdayjobs.com/FTIConsultingCareers/job/Bogota-Colombia/Intern--Economic-Consulting_JR261985) — Bogota, Colombia (Official ATS Workday:fticonsulting/FTIConsultingCareers; timing not stated in title)
 - **FTI Consulting (Economic Consulting)** — [Praktikant (m/w/d), Valuation & IP](https://fticonsulting.wd108.myworkdayjobs.com/FTIConsultingCareers/job/Frankfurt-Germany/Praktikant--m-w-d---Valuation---IP_JR260651) — 2 Locations (Official ATS Workday:fticonsulting/FTIConsultingCareers; timing not stated in title)
 - **HR&A Advisors** — [2027 Summer Analyst Internship, Housing Affordability](https://hraadvisors.applytojob.com/apply/YNIOvLjcnS/2027-Summer-Analyst-Internship-Housing-Affordability) — New York, NY (Official ATS JazzHR:hraadvisors; timing: 2027 Summer)
@@ -90,16 +103,17 @@ Criteria: open posting on an official ATS board; internship / summer analyst / s
 - **Oxford Economics** — [Junior Analyst, Healthcare Strategic Insights (Vietnam)](https://careers.oxfordeconomics.com/en/postings/25259067-c285-4427-9154-c8a4e1caa1ae) — Remote, Vietnam (Official ATS Pinpoint:careers.oxfordeconomics.com)
 - **Oxford Economics** — [Junior Analyst, LATAM Healthcare Strategic Insights](https://careers.oxfordeconomics.com/en/postings/af079626-7711-4f6e-869e-6d2aa98321fa) — Remote, Colombia (Official ATS Pinpoint:careers.oxfordeconomics.com)
 - **Oxford Economics** — [Research Associate - Thought Leadership - New York](https://careers.oxfordeconomics.com/en/postings/9bcbcc7c-719c-4d1a-91f3-f19ebf654943) — New York, US (Official ATS Pinpoint:careers.oxfordeconomics.com)
+- **S&P Global (Economics)** — [Modeling Analyst- Assistant Economist](https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/Mexico-City-MX/Modeling-Analyst--Assistant-Economist_332926-1) — Mexico City, MX (Official ATS Workday:spgi/SPGI_Careers)
 - **The Brattle Group** — [Research Analyst - International Arbitration - Madrid - Immediate Start](https://job-boards.greenhouse.io/thebrattlegroup/jobs/4744137005) — Madrid, Spain (Official ATS Greenhouse:thebrattlegroup)
 - **The Cadmus Group** — [Water Policy Junior Analyst - Entry Level](https://careers-cadmusgroup.icims.com/jobs/3251/job) — US (Official ATS iCIMS:careers-cadmusgroup)
 
 ## Firms Without A Live ATS Board (v1)
 
-- Compass Lexecon
 - Bates White
 - Berkeley Research Group
 - Intensity
 - Ankura
+- Guidehouse
 - Kroll
 - Houlihan Lokey (Dispute Resolution Consulting)
 - Global Economics Group
@@ -240,7 +254,6 @@ Criteria: open posting on an official ATS board; internship / summer analyst / s
 - Concentric Energy Advisors
 - ScottMadden
 - Demand Side Analytics
-- Wood Mackenzie
 - Resources for the Future
 - Rhodium Group
 - Potomac Economics
@@ -268,7 +281,6 @@ Criteria: open posting on an official ATS board; internship / summer analyst / s
 - Genesis Research Group
 - Lumanity
 - Xcenda (Cencora)
-- Trinity Life Sciences
 - OPEN Health
 - Medicus Economics
 - KNG Health Consulting
@@ -277,4 +289,3 @@ Criteria: open posting on an official ATS board; internship / summer analyst / s
 - Health Advances
 - Wakely Consulting Group
 - Moody's Analytics (Economics)
-- S&P Global (Economics)

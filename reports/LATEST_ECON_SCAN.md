@@ -1,23 +1,23 @@
 # ECS Latest Econ Consulting Scan
 
-Last updated: 2026-12-04T21:26:35.459Z
+Last updated: 2026-12-05T21:14:28.875Z
 
 ## Summary
 
 - Firms searched: 232
-- Career pages checked: 226
-- Current internship roles: 60
-- Entry-level analyst roles: 23 ([list](econ_entry_level_roles.md))
-- New stable job URLs since previous scan: 3
+- Career pages checked: 228
+- Current internship roles: 73
+- Entry-level analyst roles: 24 ([list](econ_entry_level_roles.md))
+- New stable job URLs since previous scan: 2
 - No longer present since previous scan: 2
-- Firms with matching roles: 17
-- Confirmed no open postings: 8
-- Openings but no matching role: 26
-- Could not fully verify: 181
+- Firms with matching roles: 18
+- Confirmed no open postings: 9
+- Openings but no matching role: 28
+- Could not fully verify: 177
 
 ## Internships By Practice Area
 
-- Litigation, Antitrust & Damages: 42
+- Litigation, Antitrust & Damages: 55
 - Policy & Research Economics: 5
 - Energy & Environmental Economics: 4
 - Transfer Pricing & Valuation: 3
@@ -27,11 +27,9 @@ Last updated: 2026-12-04T21:26:35.459Z
 
 ## New Roles Since Previous Scan
 
-### North America (3)
+### North America (0)
 
-- **Analysis Group** - [Data Science Intern (Master's) - Boston (2027 Start Date)](https://datasciencecareers-analysisgroup.icims.com/jobs/3287/job) - US-MA-Boston
-- **Analysis Group** - [Data Science Intern (Master's) - Montreal (2027 Start Date) | Stage - Scientifique des données (diplôme de maîtrise) - Montréal (Date de début 2027)](https://datasciencecareers-analysisgroup.icims.com/jobs/3288/job) - CA-QC-Montreal
-- **BDO (Transfer Pricing)** - [Tax Intern, Transfer Pricing - Summer 2027 (Boston)](https://ebqb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BDOEntryLevelCareers/job/11921) - Boston, MA, United States
+_None._
 
 ### Europe (0)
 
@@ -49,9 +47,9 @@ _None._
 
 _None._
 
-### South America (0)
+### South America (1)
 
-_None._
+- **FTI Consulting (Economic Consulting)** - [Intern, Economic Consulting](https://fticonsulting.wd108.myworkdayjobs.com/FTIConsultingCareers/job/Bogota-Colombia/Intern--Economic-Consulting_JR261985) - Bogota, Colombia
 
 ### Africa (0)
 
@@ -61,14 +59,14 @@ _None._
 
 _None._
 
-### Remote / Unspecified (0)
+### Remote / Unspecified (1)
 
-_None._
+- **Oxford Economics** - [Junior Analyst, APAC Healthcare Strategic Insights (Internship)](https://careers.oxfordeconomics.com/en/postings/99b7d294-5300-4554-b954-86682a0ba927) - Remote
 
 ## No Longer Present
 
-- **Analysis Group** - [Summer Associate Intern - Generalist (MBA/MA) (2027 Start Date)](https://associatecareers-analysisgroup.icims.com/jobs/3071/job) - US-MA-Boston | US-IL-Chicago | US-TX-Dallas | US-CO-Denver | US-CA-Los Angeles | US-NY-New York | US-CA-San Francisco | US-DC-Washington, DC
-- **Aurora Energy Research** - [Energy Modelling Intern](https://careers.auroraer.com/en/postings/a60abede-6bfd-4587-8367-6970c649d9da) - São Paulo, Brazil
+- **Charles River Associates** - [Analyst Intern (Labor & Employment practice) - Winter/Spring 2027](https://job-boards.greenhouse.io/charlesriverassociates/jobs/8243522) - College Station, TX, United States; Tallahassee, FL, United States
+- **ICF** - [Energy Market Intern](https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/New-Delhi-India/Energy-Market-Intern_R2603883) - 2 Locations
 
 ## Full Reports
 

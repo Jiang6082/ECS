@@ -1,5 +1,5 @@
 {
-  "searchedAt": "2026-12-04T21:26:35.459Z",
+  "searchedAt": "2026-12-05T21:14:28.875Z",
   "companies": [
     "Analysis Group",
     "Cornerstone Research",
@@ -258,7 +258,6 @@
     "Europe Economics",
     "Polynomics",
     "Perspective Economics",
-    "Pantheon Macroeconomics",
     "Lexonomics",
     "CE Delft",
     "Decisio",
@@ -268,7 +267,6 @@
     "Prometeia",
     "Indecon",
     "SQW",
-    "BiGGAR Economics",
     "The Centre for International Economics",
     "Oakley Greenwood",
     "Mandala Partners",
@@ -702,13 +700,8 @@
         ]
       },
       "unsupportedAts": [],
-      "boards": [
-        {
-          "source": "Workday:stout/Stout-Experienced-Careers",
-          "jobsSeen": 38
-        }
-      ],
-      "jobsSeen": 38,
+      "boards": [],
+      "jobsSeen": 0,
       "relevantRoles": 0
     },
     {
@@ -906,7 +899,7 @@
     {
       "company": "Applied Economics Consulting Group",
       "pageUrl": "https://jobs.applied.com/",
-      "resolvedUrl": "https://jobs.applied.com/us/en",
+      "resolvedUrl": "https://jobs.applied.com/ca/en",
       "pageOk": true,
       "pageStatus": 200,
       "atsTokens": {},
@@ -1090,8 +1083,8 @@
       "company": "Summit Consulting",
       "pageUrl": "https://www.summitsalonacademyportland.com/",
       "resolvedUrl": "https://www.summitsalonacademyportland.com/",
-      "pageOk": true,
-      "pageStatus": 200,
+      "pageOk": false,
+      "pageStatus": 403,
       "atsTokens": {},
       "unsupportedAts": [],
       "boards": [],
@@ -1174,33 +1167,57 @@
       "company": "HKA",
       "pageUrl": "https://careers.hka.com/",
       "resolvedUrl": "https://careers.hka.com/",
-      "pageOk": false,
-      "pageStatus": 0,
-      "atsTokens": {},
+      "pageOk": true,
+      "pageStatus": 200,
+      "atsTokens": {
+        "teamtailor": [
+          "hka",
+          "www"
+        ]
+      },
       "unsupportedAts": [],
-      "boards": [],
-      "jobsSeen": 0,
+      "boards": [
+        {
+          "source": "Teamtailor:hka",
+          "jobsSeen": 20
+        }
+      ],
+      "jobsSeen": 20,
       "relevantRoles": 0
     },
     {
       "company": "HKA",
       "pageUrl": "https://careers.hka.com/jobs",
       "resolvedUrl": "https://careers.hka.com/jobs",
-      "pageOk": false,
-      "pageStatus": 0,
-      "atsTokens": {},
+      "pageOk": true,
+      "pageStatus": 200,
+      "atsTokens": {
+        "teamtailor": [
+          "hka",
+          "www"
+        ]
+      },
       "unsupportedAts": [],
-      "boards": [],
-      "jobsSeen": 0,
+      "boards": [
+        {
+          "source": "Teamtailor:hka",
+          "jobsSeen": 20
+        }
+      ],
+      "jobsSeen": 20,
       "relevantRoles": 0
     },
     {
       "company": "Oxera",
       "pageUrl": "https://careers.oxera.com/jobs",
       "resolvedUrl": "https://careers.oxera.com/jobs",
-      "pageOk": false,
-      "pageStatus": 0,
-      "atsTokens": {},
+      "pageOk": true,
+      "pageStatus": 200,
+      "atsTokens": {
+        "teamtailor": [
+          "www"
+        ]
+      },
       "unsupportedAts": [],
       "boards": [],
       "jobsSeen": 0,
@@ -1520,6 +1537,18 @@
       "resolvedUrl": "https://www.fathom-consulting.com/career-enquiries/",
       "pageOk": false,
       "pageStatus": 404,
+      "atsTokens": {},
+      "unsupportedAts": [],
+      "boards": [],
+      "jobsSeen": 0,
+      "relevantRoles": 0
+    },
+    {
+      "company": "Pantheon Macroeconomics",
+      "pageUrl": "https://www.pantheonroma.com/en/",
+      "resolvedUrl": "https://www.pantheonroma.com/en/",
+      "pageOk": true,
+      "pageStatus": 200,
       "atsTokens": {},
       "unsupportedAts": [],
       "boards": [],
@@ -1935,6 +1964,18 @@
       "relevantRoles": 0
     },
     {
+      "company": "BiGGAR Economics",
+      "pageUrl": "https://www.biggarcountry.ca/",
+      "resolvedUrl": "https://www.biggarcountry.ca/",
+      "pageOk": true,
+      "pageStatus": 200,
+      "atsTokens": {},
+      "unsupportedAts": [],
+      "boards": [],
+      "jobsSeen": 0,
+      "relevantRoles": 0
+    },
+    {
       "company": "Metro Dynamics",
       "pageUrl": "https://www.metrostate.edu/students",
       "resolvedUrl": "https://www.metrostate.edu/students",
@@ -2267,26 +2308,19 @@
       "boards": [
         {
           "source": "Greenhouse:americaninstitutesforresearch",
-          "jobsSeen": 10
+          "jobsSeen": 11
         }
       ],
-      "jobsSeen": 10,
+      "jobsSeen": 11,
       "relevantRoles": 0
     },
     {
       "company": "Urban Institute",
       "pageUrl": "https://www.urban.org/about/careers",
       "resolvedUrl": "https://www.urban.org/about/careers",
-      "pageOk": true,
-      "pageStatus": 200,
-      "atsTokens": {
-        "workday": [
-          {
-            "host": "urban.wd115.myworkdayjobs.com",
-            "site": "Urban-Careers"
-          }
-        ]
-      },
+      "pageOk": false,
+      "pageStatus": 403,
+      "atsTokens": {},
       "unsupportedAts": [],
       "boards": [],
       "jobsSeen": 0,
@@ -2320,8 +2354,8 @@
       "company": "Urban Institute",
       "pageUrl": "https://www.urban.org/tags/job-opportunities",
       "resolvedUrl": "https://www.urban.org/tags/job-opportunities",
-      "pageOk": true,
-      "pageStatus": 200,
+      "pageOk": false,
+      "pageStatus": 403,
       "atsTokens": {},
       "unsupportedAts": [],
       "boards": [],
@@ -2398,8 +2432,8 @@
       "company": "Econsult Solutions",
       "pageUrl": "https://econsultsolutions.com/careers/",
       "resolvedUrl": "https://econsultsolutions.com/careers/",
-      "pageOk": true,
-      "pageStatus": 200,
+      "pageOk": false,
+      "pageStatus": 403,
       "atsTokens": {},
       "unsupportedAts": [],
       "boards": [],
@@ -2542,10 +2576,10 @@
       "boards": [
         {
           "source": "Greenhouse:acumen",
-          "jobsSeen": 13
+          "jobsSeen": 14
         }
       ],
-      "jobsSeen": 13,
+      "jobsSeen": 14,
       "relevantRoles": 0
     },
     {
@@ -2947,10 +2981,10 @@
       "boards": [
         {
           "source": "Oracle:ebqb/BDOExperiencedCareers",
-          "jobsSeen": 638
+          "jobsSeen": 640
         }
       ],
-      "jobsSeen": 638,
+      "jobsSeen": 640,
       "relevantRoles": 4
     },
     {
@@ -3180,8 +3214,8 @@
       "company": "IQVIA (HEOR)",
       "pageUrl": "https://iqvia.wd1.myworkdayjobs.com/IQVIA/",
       "resolvedUrl": "https://iqvia.wd1.myworkdayjobs.com/IQVIA/",
-      "pageOk": true,
-      "pageStatus": 200,
+      "pageOk": false,
+      "pageStatus": 429,
       "atsTokens": {
         "workday": [
           {
@@ -3332,8 +3366,13 @@
         ]
       },
       "unsupportedAts": [],
-      "boards": [],
-      "jobsSeen": 0,
+      "boards": [
+        {
+          "source": "Workday:myhrabc/Global",
+          "jobsSeen": 40
+        }
+      ],
+      "jobsSeen": 40,
       "relevantRoles": 0
     },
     {

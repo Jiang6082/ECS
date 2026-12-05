@@ -1,5 +1,27 @@
 [
   {
+    "Company": "Charles River Associates",
+    "Title": "Analyst Intern (Labor & Employment practice) - Winter/Spring 2027",
+    "Location": "College Station, TX, United States; Tallahassee, FL, United States",
+    "Region": "North America",
+    "URL": "https://job-boards.greenhouse.io/charlesriverassociates/jobs/8243522",
+    "Source": "Official ATS Greenhouse:charlesriverassociates",
+    "Status": "Confirmed official posting",
+    "lastSeenOpenAt": "2026-12-04T21:26:35.459Z",
+    "detectedClosedAt": "2026-12-05T21:14:28.875Z"
+  },
+  {
+    "Company": "ICF",
+    "Title": "Energy Market Intern",
+    "Location": "2 Locations",
+    "Region": "Remote / Unspecified",
+    "URL": "https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/New-Delhi-India/Energy-Market-Intern_R2603883",
+    "Source": "Official ATS Workday:icf/ICFExternal_Career_Site",
+    "Status": "Confirmed official posting",
+    "lastSeenOpenAt": "2026-12-04T21:26:35.459Z",
+    "detectedClosedAt": "2026-12-05T21:14:28.875Z"
+  },
+  {
     "Company": "Analysis Group",
     "Title": "Summer Associate Intern - Generalist (MBA/MA) (2027 Start Date)",
     "Location": "US-MA-Boston | US-IL-Chicago | US-TX-Dallas | US-CO-Denver | US-CA-Los Angeles | US-NY-New York | US-CA-San Francisco | US-DC-Washington, DC",
@@ -184,7 +206,8 @@
     "Source": "Official ATS Workday:fticonsulting/FTIConsultingCareers",
     "Status": "Confirmed official posting",
     "lastSeenOpenAt": "2026-12-02T11:42:39.863Z",
-    "detectedClosedAt": "2026-12-03T15:47:15.852Z"
+    "detectedClosedAt": "2026-12-03T15:47:15.852Z",
+    "reopenedAt": "2026-12-05T21:14:28.875Z"
   },
   {
     "Company": "ICF",
@@ -250,7 +273,8 @@
     "Source": "Official ATS Workday:fticonsulting/FTIConsultingCareers",
     "Status": "Confirmed official posting",
     "lastSeenOpenAt": "2026-12-02T11:42:39.863Z",
-    "detectedClosedAt": "2026-12-03T15:47:15.852Z"
+    "detectedClosedAt": "2026-12-03T15:47:15.852Z",
+    "reopenedAt": "2026-12-05T21:14:28.875Z"
   },
   {
     "Company": "PwC (Economics / Transfer Pricing / Forensics)",

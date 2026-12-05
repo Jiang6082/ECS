@@ -1,19 +1,17 @@
 # New Econ Consulting Roles Since Last Run
 
-Previous scan: 2026-12-03T15:47:15.852Z
-Current scan: 2026-12-04T21:26:35.459Z
-Previous rows: 76
-Current rows: 60
-New stable job URLs: 3
+Previous scan: 2026-12-04T21:26:35.459Z
+Current scan: 2026-12-05T21:14:28.875Z
+Previous rows: 60
+Current rows: 73
+New stable job URLs: 2
 No longer present: 2
 
 ## New Roles By Region
 
-### North America (3)
+### North America (0)
 
-- **Analysis Group** - [Data Science Intern (Master's) - Boston (2027 Start Date)](https://datasciencecareers-analysisgroup.icims.com/jobs/3287/job) - US-MA-Boston - Confirmed official posting (Career page iCIMS:datasciencecareers-analysisgroup)
-- **Analysis Group** - [Data Science Intern (Master's) - Montreal (2027 Start Date) | Stage - Scientifique des données (diplôme de maîtrise) - Montréal (Date de début 2027)](https://datasciencecareers-analysisgroup.icims.com/jobs/3288/job) - CA-QC-Montreal - Confirmed official posting (Career page iCIMS:datasciencecareers-analysisgroup)
-- **BDO (Transfer Pricing)** - [Tax Intern, Transfer Pricing - Summer 2027 (Boston)](https://ebqb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BDOEntryLevelCareers/job/11921) - Boston, MA, United States - Confirmed official posting (Official ATS Oracle:ebqb/BDOEntryLevelCareers)
+_None._
 
 ### Europe (0)
 
@@ -31,9 +29,9 @@ _None._
 
 _None._
 
-### South America (0)
+### South America (1)
 
-_None._
+- **FTI Consulting (Economic Consulting)** - [Intern, Economic Consulting](https://fticonsulting.wd108.myworkdayjobs.com/FTIConsultingCareers/job/Bogota-Colombia/Intern--Economic-Consulting_JR261985) - Bogota, Colombia - Confirmed official posting (Official ATS Workday:fticonsulting/FTIConsultingCareers)
 
 ### Africa (0)
 
@@ -43,11 +41,11 @@ _None._
 
 _None._
 
-### Remote / Unspecified (0)
+### Remote / Unspecified (1)
 
-_None._
+- **Oxford Economics** - [Junior Analyst, APAC Healthcare Strategic Insights (Internship)](https://careers.oxfordeconomics.com/en/postings/99b7d294-5300-4554-b954-86682a0ba927) - Remote - Confirmed official posting (Official ATS Pinpoint:careers.oxfordeconomics.com)
 
 ## No Longer Present
 
-- **Analysis Group** - [Summer Associate Intern - Generalist (MBA/MA) (2027 Start Date)](https://associatecareers-analysisgroup.icims.com/jobs/3071/job)
-- **Aurora Energy Research** - [Energy Modelling Intern](https://careers.auroraer.com/en/postings/a60abede-6bfd-4587-8367-6970c649d9da)
+- **Charles River Associates** - [Analyst Intern (Labor & Employment practice) - Winter/Spring 2027](https://job-boards.greenhouse.io/charlesriverassociates/jobs/8243522)
+- **ICF** - [Energy Market Intern](https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/New-Delhi-India/Energy-Market-Intern_R2603883)
