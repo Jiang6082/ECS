@@ -1,10 +1,10 @@
 # Econ Consulting Roster Scan Audit
 
-Scan started: 2026-12-05T21:14:28.875Z
+Scan started: 2026-12-06T21:11:51.624Z
 Source roster entries: 232
 Canonical companies after aliases: 232
 
-## Matching Roles Found (18)
+## Matching Roles Found (23)
 
 | Company | Category | Source health | Saved pages |
 | --- | --- | --- | --- |
@@ -14,12 +14,17 @@ Canonical companies after aliases: 232
 | Charles River Associates | Litigation, Antitrust & Damages | 1/1 pages live | [link](https://www.crai.com/cra-careers/jobs/) |
 | NERA Economic Consulting | Litigation, Antitrust & Damages | 1/1 pages live | [link](https://www.nera.com/open-roles.html) |
 | The Brattle Group | Litigation, Antitrust & Damages | 1/1 pages live | [link](https://www.brattle.com/careers/current-openings/) |
+| Berkeley Research Group | Litigation, Antitrust & Damages | 1/1 pages live | [link](https://www.thinkbrg.com/careers/early-careers/) |
 | FTI Consulting (Economic Consulting) | Litigation, Antitrust & Damages | 1/1 pages live | [link](https://www.fticonsulting.com/careers) |
 | Secretariat | Litigation, Antitrust & Damages | 3/3 pages live | [link](https://secretariat-intl.com/careers/current-openings/) [link](https://secretariat-intl.com/careers/) [link](https://job-boards.greenhouse.io/secretariatadvisorsllc/) |
+| Ankura | Litigation, Antitrust & Damages | 1/1 pages live | [link](https://ankura.com/job-openings) |
+| Stout | Transfer Pricing & Valuation | 2/3 pages live | [link](https://www.stout.com/en/careers) [link](https://www.stout.com/en/careers/search) [link](https://stout.wd5.myworkdayjobs.com/Stout-Careers) |
+| Houlihan Lokey (Dispute Resolution Consulting) | Litigation, Antitrust & Damages | no saved page attempted | none |
 | Integra FEC | Litigation, Antitrust & Damages | 3/3 pages live | [link](https://www.integrafec.com/careers) [link](https://job-boards.greenhouse.io/integra) [link](https://job-boards.greenhouse.io/integra?gh_src=web3.career) |
 | E.CA Economics | Competition & Regulatory (Europe) | 1/1 pages live | [link](https://e-ca.jobs.personio.de/) |
 | Aurora Energy Research | Energy & Environmental Economics | 1/1 pages live | [link](https://careers.auroraer.com/) |
 | Technopolis Group | Competition & Regulatory (Europe) | 1/1 pages live | [link](https://technopolis-group.jobs.personio.com/) |
+| ICF | Policy & Research Economics | 1/1 pages live | [link](https://careers.icf.com/us/en) |
 | HR&A Advisors | Policy & Research Economics | 1/1 pages live | [link](https://hraadvisors.applytojob.com/apply/) |
 | RCLCO | Policy & Research Economics | 1/1 pages live | [link](https://job-boards.greenhouse.io/rclco) |
 | Energy + Environmental Economics (E3) | Energy & Environmental Economics | 1/1 pages live | [link](https://www.ethree.com/careers/) |
@@ -27,12 +32,11 @@ Canonical companies after aliases: 232
 | PRECISIONheor (Precision AQ) | Health Economics & HEOR | 1/1 pages live | [link](https://job-boards.greenhouse.io/precisionaq) |
 | Oxford Economics | Macro & Economic Research | 1/1 pages live | [link](https://careers.oxfordeconomics.com/) |
 
-## Confirmed No Open Postings (9)
+## Confirmed No Open Postings (8)
 
 | Company | Category | Source health | Saved pages |
 | --- | --- | --- | --- |
 | Edgeworth Economics | Litigation, Antitrust & Damages | 1/1 pages live | [link](https://www.edgewortheconomics.com/careers-open-positions) |
-| Stout | Transfer Pricing & Valuation | 3/3 pages live | [link](https://www.stout.com/en/careers) [link](https://www.stout.com/en/careers/search) [link](https://stout.wd5.myworkdayjobs.com/Stout-Careers) |
 | Coherent Economics | Litigation, Antitrust & Damages | 1/1 pages live | [link](https://coherentecon.com/job-openings/) |
 | Cornwall Insight | Energy & Environmental Economics | 1/1 pages live | [link](https://cornwallinsight.pinpointhq.com/) |
 | Economic & Planning Systems | Policy & Research Economics | 1/1 pages live | [link](https://www.epsys.com/careers) |
@@ -41,7 +45,7 @@ Canonical companies after aliases: 232
 | Andersen (Transfer Pricing) | Transfer Pricing & Valuation | 1/1 pages live | [link](https://careers.andersen.com/jobs/7462?lang=en-us) |
 | Capital Economics | Macro & Economic Research | 1/1 pages live | [link](https://apply.workable.com/capital-economics/) |
 
-## Confirmed Openings, No Matching Role (28)
+## Confirmed Openings, No Matching Role (29)
 
 | Company | Category | Source health | Saved pages |
 | --- | --- | --- | --- |
@@ -60,32 +64,30 @@ Canonical companies after aliases: 232
 | Nous Group | Economic Consulting (APAC) | no saved page attempted | none |
 | Abt Global | Policy & Research Economics | 1/1 pages live | [link](https://egpy.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/JoinAbt/requisitions) |
 | Eastern Research Group | Policy & Research Economics | 1/1 pages live | [link](https://www.erg.com/jobs) |
-| Urban Institute | Policy & Research Economics | 1/3 pages live | [link](https://www.urban.org/about/careers) [link](https://urban.wd115.myworkdayjobs.com/Urban-Careers/) [link](https://www.urban.org/tags/job-opportunities) |
+| Urban Institute | Policy & Research Economics | 3/3 pages live | [link](https://www.urban.org/about/careers) [link](https://urban.wd115.myworkdayjobs.com/Urban-Careers/) [link](https://www.urban.org/tags/job-opportunities) |
 | The Cadmus Group | Energy & Environmental Economics | 3/3 pages live | [link](https://cadmusgroup.com/careers/) [link](https://cadmusgroup.com/search-careers/) [link](https://careers-cadmusgroup.icims.com/jobs/intro) |
 | Lightcast | Policy & Research Economics | 1/1 pages live | [link](https://jobs.lever.co/economicmodeling/) |
 | Acumen | Policy & Research Economics | 1/1 pages live | [link](https://acumen.org/jobs/) |
 | Synapse Energy Economics | Energy & Environmental Economics | 1/1 pages live | [link](https://synapse.hire.trakstar.com/) |
 | Wood Mackenzie | Energy & Environmental Economics | 2/3 pages live | [link](https://www.woodmac.com/careers/overview/) [link](https://woodmac.wd3.myworkdayjobs.com/woodmaccareers) [link](https://www.woodmac.com/careers/your-career/) |
+| PwC (Economics / Transfer Pricing / Forensics) | Big 4 & Advisory Economics | 0/1 pages live | [link](https://jobs.us.pwc.com/entry-level-transfer-pricing) |
 | Grant Thornton (Transfer Pricing / Economics) | Transfer Pricing & Valuation | 2/2 pages live | [link](https://www.grants.gov/) [link](https://grantable.co/grants) |
+| IQVIA (HEOR) | Health Economics & HEOR | 1/2 pages live | [link](https://jobs.iqvia.com/en) [link](https://iqvia.wd1.myworkdayjobs.com/IQVIA/) |
 | Avalere Health | Health Economics & HEOR | 1/1 pages live | [link](https://jobs.lever.co/avalerehealth) |
 | Health Management Associates | Health Economics & HEOR | 1/1 pages live | [link](https://www.healthmanagement.com/career-opportunities/) |
 | Lumanity | Health Economics & HEOR | 1/1 pages live | [link](https://lumanity.com/careers/current-openings/) |
 | Trinity Life Sciences | Health Economics & HEOR | 1/1 pages live | [link](https://www.trinitychurch.com/) |
 | Wakely Consulting Group | Health Economics & HEOR | 1/1 pages live | [link](https://www.wakely.com/join-our-team/) |
-| S&P Global (Economics) | Macro & Economic Research | no saved page attempted | none |
 
-## Could Not Fully Verify (177)
+## Could Not Fully Verify (172)
 
 | Company | Category | Source health | Saved pages |
 | --- | --- | --- | --- |
 | Bates White | Litigation, Antitrust & Damages | 1/1 pages live | [link](https://www.bateswhite.com/careers/current-openings) |
 | Keystone Strategy | Litigation, Antitrust & Damages | 1/1 pages live | [link](https://www.keystone.com/careers) |
-| Berkeley Research Group | Litigation, Antitrust & Damages | 1/1 pages live | [link](https://www.thinkbrg.com/careers/early-careers/) |
 | Intensity | Litigation, Antitrust & Damages | 0/1 pages live | [link](https://intensity.com/opening/analyst) |
-| Ankura | Litigation, Antitrust & Damages | 1/1 pages live | [link](https://ankura.com/job-openings) |
 | Guidehouse | Litigation, Antitrust & Damages | 1/1 pages live | [link](https://guidehouse.com/careers/internship) |
 | Kroll | Transfer Pricing & Valuation | 1/1 pages live | [link](https://careers.kroll.com/en/students) |
-| Houlihan Lokey (Dispute Resolution Consulting) | Litigation, Antitrust & Damages | no saved page attempted | none |
 | Global Economics Group | Litigation, Antitrust & Damages | no saved page attempted | none |
 | Greylock McKinnon Associates | Litigation, Antitrust & Damages | 1/1 pages live | [link](https://www.gma-us.com/openings/) |
 | Economists Incorporated | Litigation, Antitrust & Damages | no saved page attempted | none |
@@ -118,7 +120,7 @@ Canonical companies after aliases: 232
 | The Kenrich Group | Litigation, Antitrust & Damages | no saved page attempted | none |
 | Gnarus Advisors | Litigation, Antitrust & Damages | no saved page attempted | none |
 | Analysis & Inference | Litigation, Antitrust & Damages | no saved page attempted | none |
-| Summit Consulting | Litigation, Antitrust & Damages | 0/1 pages live | [link](https://www.summitsalonacademyportland.com/) |
+| Summit Consulting | Litigation, Antitrust & Damages | 1/1 pages live | [link](https://www.summitsalonacademyportland.com/) |
 | Hemming Morse | Litigation, Antitrust & Damages | no saved page attempted | none |
 | Pinnacle Economics | Litigation, Antitrust & Damages | 1/2 pages live | [link](https://www.pinnaclesys.com/en/) [link](https://pinnacle.pvschools.net/enroll) |
 | LitiNomics | Litigation, Antitrust & Damages | no saved page attempted | none |
@@ -197,7 +199,6 @@ Canonical companies after aliases: 232
 | BERL | Economic Consulting (APAC) | no saved page attempted | none |
 | Asia Competition Associates | Economic Consulting (APAC) | no saved page attempted | none |
 | Mathematica | Policy & Research Economics | 0/1 pages live | [link](https://careers.mathematica.org/search-jobs) |
-| ICF | Policy & Research Economics | 1/1 pages live | [link](https://careers.icf.com/us/en) |
 | Industrial Economics (IEc) | Policy & Research Economics | 1/1 pages live | [link](https://indecon.com/open-positions/) |
 | RTI International | Policy & Research Economics | 1/1 pages live | [link](https://careers.rti.org/jobs) |
 | Westat | Policy & Research Economics | 1/1 pages live | [link](https://www.westat.com/careers/) |
@@ -205,7 +206,7 @@ Canonical companies after aliases: 232
 | American Institutes for Research | Policy & Research Economics | 1/1 pages live | [link](https://www.air.org/build-career-air) |
 | Chemonics International | Policy & Research Economics | 1/1 pages live | [link](https://www.chemonics.com/careers/) |
 | DAI Global | Policy & Research Economics | 1/1 pages live | [link](https://careers.daicompanies.com/) |
-| Econsult Solutions | Policy & Research Economics | 0/1 pages live | [link](https://econsultsolutions.com/careers/) |
+| Econsult Solutions | Policy & Research Economics | 1/1 pages live | [link](https://econsultsolutions.com/careers/) |
 | BAE Urban Economics | Policy & Research Economics | 1/1 pages live | [link](https://www.bae1.com/careers) |
 | Keyser Marston Associates | Policy & Research Economics | 1/1 pages live | [link](https://www.keysermarston.com/careers/) |
 | TischlerBise | Policy & Research Economics | no saved page attempted | none |
@@ -229,7 +230,6 @@ Canonical companies after aliases: 232
 | Monitoring Analytics | Energy & Environmental Economics | 1/1 pages live | [link](https://www.monitoringanalytics.com/company/careers.shtml) |
 | Opinion Dynamics | Energy & Environmental Economics | 2/3 pages live | [link](https://opiniondynamics.com/job-openings/) [link](https://job-boards.greenhouse.io/opiniondynamics) [link](https://opiniondynamics.com/about-us/) |
 | Deloitte (Economics / Transfer Pricing) | Big 4 & Advisory Economics | 1/1 pages live | [link](https://apply.deloitte.com/en_US/careers/SearchJobs/) |
-| PwC (Economics / Transfer Pricing / Forensics) | Big 4 & Advisory Economics | 0/1 pages live | [link](https://jobs.us.pwc.com/entry-level-transfer-pricing) |
 | EY (QUEST / Economic Advisory / Transfer Pricing) | Big 4 & Advisory Economics | 1/1 pages live | [link](https://usearlycareers.ey.com/) |
 | KPMG (Economic & Valuation Services) | Big 4 & Advisory Economics | 1/1 pages live | [link](https://www.kpmguscareers.com/early-career/) |
 | RSM (Transfer Pricing) | Transfer Pricing & Valuation | 1/1 pages live | [link](https://jobs.rsmus.com/) |
@@ -242,7 +242,6 @@ Canonical companies after aliases: 232
 | EY UK Economic Advisory | Big 4 & Advisory Economics | 1/1 pages live | [link](https://ukcareers.ey.com/students/programmes/undergraduate-programmes/summer-internship-programme/economic-advisory-summer-internship) |
 | Grant Thornton UK Economic Consulting | Big 4 & Advisory Economics | 1/1 pages live | [link](https://www.grantthornton.co.uk/careers/early-careers/our-programmes/interns-and-placements/) |
 | KPMG Singapore Economics & Regulation | Big 4 & Advisory Economics | 3/3 pages live | [link](https://kpmg.com/us/en.html) [link](https://www.kpmguscareers.com/early-career/) [link](https://www.kpmguscareers.com/job-search/) |
-| IQVIA (HEOR) | Health Economics & HEOR | 0/2 pages live | [link](https://jobs.iqvia.com/en) [link](https://iqvia.wd1.myworkdayjobs.com/IQVIA/) |
 | Evidera (Thermo Fisher) | Health Economics & HEOR | 1/1 pages live | [link](https://jobs.thermofisher.com/global/en/) |
 | Dobson DaVanzo & Associates | Health Economics & HEOR | 1/1 pages live | [link](https://www.dobsondavanzo.com/careers/) |
 | Milliman | Health Economics & HEOR | 1/1 pages live | [link](https://careers.milliman.com/en/Search) |
@@ -255,4 +254,5 @@ Canonical companies after aliases: 232
 | Broadstreet HEOR | Health Economics & HEOR | 1/1 pages live | [link](https://broadstreetglobal.com/) |
 | Health Advances | Health Economics & HEOR | 1/3 pages live | [link](https://www.healthadvances.com/careers) [link](https://www.healthadvances.com/careers/explore) [link](https://healthadvances.hrmdirect.com/employment/job-openings.php?search=true) |
 | Moody's Analytics (Economics) | Macro & Economic Research | 1/1 pages live | [link](https://careers.moodys.com/en/search-jobs) |
+| S&P Global (Economics) | Macro & Economic Research | no saved page attempted | none |
 

@@ -1,11 +1,11 @@
 # New Econ Consulting Roles Since Last Run
 
-Previous scan: 2026-12-04T21:26:35.459Z
-Current scan: 2026-12-05T21:14:28.875Z
-Previous rows: 60
-Current rows: 73
+Previous scan: 2026-12-05T21:14:28.875Z
+Current scan: 2026-12-06T21:11:51.624Z
+Previous rows: 73
+Current rows: 87
 New stable job URLs: 2
-No longer present: 2
+No longer present: 0
 
 ## New Roles By Region
 
@@ -13,9 +13,10 @@ No longer present: 2
 
 _None._
 
-### Europe (0)
+### Europe (2)
 
-_None._
+- **FTI Consulting (Economic Consulting)** - [2027 Intern (Energy), Economic Regulation Advisory](https://fticonsulting.wd108.myworkdayjobs.com/FTIConsultingCareers/job/Paris-France/XMLNAME-2027-Intern--Energy---Economic-Regulation-Advisory_JR260063) - Paris, France - Confirmed official posting (Official ATS Workday:fticonsulting/FTIConsultingCareers)
+- **FTI Consulting (Economic Consulting)** - [2027 Intern, Economic & Financial Consulting](https://fticonsulting.wd108.myworkdayjobs.com/FTIConsultingCareers/job/Paris-France/ET-2027--Intern--Economic---Financial-Consulting_JR261872) - Paris, France - Confirmed official posting (Official ATS Workday:fticonsulting/FTIConsultingCareers)
 
 ### Asia (0)
 
@@ -29,9 +30,9 @@ _None._
 
 _None._
 
-### South America (1)
+### South America (0)
 
-- **FTI Consulting (Economic Consulting)** - [Intern, Economic Consulting](https://fticonsulting.wd108.myworkdayjobs.com/FTIConsultingCareers/job/Bogota-Colombia/Intern--Economic-Consulting_JR261985) - Bogota, Colombia - Confirmed official posting (Official ATS Workday:fticonsulting/FTIConsultingCareers)
+_None._
 
 ### Africa (0)
 
@@ -41,11 +42,10 @@ _None._
 
 _None._
 
-### Remote / Unspecified (1)
+### Remote / Unspecified (0)
 
-- **Oxford Economics** - [Junior Analyst, APAC Healthcare Strategic Insights (Internship)](https://careers.oxfordeconomics.com/en/postings/99b7d294-5300-4554-b954-86682a0ba927) - Remote - Confirmed official posting (Official ATS Pinpoint:careers.oxfordeconomics.com)
+_None._
 
 ## No Longer Present
 
-- **Charles River Associates** - [Analyst Intern (Labor & Employment practice) - Winter/Spring 2027](https://job-boards.greenhouse.io/charlesriverassociates/jobs/8243522)
-- **ICF** - [Energy Market Intern](https://icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site/job/New-Delhi-India/Energy-Market-Intern_R2603883)
+_None._
