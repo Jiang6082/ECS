@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-06T21:13:13.993Z",
-  "scanStartedAt": "2026-12-06T21:11:51.624Z",
+  "generatedAt": "2026-12-08T02:54:46.854Z",
+  "scanStartedAt": "2026-12-08T02:53:45.349Z",
   "sourceRosterEntries": 232,
   "canonicalCompanies": 232,
   "counts": {
-    "matching-role-found": 23,
-    "confirmed-no-open-postings": 8,
-    "confirmed-openings-no-matching-role": 29,
-    "could-not-fully-verify": 172
+    "matching-role-found": 17,
+    "confirmed-no-open-postings": 7,
+    "confirmed-openings-no-matching-role": 25,
+    "could-not-fully-verify": 183
   },
   "companies": [
     {
@@ -76,7 +76,7 @@
         "NERA Economic Consulting"
       ],
       "category": "Litigation, Antitrust & Damages",
-      "status": "matching-role-found",
+      "status": "could-not-fully-verify",
       "careerPages": [
         "https://www.nera.com/open-roles.html"
       ],
@@ -151,7 +151,7 @@
         "Berkeley Research Group"
       ],
       "category": "Litigation, Antitrust & Damages",
-      "status": "matching-role-found",
+      "status": "could-not-fully-verify",
       "careerPages": [
         "https://www.thinkbrg.com/careers/early-careers/"
       ],
@@ -181,7 +181,7 @@
         "Econ One"
       ],
       "category": "Litigation, Antitrust & Damages",
-      "status": "confirmed-openings-no-matching-role",
+      "status": "could-not-fully-verify",
       "careerPages": [
         "https://econone.com/careers/"
       ],
@@ -228,7 +228,7 @@
         "Ankura"
       ],
       "category": "Litigation, Antitrust & Damages",
-      "status": "matching-role-found",
+      "status": "could-not-fully-verify",
       "careerPages": [
         "https://ankura.com/job-openings"
       ],
@@ -288,7 +288,7 @@
         "Stout"
       ],
       "category": "Transfer Pricing & Valuation",
-      "status": "matching-role-found",
+      "status": "confirmed-no-open-postings",
       "careerPages": [
         "https://www.stout.com/en/careers",
         "https://www.stout.com/en/careers/search",
@@ -305,10 +305,12 @@
         "Houlihan Lokey (Dispute Resolution Consulting)"
       ],
       "category": "Litigation, Antitrust & Damages",
-      "status": "matching-role-found",
-      "careerPages": [],
-      "livePages": 0,
-      "attemptedPages": 0,
+      "status": "could-not-fully-verify",
+      "careerPages": [
+        "https://hl.com/careers/"
+      ],
+      "livePages": 1,
+      "attemptedPages": 1,
       "jobsSeen": 0,
       "relevantRoles": 0
     },
@@ -951,7 +953,7 @@
       "careerPages": [
         "https://my.batestech.edu/"
       ],
-      "livePages": 0,
+      "livePages": 1,
       "attemptedPages": 1,
       "jobsSeen": 0,
       "relevantRoles": 0
@@ -966,7 +968,7 @@
       "careerPages": [
         "https://alvarezguitars.com/"
       ],
-      "livePages": 0,
+      "livePages": 1,
       "attemptedPages": 1,
       "jobsSeen": 0,
       "relevantRoles": 0
@@ -1412,7 +1414,7 @@
       "careerPages": [
         "https://volterrakirkland.com/"
       ],
-      "livePages": 0,
+      "livePages": 1,
       "attemptedPages": 1,
       "jobsSeen": 0,
       "relevantRoles": 0
@@ -1489,9 +1491,9 @@
         "https://www.analysysmason.com/careers/your-career-journey/",
         "https://careers.smartrecruiters.com/AnalysysMason1"
       ],
-      "livePages": 1,
+      "livePages": 3,
       "attemptedPages": 3,
-      "jobsSeen": 43,
+      "jobsSeen": 44,
       "relevantRoles": 0
     },
     {
@@ -1506,7 +1508,7 @@
         "https://www.baringa.com/en/careers/experienced/",
         "https://job-boards.greenhouse.io/baringa"
       ],
-      "livePages": 3,
+      "livePages": 2,
       "attemptedPages": 3,
       "jobsSeen": 100,
       "relevantRoles": 0
@@ -1769,7 +1771,7 @@
       "careerPages": [
         "https://asktheref.org/"
       ],
-      "livePages": 0,
+      "livePages": 1,
       "attemptedPages": 1,
       "jobsSeen": 0,
       "relevantRoles": 0
@@ -1988,7 +1990,7 @@
       "careerPages": [
         "https://careercenter.acil.org/"
       ],
-      "livePages": 1,
+      "livePages": 0,
       "attemptedPages": 1,
       "jobsSeen": 0,
       "relevantRoles": 0
@@ -2196,7 +2198,7 @@
         "ICF"
       ],
       "category": "Policy & Research Economics",
-      "status": "matching-role-found",
+      "status": "could-not-fully-verify",
       "careerPages": [
         "https://careers.icf.com/us/en"
       ],
@@ -2380,7 +2382,7 @@
         "Economic & Planning Systems"
       ],
       "category": "Policy & Research Economics",
-      "status": "confirmed-no-open-postings",
+      "status": "could-not-fully-verify",
       "careerPages": [
         "https://www.epsys.com/careers"
       ],
@@ -2534,7 +2536,7 @@
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 14,
+      "jobsSeen": 12,
       "relevantRoles": 0
     },
     {
@@ -2764,7 +2766,7 @@
         "Wood Mackenzie"
       ],
       "category": "Energy & Environmental Economics",
-      "status": "confirmed-openings-no-matching-role",
+      "status": "could-not-fully-verify",
       "careerPages": [
         "https://www.woodmac.com/careers/overview/",
         "https://woodmac.wd3.myworkdayjobs.com/woodmaccareers",
@@ -2871,7 +2873,7 @@
         "PwC (Economics / Transfer Pricing / Forensics)"
       ],
       "category": "Big 4 & Advisory Economics",
-      "status": "confirmed-openings-no-matching-role",
+      "status": "could-not-fully-verify",
       "careerPages": [
         "https://jobs.us.pwc.com/entry-level-transfer-pricing"
       ],
@@ -2938,7 +2940,7 @@
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 640,
+      "jobsSeen": 634,
       "relevantRoles": 4
     },
     {
@@ -3129,12 +3131,12 @@
         "IQVIA (HEOR)"
       ],
       "category": "Health Economics & HEOR",
-      "status": "confirmed-openings-no-matching-role",
+      "status": "could-not-fully-verify",
       "careerPages": [
         "https://jobs.iqvia.com/en",
         "https://iqvia.wd1.myworkdayjobs.com/IQVIA/"
       ],
-      "livePages": 1,
+      "livePages": 0,
       "attemptedPages": 2,
       "jobsSeen": 0,
       "relevantRoles": 0
@@ -3211,7 +3213,7 @@
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 6,
+      "jobsSeen": 7,
       "relevantRoles": 0
     },
     {
@@ -3256,7 +3258,7 @@
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 220,
+      "jobsSeen": 60,
       "relevantRoles": 0
     },
     {
@@ -3379,7 +3381,7 @@
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 12,
+      "jobsSeen": 13,
       "relevantRoles": 0
     },
     {
@@ -3403,7 +3405,7 @@
         "Capital Economics"
       ],
       "category": "Macro & Economic Research",
-      "status": "confirmed-no-open-postings",
+      "status": "could-not-fully-verify",
       "careerPages": [
         "https://apply.workable.com/capital-economics/"
       ],

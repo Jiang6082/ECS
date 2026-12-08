@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T21:11:51.625Z",
+  "generatedAt": "2026-12-08T02:53:45.350Z",
   "companies": {
     "Analysis Group": {
       "careerPages": [
@@ -120,8 +120,10 @@
       "updatedAt": "2026-10-01T18:45:37.965Z"
     },
     "Houlihan Lokey (Dispute Resolution Consulting)": {
-      "careerPages": [],
-      "updatedAt": "2026-09-27T00:00:00.000Z"
+      "careerPages": [
+        "https://hl.com/careers/"
+      ],
+      "updatedAt": "2026-12-08T02:53:45.350Z"
     },
     "Coherent Economics": {
       "careerPages": [

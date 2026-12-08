@@ -1,30 +1,9 @@
 {
-  "generatedAt": "2026-12-06T21:13:14.050Z",
-  "previousScanAt": "2026-12-05T21:14:28.875Z",
-  "currentScanAt": "2026-12-06T21:11:51.624Z",
-  "previousRows": 73,
-  "currentRows": 87,
-  "added": [
-    {
-      "Company": "FTI Consulting (Economic Consulting)",
-      "Category": "Litigation, Antitrust & Damages",
-      "Title": "2027 Intern (Energy), Economic Regulation Advisory",
-      "Location": "Paris, France",
-      "Region": "Europe",
-      "URL": "https://fticonsulting.wd108.myworkdayjobs.com/FTIConsultingCareers/job/Paris-France/XMLNAME-2027-Intern--Energy---Economic-Regulation-Advisory_JR260063",
-      "Source": "Official ATS Workday:fticonsulting/FTIConsultingCareers",
-      "Status": "Confirmed official posting"
-    },
-    {
-      "Company": "FTI Consulting (Economic Consulting)",
-      "Category": "Litigation, Antitrust & Damages",
-      "Title": "2027 Intern, Economic & Financial Consulting",
-      "Location": "Paris, France",
-      "Region": "Europe",
-      "URL": "https://fticonsulting.wd108.myworkdayjobs.com/FTIConsultingCareers/job/Paris-France/ET-2027--Intern--Economic---Financial-Consulting_JR261872",
-      "Source": "Official ATS Workday:fticonsulting/FTIConsultingCareers",
-      "Status": "Confirmed official posting"
-    }
-  ],
+  "generatedAt": "2026-12-08T02:54:46.897Z",
+  "previousScanAt": "2026-12-06T21:11:51.624Z",
+  "currentScanAt": "2026-12-08T02:53:45.349Z",
+  "previousRows": 87,
+  "currentRows": 69,
+  "added": [],
   "removed": []
 }

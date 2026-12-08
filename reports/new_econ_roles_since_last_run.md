@@ -1,10 +1,10 @@
 # New Econ Consulting Roles Since Last Run
 
-Previous scan: 2026-12-05T21:14:28.875Z
-Current scan: 2026-12-06T21:11:51.624Z
-Previous rows: 73
-Current rows: 87
-New stable job URLs: 2
+Previous scan: 2026-12-06T21:11:51.624Z
+Current scan: 2026-12-08T02:53:45.349Z
+Previous rows: 87
+Current rows: 69
+New stable job URLs: 0
 No longer present: 0
 
 ## New Roles By Region
@@ -13,10 +13,9 @@ No longer present: 0
 
 _None._
 
-### Europe (2)
+### Europe (0)
 
-- **FTI Consulting (Economic Consulting)** - [2027 Intern (Energy), Economic Regulation Advisory](https://fticonsulting.wd108.myworkdayjobs.com/FTIConsultingCareers/job/Paris-France/XMLNAME-2027-Intern--Energy---Economic-Regulation-Advisory_JR260063) - Paris, France - Confirmed official posting (Official ATS Workday:fticonsulting/FTIConsultingCareers)
-- **FTI Consulting (Economic Consulting)** - [2027 Intern, Economic & Financial Consulting](https://fticonsulting.wd108.myworkdayjobs.com/FTIConsultingCareers/job/Paris-France/ET-2027--Intern--Economic---Financial-Consulting_JR261872) - Paris, France - Confirmed official posting (Official ATS Workday:fticonsulting/FTIConsultingCareers)
+_None._
 
 ### Asia (0)
 

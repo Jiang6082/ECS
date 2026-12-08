@@ -1,26 +1,26 @@
 # ECS Latest Econ Consulting Scan
 
-Last updated: 2026-12-06T21:11:51.624Z
+Last updated: 2026-12-08T02:53:45.349Z
 
 ## Summary
 
 - Firms searched: 232
-- Career pages checked: 228
-- Current internship roles: 87
-- Entry-level analyst roles: 31 ([list](econ_entry_level_roles.md))
-- New stable job URLs since previous scan: 2
+- Career pages checked: 229
+- Current internship roles: 69
+- Entry-level analyst roles: 22 ([list](econ_entry_level_roles.md))
+- New stable job URLs since previous scan: 0
 - No longer present since previous scan: 0
-- Firms with matching roles: 23
-- Confirmed no open postings: 8
-- Openings but no matching role: 29
-- Could not fully verify: 172
+- Firms with matching roles: 17
+- Confirmed no open postings: 7
+- Openings but no matching role: 25
+- Could not fully verify: 183
 
 ## Internships By Practice Area
 
-- Litigation, Antitrust & Damages: 67
-- Policy & Research Economics: 6
+- Litigation, Antitrust & Damages: 51
+- Policy & Research Economics: 5
 - Energy & Environmental Economics: 4
-- Transfer Pricing & Valuation: 4
+- Transfer Pricing & Valuation: 3
 - Competition & Regulatory (Europe): 3
 - Macro & Economic Research: 2
 - Health Economics & HEOR: 1
@@ -31,10 +31,9 @@ Last updated: 2026-12-06T21:11:51.624Z
 
 _None._
 
-### Europe (2)
+### Europe (0)
 
-- **FTI Consulting (Economic Consulting)** - [2027 Intern (Energy), Economic Regulation Advisory](https://fticonsulting.wd108.myworkdayjobs.com/FTIConsultingCareers/job/Paris-France/XMLNAME-2027-Intern--Energy---Economic-Regulation-Advisory_JR260063) - Paris, France
-- **FTI Consulting (Economic Consulting)** - [2027 Intern, Economic & Financial Consulting](https://fticonsulting.wd108.myworkdayjobs.com/FTIConsultingCareers/job/Paris-France/ET-2027--Intern--Economic---Financial-Consulting_JR261872) - Paris, France
+_None._
 
 ### Asia (0)
 
