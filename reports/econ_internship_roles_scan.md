@@ -1,10 +1,10 @@
 # Econ Consulting Internship Scan (v1: ATS boards)
 
-Scanned: 2026-12-08T02:53:18.551Z
+Scanned: 2026-12-08T23:59:05.543Z
 Firms in universe: 232
-Firms with at least one live ATS board: 46
+Firms with at least one live ATS board: 51
 Internship roles: 66
-Entry-level analyst roles: 21
+Entry-level analyst roles: 20
 
 Criteria: open posting on an official ATS board; internship / summer analyst / summer associate / placement wording; economics-consulting function (large multi-practice firms must also match an economics, disputes, transfer-pricing, policy or HEOR keyword); excludes PhD/MBA/JD-only, recruiting events, and titles dated for past cycles.
 
@@ -99,14 +99,12 @@ Criteria: open posting on an official ATS board; internship / summer analyst / s
 - **Oxford Economics** — [Junior Analyst, LATAM Healthcare Strategic Insights](https://careers.oxfordeconomics.com/en/postings/af079626-7711-4f6e-869e-6d2aa98321fa) — Remote, Colombia (Official ATS Pinpoint:careers.oxfordeconomics.com)
 - **Oxford Economics** — [Research Associate - Thought Leadership - New York](https://careers.oxfordeconomics.com/en/postings/9bcbcc7c-719c-4d1a-91f3-f19ebf654943) — New York, US (Official ATS Pinpoint:careers.oxfordeconomics.com)
 - **The Brattle Group** — [Research Analyst - International Arbitration - Madrid - Immediate Start](https://job-boards.greenhouse.io/thebrattlegroup/jobs/4744137005) — Madrid, Spain (Official ATS Greenhouse:thebrattlegroup)
-- **The Cadmus Group** — [Water Policy Junior Analyst - Entry Level](https://careers-cadmusgroup.icims.com/jobs/3251/job) — US (Official ATS iCIMS:careers-cadmusgroup)
 
 ## Firms Without A Live ATS Board (v1)
 
 - NERA Economic Consulting
 - Bates White
 - Berkeley Research Group
-- Econ One
 - Intensity
 - Ankura
 - Guidehouse
@@ -233,7 +231,6 @@ Criteria: open posting on an official ATS board; internship / summer analyst / s
 - Chemonics International
 - DAI Global
 - Econsult Solutions
-- Economic & Planning Systems
 - BAE Urban Economics
 - Keyser Marston Associates
 - TischlerBise
@@ -251,14 +248,12 @@ Criteria: open posting on an official ATS board; internship / summer analyst / s
 - Concentric Energy Advisors
 - ScottMadden
 - Demand Side Analytics
-- Wood Mackenzie
 - Resources for the Future
 - Rhodium Group
 - Potomac Economics
 - Monitoring Analytics
 - Opinion Dynamics
 - Deloitte (Economics / Transfer Pricing)
-- PwC (Economics / Transfer Pricing / Forensics)
 - EY (QUEST / Economic Advisory / Transfer Pricing)
 - RSM (Transfer Pricing)
 - Crowe (Transfer Pricing)
@@ -286,6 +281,5 @@ Criteria: open posting on an official ATS board; internship / summer analyst / s
 - Broadstreet HEOR
 - Health Advances
 - Wakely Consulting Group
-- Capital Economics
 - Moody's Analytics (Economics)
 - S&P Global (Economics)

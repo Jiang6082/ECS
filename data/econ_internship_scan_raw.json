@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-12-08T02:53:18.551Z",
+  "scannedAt": "2026-12-08T23:59:05.543Z",
   "results": [
     {
       "company": "Analysis Group",
@@ -240,7 +240,7 @@
           "Location": "Madrid, Spain",
           "URL": "https://fticonsulting.wd108.myworkdayjobs.com/CompassLexeconCareers/job/Madrid-Spain/Intern---Competition-Practice---Madrid_JR261344",
           "Source": "Official ATS Workday:fticonsulting/CompassLexeconCareers",
-          "PostedAt": "Posted Today",
+          "PostedAt": "Posted Yesterday",
           "Notes": "timing not stated in title"
         },
         {
@@ -390,10 +390,10 @@
           "Category": "Litigation, Antitrust & Damages",
           "Track": "Internship",
           "Title": "(2028 Bachelor's/Master's graduates) Economics Consulting Analyst/Associate Intern (Summer 2027)",
-          "Location": "Toronto, ON, Canada",
-          "URL": "https://job-boards.greenhouse.io/charlesriverassociates/jobs/8413002",
+          "Location": "Boston, MA, United States; Chicago, IL, United States; New York, NY, United States; Oakland, CA, United States; Salt Lake City, UT, United States; Washington, DC, United States",
+          "URL": "https://job-boards.greenhouse.io/charlesriverassociates/jobs/8120300",
           "Source": "Official ATS Greenhouse:charlesriverassociates",
-          "PostedAt": "2026-11-23T20:29:40-05:00",
+          "PostedAt": "2026-08-28T11:15:25-04:00",
           "Notes": "timing: Summer 2027; graduation years mentioned: 2027, 2028"
         },
         {
@@ -401,10 +401,10 @@
           "Category": "Litigation, Antitrust & Damages",
           "Track": "Internship",
           "Title": "(2028 Bachelor's/Master's graduates) Economics Consulting Analyst/Associate Intern (Summer 2027)",
-          "Location": "Boston, MA, United States; Chicago, IL, United States; New York, NY, United States; Oakland, CA, United States; Salt Lake City, UT, United States; Washington, DC, United States",
-          "URL": "https://job-boards.greenhouse.io/charlesriverassociates/jobs/8120300",
+          "Location": "Toronto, ON, Canada",
+          "URL": "https://job-boards.greenhouse.io/charlesriverassociates/jobs/8413002",
           "Source": "Official ATS Greenhouse:charlesriverassociates",
-          "PostedAt": "2026-08-28T11:15:25-04:00",
+          "PostedAt": "2026-11-23T20:29:40-05:00",
           "Notes": "timing: Summer 2027; graduation years mentioned: 2027, 2028"
         },
         {
@@ -547,28 +547,6 @@
           "Category": "Litigation, Antitrust & Damages",
           "Track": "Internship",
           "Title": "Research Analyst Intern (Economics & Finance) - Summer 2027",
-          "Location": "New York, New York, United States",
-          "URL": "https://job-boards.greenhouse.io/thebrattlegroup/jobs/4735791005",
-          "Source": "Official ATS Greenhouse:thebrattlegroup",
-          "PostedAt": "2026-09-18T16:58:40-04:00",
-          "Notes": "timing: Summer 2027"
-        },
-        {
-          "Company": "The Brattle Group",
-          "Category": "Litigation, Antitrust & Damages",
-          "Track": "Internship",
-          "Title": "Research Analyst Intern (Economics & Finance) - Summer 2027",
-          "Location": "Washington, District of Columbia, United States",
-          "URL": "https://job-boards.greenhouse.io/thebrattlegroup/jobs/4735792005",
-          "Source": "Official ATS Greenhouse:thebrattlegroup",
-          "PostedAt": "2026-09-18T16:58:42-04:00",
-          "Notes": "timing: Summer 2027"
-        },
-        {
-          "Company": "The Brattle Group",
-          "Category": "Litigation, Antitrust & Damages",
-          "Track": "Internship",
-          "Title": "Research Analyst Intern (Economics & Finance) - Summer 2027",
           "Location": "Washington, District of Columbia, United States",
           "URL": "https://job-boards.greenhouse.io/thebrattlegroup/jobs/4735518005",
           "Source": "Official ATS Greenhouse:thebrattlegroup",
@@ -580,10 +558,32 @@
           "Category": "Litigation, Antitrust & Damages",
           "Track": "Internship",
           "Title": "Research Analyst Intern (Economics & Finance) - Summer 2027",
+          "Location": "New York, New York, United States",
+          "URL": "https://job-boards.greenhouse.io/thebrattlegroup/jobs/4735791005",
+          "Source": "Official ATS Greenhouse:thebrattlegroup",
+          "PostedAt": "2026-09-18T16:58:40-04:00",
+          "Notes": "timing: Summer 2027"
+        },
+        {
+          "Company": "The Brattle Group",
+          "Category": "Litigation, Antitrust & Damages",
+          "Track": "Internship",
+          "Title": "Research Analyst Intern (Economics & Finance) - Summer 2027",
           "Location": "Chicago, Illinois, United States",
           "URL": "https://job-boards.greenhouse.io/thebrattlegroup/jobs/4757511005",
           "Source": "Official ATS Greenhouse:thebrattlegroup",
           "PostedAt": "2026-11-20T17:51:08-05:00",
+          "Notes": "timing: Summer 2027"
+        },
+        {
+          "Company": "The Brattle Group",
+          "Category": "Litigation, Antitrust & Damages",
+          "Track": "Internship",
+          "Title": "Research Analyst Intern (Economics & Finance) - Summer 2027",
+          "Location": "Washington, District of Columbia, United States",
+          "URL": "https://job-boards.greenhouse.io/thebrattlegroup/jobs/4735792005",
+          "Source": "Official ATS Greenhouse:thebrattlegroup",
+          "PostedAt": "2026-09-18T16:58:42-04:00",
           "Notes": "timing: Summer 2027"
         },
         {
@@ -666,14 +666,14 @@
           "source": "Workday:fticonsulting/FTIConsultingCareers",
           "origin": "seeded",
           "ok": true,
-          "count": 215
+          "count": 214
         }
       ],
-      "jobsSeen": 215,
+      "jobsSeen": 214,
       "rejected": {
-        "outside firm scope (econ)": 74,
-        "non-economics function": 37,
         "non-economics practice": 81,
+        "outside firm scope (econ)": 73,
+        "non-economics function": 37,
         "not an internship or entry-level role": 20
       },
       "matches": [
@@ -685,7 +685,7 @@
           "Location": "Bogota, Colombia",
           "URL": "https://fticonsulting.wd108.myworkdayjobs.com/FTIConsultingCareers/job/Bogota-Colombia/Intern--Economic-Consulting_JR261985",
           "Source": "Official ATS Workday:fticonsulting/FTIConsultingCareers",
-          "PostedAt": "Posted 4 Days Ago",
+          "PostedAt": "Posted 5 Days Ago",
           "Notes": "timing not stated in title"
         },
         {
@@ -696,7 +696,7 @@
           "Location": "Paris, France",
           "URL": "https://fticonsulting.wd108.myworkdayjobs.com/FTIConsultingCareers/job/Paris-France/ET-2027--Intern--Economic---Financial-Consulting_JR261872",
           "Source": "Official ATS Workday:fticonsulting/FTIConsultingCareers",
-          "PostedAt": "Posted 18 Days Ago",
+          "PostedAt": "Posted 19 Days Ago",
           "Notes": "timing: 2027"
         },
         {
@@ -717,14 +717,16 @@
       "category": "Litigation, Antitrust & Damages",
       "boards": [
         {
-          "source": "workable:econ-one-research",
+          "source": "Workable:econ-one-research",
           "origin": "seeded",
-          "ok": false,
-          "count": 0
+          "ok": true,
+          "count": 4
         }
       ],
-      "jobsSeen": 0,
-      "rejected": {},
+      "jobsSeen": 4,
+      "rejected": {
+        "not an internship or entry-level role": 4
+      },
       "matches": []
     },
     {
@@ -735,7 +737,7 @@
           "source": "Greenhouse:secretariatadvisorsllc",
           "origin": "seeded",
           "ok": true,
-          "count": 82
+          "count": 79
         },
         {
           "source": "workday:secretariat.wd5.myworkdayjobs.com/Secretariat_careers",
@@ -744,10 +746,10 @@
           "count": 0
         }
       ],
-      "jobsSeen": 82,
+      "jobsSeen": 79,
       "rejected": {
         "non-economics practice": 48,
-        "not an internship or entry-level role": 29,
+        "not an internship or entry-level role": 26,
         "non-economics function": 1
       },
       "matches": [
@@ -767,10 +769,10 @@
           "Category": "Litigation, Antitrust & Damages",
           "Track": "Internship",
           "Title": "Intern, Damages & Valuations (Summer 2027)",
-          "Location": "Los Angeles, California, United States",
-          "URL": "https://job-boards.greenhouse.io/secretariatadvisorsllc/jobs/4401579009",
+          "Location": "Washington, District of Columbia, United States",
+          "URL": "https://job-boards.greenhouse.io/secretariatadvisorsllc/jobs/4401585009",
           "Source": "Official ATS Greenhouse:secretariatadvisorsllc",
-          "PostedAt": "2026-09-10T12:06:38-04:00",
+          "PostedAt": "2026-09-10T12:06:59-04:00",
           "Notes": "timing: Summer 2027"
         },
         {
@@ -778,10 +780,10 @@
           "Category": "Litigation, Antitrust & Damages",
           "Track": "Internship",
           "Title": "Intern, Damages & Valuations (Summer 2027)",
-          "Location": "Washington, District of Columbia, United States",
-          "URL": "https://job-boards.greenhouse.io/secretariatadvisorsllc/jobs/4401585009",
+          "Location": "Los Angeles, California, United States",
+          "URL": "https://job-boards.greenhouse.io/secretariatadvisorsllc/jobs/4401579009",
           "Source": "Official ATS Greenhouse:secretariatadvisorsllc",
-          "PostedAt": "2026-09-10T12:06:59-04:00",
+          "PostedAt": "2026-09-10T12:06:38-04:00",
           "Notes": "timing: Summer 2027"
         },
         {
@@ -828,15 +830,15 @@
           "source": "Greenhouse:alixpartners",
           "origin": "seeded",
           "ok": true,
-          "count": 146
+          "count": 147
         }
       ],
-      "jobsSeen": 146,
+      "jobsSeen": 147,
       "rejected": {
+        "non-economics function": 15,
         "outside firm scope (econ)": 98,
         "not an internship or entry-level role": 20,
-        "non-economics practice": 14,
-        "non-economics function": 14
+        "non-economics practice": 14
       },
       "matches": []
     },
@@ -1701,13 +1703,12 @@
           "source": "Personio:technopolis-group",
           "origin": "seeded",
           "ok": true,
-          "count": 10
+          "count": 9
         }
       ],
-      "jobsSeen": 10,
+      "jobsSeen": 9,
       "rejected": {
-        "not an internship or entry-level role": 7,
-        "non-economics function": 1
+        "not an internship or entry-level role": 7
       },
       "matches": [
         {
@@ -1879,15 +1880,15 @@
           "source": "Greenhouse:baringa",
           "origin": "guessed",
           "ok": true,
-          "count": 100
+          "count": 99
         }
       ],
-      "jobsSeen": 100,
+      "jobsSeen": 99,
       "rejected": {
         "non-economics function": 6,
-        "outside firm scope (econ)": 76,
+        "outside firm scope (econ)": 78,
         "not an internship or entry-level role": 5,
-        "non-economics practice": 10,
+        "non-economics practice": 7,
         "recruiting event / talent pool": 3
       },
       "matches": []
@@ -2337,13 +2338,13 @@
           "source": "Lever:erg",
           "origin": "seeded",
           "ok": true,
-          "count": 55
+          "count": 62
         }
       ],
-      "jobsSeen": 55,
+      "jobsSeen": 62,
       "rejected": {
-        "not an internship or entry-level role": 40,
-        "non-economics function": 13,
+        "not an internship or entry-level role": 46,
+        "non-economics function": 14,
         "non-economics practice": 1
       },
       "matches": [
@@ -2392,12 +2393,12 @@
           "source": "Greenhouse:americaninstitutesforresearch",
           "origin": "guessed",
           "ok": true,
-          "count": 11
+          "count": 10
         }
       ],
-      "jobsSeen": 11,
+      "jobsSeen": 10,
       "rejected": {
-        "not an internship or entry-level role": 7,
+        "not an internship or entry-level role": 6,
         "outside firm scope (econ)": 4
       },
       "matches": []
@@ -2425,27 +2426,15 @@
           "source": "iCIMS:careers-cadmusgroup",
           "origin": "seeded",
           "ok": true,
-          "count": 36
+          "count": 34
         }
       ],
-      "jobsSeen": 36,
+      "jobsSeen": 34,
       "rejected": {
-        "outside firm scope (econ)": 32,
+        "outside firm scope (econ)": 31,
         "non-economics function": 3
       },
-      "matches": [
-        {
-          "Company": "The Cadmus Group",
-          "Category": "Energy & Environmental Economics",
-          "Track": "Entry-level",
-          "Title": "Water Policy Junior Analyst - Entry Level",
-          "Location": "US",
-          "URL": "https://careers-cadmusgroup.icims.com/jobs/3251/job",
-          "Source": "Official ATS iCIMS:careers-cadmusgroup",
-          "PostedAt": "",
-          "Notes": "timing not stated in title"
-        }
-      ]
+      "matches": []
     },
     {
       "company": "Chemonics International",
@@ -2476,9 +2465,9 @@
       "category": "Policy & Research Economics",
       "boards": [
         {
-          "source": "workable:epsys",
+          "source": "Workable:epsys",
           "origin": "seeded",
-          "ok": false,
+          "ok": true,
           "count": 0
         }
       ],
@@ -2728,12 +2717,12 @@
           "source": "Greenhouse:acumen",
           "origin": "guessed",
           "ok": true,
-          "count": 12
+          "count": 13
         }
       ],
-      "jobsSeen": 12,
+      "jobsSeen": 13,
       "rejected": {
-        "not an internship or entry-level role": 11,
+        "not an internship or entry-level role": 12,
         "non-economics function": 1
       },
       "matches": []
@@ -2906,14 +2895,18 @@
       "category": "Energy & Environmental Economics",
       "boards": [
         {
-          "source": "workday:woodmac.wd3.myworkdayjobs.com/woodmaccareers",
+          "source": "Workday:woodmac/woodmaccareers",
           "origin": "seeded",
-          "ok": false,
-          "count": 0
+          "ok": true,
+          "count": 40
         }
       ],
-      "jobsSeen": 0,
-      "rejected": {},
+      "jobsSeen": 40,
+      "rejected": {
+        "outside firm scope (econ)": 27,
+        "non-economics function": 9,
+        "not an internship or entry-level role": 4
+      },
       "matches": []
     },
     {
@@ -2969,20 +2962,25 @@
       "category": "Big 4 & Advisory Economics",
       "boards": [
         {
-          "source": "workday:pwc.wd3.myworkdayjobs.com/US_Entry_Level_Careers",
+          "source": "Workday:pwc/US_Entry_Level_Careers",
           "origin": "seeded",
-          "ok": false,
-          "count": 0
+          "ok": true,
+          "count": 20
         },
         {
-          "source": "workday:pwc.wd3.myworkdayjobs.com/Global_Campus_Careers",
+          "source": "Workday:pwc/Global_Campus_Careers",
           "origin": "seeded",
-          "ok": false,
-          "count": 0
+          "ok": true,
+          "count": 20
         }
       ],
-      "jobsSeen": 0,
-      "rejected": {},
+      "jobsSeen": 40,
+      "rejected": {
+        "outside firm scope (transfer pricing|econom|forensics? consulting|investigations|disputes)": 32,
+        "non-economics function": 2,
+        "non-economics practice": 4,
+        "recruiting event / talent pool": 2
+      },
       "matches": []
     },
     {
@@ -3016,20 +3014,20 @@
           "source": "Oracle:ehzq/CX_1",
           "origin": "seeded",
           "ok": true,
-          "count": 160
+          "count": 156
         },
         {
           "source": "Oracle:ehzq/CX_4",
           "origin": "seeded",
           "ok": true,
-          "count": 159
+          "count": 155
         }
       ],
-      "jobsSeen": 319,
+      "jobsSeen": 311,
       "rejected": {
-        "non-economics practice": 39,
         "outside firm scope (econ)": 240,
-        "non-economics function": 34,
+        "non-economics practice": 37,
+        "non-economics function": 28,
         "not an internship or entry-level role": 6
       },
       "matches": []
@@ -3042,21 +3040,21 @@
           "source": "Oracle:ebqb/CX_1001",
           "origin": "seeded",
           "ok": true,
-          "count": 47
+          "count": 44
         },
         {
           "source": "Oracle:ebqb/BDOEntryLevelCareers",
           "origin": "seeded",
           "ok": true,
-          "count": 634
+          "count": 632
         }
       ],
-      "jobsSeen": 681,
+      "jobsSeen": 676,
       "rejected": {
-        "outside firm scope (econ)": 602,
-        "non-economics function": 38,
+        "outside firm scope (econ)": 597,
+        "non-economics function": 40,
         "not an internship or entry-level role": 19,
-        "non-economics practice": 14
+        "non-economics practice": 12
       },
       "matches": [
         {
@@ -3245,14 +3243,14 @@
           "source": "Greenhouse:precisionaq",
           "origin": "seeded",
           "ok": true,
-          "count": 39
+          "count": 38
         }
       ],
-      "jobsSeen": 39,
+      "jobsSeen": 38,
       "rejected": {
         "outside firm scope (econ)": 12,
         "not an internship or entry-level role": 12,
-        "non-economics function": 14
+        "non-economics function": 13
       },
       "matches": [
         {
@@ -3299,13 +3297,13 @@
           "source": "Lever:avalerehealth",
           "origin": "seeded",
           "ok": true,
-          "count": 72
+          "count": 71
         }
       ],
-      "jobsSeen": 72,
+      "jobsSeen": 71,
       "rejected": {
         "not an internship or entry-level role": 58,
-        "non-economics function": 14
+        "non-economics function": 13
       },
       "matches": []
     },
@@ -3365,12 +3363,12 @@
           "source": "Workday:trinitylifesciences/Trinity",
           "origin": "seeded",
           "ok": true,
-          "count": 63
+          "count": 61
         }
       ],
-      "jobsSeen": 63,
+      "jobsSeen": 61,
       "rejected": {
-        "outside firm scope (\\bvap\\b|value|access|pricing|heor|outcomes|evidence|health economics)": 32,
+        "outside firm scope (\\bvap\\b|value|access|pricing|heor|outcomes|evidence|health economics)": 30,
         "non-economics function": 4,
         "not an internship or entry-level role": 15,
         "non-economics practice": 12
@@ -3531,9 +3529,9 @@
       "category": "Macro & Economic Research",
       "boards": [
         {
-          "source": "workable:capital-economics",
+          "source": "Workable:capital-economics",
           "origin": "seeded",
-          "ok": false,
+          "ok": true,
           "count": 0
         }
       ],

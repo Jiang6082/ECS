@@ -1,9 +1,50 @@
 {
-  "generatedAt": "2026-12-08T02:54:46.897Z",
-  "previousScanAt": "2026-12-06T21:11:51.624Z",
-  "currentScanAt": "2026-12-08T02:53:45.349Z",
-  "previousRows": 87,
+  "generatedAt": "2026-12-09T00:00:50.152Z",
+  "previousScanAt": "2026-12-08T02:53:45.349Z",
+  "currentScanAt": "2026-12-08T23:59:29.757Z",
+  "previousRows": 69,
   "currentRows": 69,
   "added": [],
-  "removed": []
+  "removed": [
+    {
+      "Company": "NERA Economic Consulting",
+      "Category": "Litigation, Antitrust & Damages",
+      "Title": "NERA Summer Intern 2027 - London",
+      "Location": "London - St. Botolph",
+      "Region": "Europe",
+      "URL": "https://mmc.wd1.myworkdayjobs.com/MMC/job/London---St-Botolph/NERA-Summer-Intern-2027---London_R_363208",
+      "Source": "Official ATS Workday:mmc/MMC",
+      "Status": "Confirmed official posting"
+    },
+    {
+      "Company": "NERA Economic Consulting",
+      "Category": "Litigation, Antitrust & Damages",
+      "Title": "NERA Summer Internship (Summer 2028 Grads) (Multiple Locations)",
+      "Location": "6 Locations",
+      "Region": "Remote / Unspecified",
+      "URL": "https://mmc.wd1.myworkdayjobs.com/MMC/job/New-York---1166/NERA-Summer-Internship--Summer-2028-Grads---Multiple-Locations-_R_364008-1",
+      "Source": "Official ATS Workday:mmc/MMC",
+      "Status": "Confirmed official posting"
+    },
+    {
+      "Company": "NERA Economic Consulting",
+      "Category": "Litigation, Antitrust & Damages",
+      "Title": "NERA: Internship (Berlin and Frankfurt)",
+      "Location": "2 Locations",
+      "Region": "Remote / Unspecified",
+      "URL": "https://mmc.wd1.myworkdayjobs.com/MMC/job/Berlin---Linden-14/NERA--Internship--Berlin-and-Frankfurt-_R_281719-1",
+      "Source": "Official ATS Workday:mmc/MMC",
+      "Status": "Confirmed official posting"
+    },
+    {
+      "Company": "FTI Consulting (Economic Consulting)",
+      "Category": "Litigation, Antitrust & Damages",
+      "Title": "Praktikant (m/w/d), Valuation & IP",
+      "Location": "2 Locations",
+      "Region": "Remote / Unspecified",
+      "URL": "https://fticonsulting.wd108.myworkdayjobs.com/FTIConsultingCareers/job/Frankfurt-Germany/Praktikant--m-w-d---Valuation---IP_JR260651",
+      "Source": "Official ATS Workday:fticonsulting/FTIConsultingCareers",
+      "Status": "Confirmed official posting"
+    }
+  ]
 }

@@ -1,10 +1,10 @@
 # Econ Consulting Internship Scan v2
 
-Scanned: 2026-12-08T02:53:45.349Z
+Scanned: 2026-12-08T23:59:29.757Z
 Firms searched: 232
 Career pages checked: 229
 Internship roles/leads retained: 69
-Entry-level analyst roles (separate report): 22
+Entry-level analyst roles (separate report): 21
 
 Scope: litigation/antitrust economics, competition & regulatory economics, policy & research economics, energy economics, transfer pricing & valuation, Big-4 economics practices, health economics / HEOR, and macro research consultancies. Target: internships, summer analyst/associate/consultant programs, placements and vacation schemes for the 2027 cycle (undated postings kept).
 
@@ -118,9 +118,11 @@ _None._
 ## Confirmed: Enumerated Source Reports No Open Postings
 
 - Andersen (Transfer Pricing)
+- Capital Economics
 - Chmura Economics & Analytics
 - Coherent Economics
 - Cornwall Insight
+- Economic & Planning Systems
 - Edgeworth Economics
 - REMI
 - Stout
@@ -135,6 +137,7 @@ _None._
 - Axiom Economics
 - Baringa
 - Eastern Research Group
+- Econ One
 - Fathom Consulting
 - Fideres
 - Frontier Economics
@@ -145,6 +148,7 @@ _None._
 - Lightcast
 - Lumanity
 - Nous Group
+- PwC (Economics / Transfer Pricing / Forensics)
 - SEO Amsterdam Economics
 - Stanford Consulting Group
 - Synapse Energy Economics
@@ -152,6 +156,7 @@ _None._
 - Trinity Life Sciences
 - Urban Institute
 - Wakely Consulting Group
+- Wood Mackenzie
 
 ## Unverified: Could Not Fully Enumerate
 
@@ -187,7 +192,6 @@ No official source was enumerated (email-only applications, unsupported ATS, or 
 - CEPA
 - Cambridge Econometrics
 - Camoin Associates
-- Capital Economics
 - Capital Trade
 - Castalia
 - Cebr
@@ -215,9 +219,7 @@ No official source was enumerated (email-only applications, unsupported ATS, or 
 - ERS Group
 - EY (QUEST / Economic Advisory / Transfer Pricing)
 - EY UK Economic Advisory
-- Econ One
 - Econometrica
-- Economic & Planning Systems
 - Economic Consulting Associates
 - Economic Consulting Services
 - Economic Insight
@@ -303,7 +305,6 @@ No official source was enumerated (email-only applications, unsupported ATS, or 
 - Precision Economics
 - Prognos
 - Prometeia
-- PwC (Economics / Transfer Pricing / Forensics)
 - Quadrant Economics
 - Quantitative Economic Solutions
 - RBB Economics
@@ -338,5 +339,4 @@ No official source was enumerated (email-only applications, unsupported ATS, or 
 - WIK-Consult
 - Welch Consulting
 - Westat
-- Wood Mackenzie
 - Xcenda (Cencora)

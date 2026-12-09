@@ -1,19 +1,19 @@
 # ECS Latest Econ Consulting Scan
 
-Last updated: 2026-12-08T02:53:45.349Z
+Last updated: 2026-12-08T23:59:29.757Z
 
 ## Summary
 
 - Firms searched: 232
 - Career pages checked: 229
 - Current internship roles: 69
-- Entry-level analyst roles: 22 ([list](econ_entry_level_roles.md))
+- Entry-level analyst roles: 21 ([list](econ_entry_level_roles.md))
 - New stable job URLs since previous scan: 0
-- No longer present since previous scan: 0
+- No longer present since previous scan: 4
 - Firms with matching roles: 17
-- Confirmed no open postings: 7
-- Openings but no matching role: 25
-- Could not fully verify: 183
+- Confirmed no open postings: 9
+- Openings but no matching role: 28
+- Could not fully verify: 178
 
 ## Internships By Practice Area
 
@@ -65,7 +65,10 @@ _None._
 
 ## No Longer Present
 
-_None._
+- **NERA Economic Consulting** - [NERA Summer Intern 2027 - London](https://mmc.wd1.myworkdayjobs.com/MMC/job/London---St-Botolph/NERA-Summer-Intern-2027---London_R_363208) - London - St. Botolph
+- **NERA Economic Consulting** - [NERA Summer Internship (Summer 2028 Grads) (Multiple Locations)](https://mmc.wd1.myworkdayjobs.com/MMC/job/New-York---1166/NERA-Summer-Internship--Summer-2028-Grads---Multiple-Locations-_R_364008-1) - 6 Locations
+- **NERA Economic Consulting** - [NERA: Internship (Berlin and Frankfurt)](https://mmc.wd1.myworkdayjobs.com/MMC/job/Berlin---Linden-14/NERA--Internship--Berlin-and-Frankfurt-_R_281719-1) - 2 Locations
+- **FTI Consulting (Economic Consulting)** - [Praktikant (m/w/d), Valuation & IP](https://fticonsulting.wd108.myworkdayjobs.com/FTIConsultingCareers/job/Frankfurt-Germany/Praktikant--m-w-d---Valuation---IP_JR260651) - 2 Locations
 
 ## Full Reports
 

@@ -1,5 +1,5 @@
 {
-  "searchedAt": "2026-12-08T02:53:45.349Z",
+  "searchedAt": "2026-12-08T23:59:29.757Z",
   "companies": [
     "Analysis Group",
     "Cornerstone Research",
@@ -1741,10 +1741,10 @@
       "boards": [
         {
           "source": "Greenhouse:baringa",
-          "jobsSeen": 100
+          "jobsSeen": 99
         }
       ],
-      "jobsSeen": 100,
+      "jobsSeen": 99,
       "relevantRoles": 0
     },
     {
@@ -2102,8 +2102,8 @@
       "company": "ACIL Allen",
       "pageUrl": "https://careercenter.acil.org/",
       "resolvedUrl": "https://careercenter.acil.org/",
-      "pageOk": false,
-      "pageStatus": 403,
+      "pageOk": true,
+      "pageStatus": 200,
       "atsTokens": {},
       "unsupportedAts": [],
       "boards": [],
@@ -2242,10 +2242,10 @@
       "boards": [
         {
           "source": "Breezy:iec",
-          "jobsSeen": 2
+          "jobsSeen": 1
         }
       ],
-      "jobsSeen": 2,
+      "jobsSeen": 1,
       "relevantRoles": 0
     },
     {
@@ -2333,10 +2333,10 @@
       "boards": [
         {
           "source": "Greenhouse:americaninstitutesforresearch",
-          "jobsSeen": 11
+          "jobsSeen": 10
         }
       ],
-      "jobsSeen": 11,
+      "jobsSeen": 10,
       "relevantRoles": 0
     },
     {
@@ -2613,10 +2613,10 @@
       "boards": [
         {
           "source": "Greenhouse:acumen",
-          "jobsSeen": 12
+          "jobsSeen": 13
         }
       ],
-      "jobsSeen": 12,
+      "jobsSeen": 13,
       "relevantRoles": 0
     },
     {
@@ -3018,10 +3018,10 @@
       "boards": [
         {
           "source": "Oracle:ebqb/BDOExperiencedCareers",
-          "jobsSeen": 634
+          "jobsSeen": 632
         }
       ],
-      "jobsSeen": 634,
+      "jobsSeen": 632,
       "relevantRoles": 4
     },
     {
@@ -3047,8 +3047,8 @@
       "company": "Crowe (Transfer Pricing)",
       "pageUrl": "https://www.crowe.com/careers",
       "resolvedUrl": "https://www.crowe.com/careers",
-      "pageOk": false,
-      "pageStatus": 403,
+      "pageOk": true,
+      "pageStatus": 200,
       "atsTokens": {},
       "unsupportedAts": [],
       "boards": [],
@@ -3378,14 +3378,14 @@
         },
         {
           "source": "iCIMS:emeacareers-lumanity",
-          "jobsSeen": 27
+          "jobsSeen": 25
         },
         {
           "source": "iCIMS:earlycareer-lumanity",
           "jobsSeen": 0
         }
       ],
-      "jobsSeen": 55,
+      "jobsSeen": 53,
       "relevantRoles": 0
     },
     {
@@ -3403,13 +3403,8 @@
         ]
       },
       "unsupportedAts": [],
-      "boards": [
-        {
-          "source": "Workday:myhrabc/Global",
-          "jobsSeen": 60
-        }
-      ],
-      "jobsSeen": 60,
+      "boards": [],
+      "jobsSeen": 0,
       "relevantRoles": 0
     },
     {

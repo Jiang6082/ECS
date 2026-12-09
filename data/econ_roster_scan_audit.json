@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-08T02:54:46.854Z",
-  "scanStartedAt": "2026-12-08T02:53:45.349Z",
+  "generatedAt": "2026-12-09T00:00:50.110Z",
+  "scanStartedAt": "2026-12-08T23:59:29.757Z",
   "sourceRosterEntries": 232,
   "canonicalCompanies": 232,
   "counts": {
     "matching-role-found": 17,
-    "confirmed-no-open-postings": 7,
-    "confirmed-openings-no-matching-role": 25,
-    "could-not-fully-verify": 183
+    "confirmed-no-open-postings": 9,
+    "confirmed-openings-no-matching-role": 28,
+    "could-not-fully-verify": 178
   },
   "companies": [
     {
@@ -181,7 +181,7 @@
         "Econ One"
       ],
       "category": "Litigation, Antitrust & Damages",
-      "status": "could-not-fully-verify",
+      "status": "confirmed-openings-no-matching-role",
       "careerPages": [
         "https://econone.com/careers/"
       ],
@@ -1510,7 +1510,7 @@
       ],
       "livePages": 2,
       "attemptedPages": 3,
-      "jobsSeen": 100,
+      "jobsSeen": 99,
       "relevantRoles": 0
     },
     {
@@ -1990,7 +1990,7 @@
       "careerPages": [
         "https://careercenter.acil.org/"
       ],
-      "livePages": 0,
+      "livePages": 1,
       "attemptedPages": 1,
       "jobsSeen": 0,
       "relevantRoles": 0
@@ -2219,7 +2219,7 @@
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 2,
+      "jobsSeen": 1,
       "relevantRoles": 0
     },
     {
@@ -2294,7 +2294,7 @@
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 11,
+      "jobsSeen": 10,
       "relevantRoles": 0
     },
     {
@@ -2382,7 +2382,7 @@
         "Economic & Planning Systems"
       ],
       "category": "Policy & Research Economics",
-      "status": "could-not-fully-verify",
+      "status": "confirmed-no-open-postings",
       "careerPages": [
         "https://www.epsys.com/careers"
       ],
@@ -2536,7 +2536,7 @@
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 12,
+      "jobsSeen": 13,
       "relevantRoles": 0
     },
     {
@@ -2766,7 +2766,7 @@
         "Wood Mackenzie"
       ],
       "category": "Energy & Environmental Economics",
-      "status": "could-not-fully-verify",
+      "status": "confirmed-openings-no-matching-role",
       "careerPages": [
         "https://www.woodmac.com/careers/overview/",
         "https://woodmac.wd3.myworkdayjobs.com/woodmaccareers",
@@ -2873,7 +2873,7 @@
         "PwC (Economics / Transfer Pricing / Forensics)"
       ],
       "category": "Big 4 & Advisory Economics",
-      "status": "could-not-fully-verify",
+      "status": "confirmed-openings-no-matching-role",
       "careerPages": [
         "https://jobs.us.pwc.com/entry-level-transfer-pricing"
       ],
@@ -2940,7 +2940,7 @@
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 634,
+      "jobsSeen": 632,
       "relevantRoles": 4
     },
     {
@@ -2970,7 +2970,7 @@
         "https://careers.crowe.com/",
         "https://careers.crowe.com/student-careers"
       ],
-      "livePages": 2,
+      "livePages": 3,
       "attemptedPages": 3,
       "jobsSeen": 0,
       "relevantRoles": 0
@@ -3243,7 +3243,7 @@
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 55,
+      "jobsSeen": 53,
       "relevantRoles": 0
     },
     {
@@ -3258,7 +3258,7 @@
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 60,
+      "jobsSeen": 0,
       "relevantRoles": 0
     },
     {
@@ -3405,7 +3405,7 @@
         "Capital Economics"
       ],
       "category": "Macro & Economic Research",
-      "status": "could-not-fully-verify",
+      "status": "confirmed-no-open-postings",
       "careerPages": [
         "https://apply.workable.com/capital-economics/"
       ],

@@ -1,5 +1,5 @@
 {
-  "searchedAt": "2026-12-08T02:53:45.349Z",
+  "searchedAt": "2026-12-08T23:59:29.757Z",
   "companies": [
     "Analysis Group",
     "Cornerstone Research",
@@ -235,7 +235,7 @@
     "S&P Global (Economics)"
   ],
   "careerPageDb": {
-    "generatedAt": "2026-12-08T02:53:45.350Z",
+    "generatedAt": "2026-12-08T23:59:29.757Z",
     "companies": {
       "Analysis Group": {
         "careerPages": [
@@ -3961,10 +3961,10 @@
       "boards": [
         {
           "source": "Greenhouse:baringa",
-          "jobsSeen": 100
+          "jobsSeen": 99
         }
       ],
-      "jobsSeen": 100,
+      "jobsSeen": 99,
       "relevantRoles": 0
     },
     {
@@ -4322,8 +4322,8 @@
       "company": "ACIL Allen",
       "pageUrl": "https://careercenter.acil.org/",
       "resolvedUrl": "https://careercenter.acil.org/",
-      "pageOk": false,
-      "pageStatus": 403,
+      "pageOk": true,
+      "pageStatus": 200,
       "atsTokens": {},
       "unsupportedAts": [],
       "boards": [],
@@ -4462,10 +4462,10 @@
       "boards": [
         {
           "source": "Breezy:iec",
-          "jobsSeen": 2
+          "jobsSeen": 1
         }
       ],
-      "jobsSeen": 2,
+      "jobsSeen": 1,
       "relevantRoles": 0
     },
     {
@@ -4553,10 +4553,10 @@
       "boards": [
         {
           "source": "Greenhouse:americaninstitutesforresearch",
-          "jobsSeen": 11
+          "jobsSeen": 10
         }
       ],
-      "jobsSeen": 11,
+      "jobsSeen": 10,
       "relevantRoles": 0
     },
     {
@@ -4833,10 +4833,10 @@
       "boards": [
         {
           "source": "Greenhouse:acumen",
-          "jobsSeen": 12
+          "jobsSeen": 13
         }
       ],
-      "jobsSeen": 12,
+      "jobsSeen": 13,
       "relevantRoles": 0
     },
     {
@@ -5238,10 +5238,10 @@
       "boards": [
         {
           "source": "Oracle:ebqb/BDOExperiencedCareers",
-          "jobsSeen": 634
+          "jobsSeen": 632
         }
       ],
-      "jobsSeen": 634,
+      "jobsSeen": 632,
       "relevantRoles": 4
     },
     {
@@ -5267,8 +5267,8 @@
       "company": "Crowe (Transfer Pricing)",
       "pageUrl": "https://www.crowe.com/careers",
       "resolvedUrl": "https://www.crowe.com/careers",
-      "pageOk": false,
-      "pageStatus": 403,
+      "pageOk": true,
+      "pageStatus": 200,
       "atsTokens": {},
       "unsupportedAts": [],
       "boards": [],
@@ -5598,14 +5598,14 @@
         },
         {
           "source": "iCIMS:emeacareers-lumanity",
-          "jobsSeen": 27
+          "jobsSeen": 25
         },
         {
           "source": "iCIMS:earlycareer-lumanity",
           "jobsSeen": 0
         }
       ],
-      "jobsSeen": 55,
+      "jobsSeen": 53,
       "relevantRoles": 0
     },
     {
@@ -5623,13 +5623,8 @@
         ]
       },
       "unsupportedAts": [],
-      "boards": [
-        {
-          "source": "Workday:myhrabc/Global",
-          "jobsSeen": 60
-        }
-      ],
-      "jobsSeen": 60,
+      "boards": [],
+      "jobsSeen": 0,
       "relevantRoles": 0
     },
     {
@@ -6547,7 +6542,7 @@
       "Location": "Madrid, Spain",
       "URL": "https://fticonsulting.wd108.myworkdayjobs.com/CompassLexeconCareers/job/Madrid-Spain/Intern---Competition-Practice---Madrid_JR261344",
       "Source": "Official ATS Workday:fticonsulting/CompassLexeconCareers",
-      "PostedAt": "Posted Today",
+      "PostedAt": "Posted Yesterday",
       "Notes": "timing not stated in title",
       "Status": "Confirmed official posting",
       "Region": "Europe"
@@ -6703,7 +6698,7 @@
       "Location": "Paris, France",
       "URL": "https://fticonsulting.wd108.myworkdayjobs.com/FTIConsultingCareers/job/Paris-France/ET-2027--Intern--Economic---Financial-Consulting_JR261872",
       "Source": "Official ATS Workday:fticonsulting/FTIConsultingCareers",
-      "PostedAt": "Posted 18 Days Ago",
+      "PostedAt": "Posted 19 Days Ago",
       "Notes": "timing: 2027",
       "Status": "Confirmed official posting",
       "Region": "Europe"
@@ -6716,7 +6711,7 @@
       "Location": "Bogota, Colombia",
       "URL": "https://fticonsulting.wd108.myworkdayjobs.com/FTIConsultingCareers/job/Bogota-Colombia/Intern--Economic-Consulting_JR261985",
       "Source": "Official ATS Workday:fticonsulting/FTIConsultingCareers",
-      "PostedAt": "Posted 4 Days Ago",
+      "PostedAt": "Posted 5 Days Ago",
       "Notes": "timing not stated in title",
       "Status": "Confirmed official posting",
       "Region": "South America"
@@ -7320,19 +7315,6 @@
       "Notes": "timing not stated in title",
       "Status": "Confirmed official posting",
       "Region": "Europe"
-    },
-    {
-      "Company": "The Cadmus Group",
-      "Category": "Energy & Environmental Economics",
-      "Track": "Entry-level",
-      "Title": "Water Policy Junior Analyst - Entry Level",
-      "Location": "Arlington, VA, US | Boston, MA, US | Waltham, MA, US",
-      "URL": "https://careers-cadmusgroup.icims.com/jobs/3251/job",
-      "Source": "Official ATS iCIMS:careers-cadmusgroup",
-      "PostedAt": "",
-      "Notes": "timing not stated in title",
-      "Status": "Confirmed official posting",
-      "Region": "North America"
     }
   ],
   "companiesWithoutRows": [
@@ -7554,9 +7536,11 @@
   ],
   "confirmedNoOpenPostings": [
     "Andersen (Transfer Pricing)",
+    "Capital Economics",
     "Chmura Economics & Analytics",
     "Coherent Economics",
     "Cornwall Insight",
+    "Economic & Planning Systems",
     "Edgeworth Economics",
     "REMI",
     "Stout"
@@ -7570,6 +7554,7 @@
     "Axiom Economics",
     "Baringa",
     "Eastern Research Group",
+    "Econ One",
     "Fathom Consulting",
     "Fideres",
     "Frontier Economics",
@@ -7580,13 +7565,15 @@
     "Lightcast",
     "Lumanity",
     "Nous Group",
+    "PwC (Economics / Transfer Pricing / Forensics)",
     "SEO Amsterdam Economics",
     "Stanford Consulting Group",
     "Synapse Energy Economics",
     "The Cadmus Group",
     "Trinity Life Sciences",
     "Urban Institute",
-    "Wakely Consulting Group"
+    "Wakely Consulting Group",
+    "Wood Mackenzie"
   ],
   "couldNotFullyVerify": [
     "ACIL Allen",
@@ -7619,7 +7606,6 @@
     "CEPA",
     "Cambridge Econometrics",
     "Camoin Associates",
-    "Capital Economics",
     "Capital Trade",
     "Castalia",
     "Cebr",
@@ -7647,9 +7633,7 @@
     "ERS Group",
     "EY (QUEST / Economic Advisory / Transfer Pricing)",
     "EY UK Economic Advisory",
-    "Econ One",
     "Econometrica",
-    "Economic & Planning Systems",
     "Economic Consulting Associates",
     "Economic Consulting Services",
     "Economic Insight",
@@ -7735,7 +7719,6 @@
     "Precision Economics",
     "Prognos",
     "Prometeia",
-    "PwC (Economics / Transfer Pricing / Forensics)",
     "Quadrant Economics",
     "Quantitative Economic Solutions",
     "RBB Economics",
@@ -7770,7 +7753,6 @@
     "WIK-Consult",
     "Welch Consulting",
     "Westat",
-    "Wood Mackenzie",
     "Xcenda (Cencora)"
   ]
 }
