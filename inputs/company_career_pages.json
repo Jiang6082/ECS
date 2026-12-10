@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T23:59:29.757Z",
+  "generatedAt": "2026-12-10T04:00:58.701Z",
   "companies": {
     "Analysis Group": {
       "careerPages": [
@@ -220,8 +220,10 @@
       "updatedAt": "2026-09-27T00:00:00.000Z"
     },
     "Ashenfelter & Ashmore": {
-      "careerPages": [],
-      "updatedAt": "2026-09-27T00:00:00.000Z"
+      "careerPages": [
+        "https://www.ashmoregroup.com/en-gb/careers"
+      ],
+      "updatedAt": "2026-12-10T04:00:58.701Z"
     },
     "Finnerty Economic Consulting": {
       "careerPages": [],
@@ -294,8 +296,10 @@
       "updatedAt": "2026-10-01T18:45:37.965Z"
     },
     "Market Platform Dynamics": {
-      "careerPages": [],
-      "updatedAt": "2026-09-27T00:00:00.000Z"
+      "careerPages": [
+        "https://d365market.com/"
+      ],
+      "updatedAt": "2026-12-10T04:00:58.701Z"
     },
     "Invotex": {
       "careerPages": [],
@@ -513,8 +517,10 @@
       "updatedAt": "2026-09-27T00:00:00.000Z"
     },
     "Perspective Economics": {
-      "careerPages": [],
-      "updatedAt": "2026-09-27T00:00:00.000Z"
+      "careerPages": [
+        "https://economicsperspective.com/"
+      ],
+      "updatedAt": "2026-12-10T04:00:58.701Z"
     },
     "DotEcon": {
       "careerPages": [
@@ -778,8 +784,10 @@
       "updatedAt": "2026-10-06T18:52:08.602Z"
     },
     "The Centre for International Economics": {
-      "careerPages": [],
-      "updatedAt": "2026-09-27T00:00:00.000Z"
+      "careerPages": [
+        "https://www.imf.org/en/about/careers"
+      ],
+      "updatedAt": "2026-12-10T04:00:58.701Z"
     },
     "Marsden Jacob Associates": {
       "careerPages": [

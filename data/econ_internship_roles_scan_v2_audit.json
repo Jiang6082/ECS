@@ -1,5 +1,5 @@
 {
-  "searchedAt": "2026-12-08T23:59:29.757Z",
+  "searchedAt": "2026-12-10T04:00:58.700Z",
   "companies": [
     "Analysis Group",
     "Cornerstone Research",
@@ -240,13 +240,11 @@
     "MiCRA",
     "Nathan Associates",
     "Micronomics",
-    "Ashenfelter & Ashmore",
     "Finnerty Economic Consulting",
     "Precision Economics",
     "Economic Consulting Services",
     "Empiris",
     "EmployStats",
-    "Market Platform Dynamics",
     "Invotex",
     "The Kenrich Group",
     "Gnarus Advisors",
@@ -256,7 +254,6 @@
     "Vocational Economics",
     "Europe Economics",
     "Polynomics",
-    "Perspective Economics",
     "Lexonomics",
     "CE Delft",
     "Decisio",
@@ -266,7 +263,6 @@
     "Prometeia",
     "Indecon",
     "SQW",
-    "The Centre for International Economics",
     "Oakley Greenwood",
     "Mandala Partners",
     "Nous Group",
@@ -672,8 +668,13 @@
         ]
       },
       "unsupportedAts": [],
-      "boards": [],
-      "jobsSeen": 0,
+      "boards": [
+        {
+          "source": "Workday:stout/Stout-Experienced-Careers",
+          "jobsSeen": 36
+        }
+      ],
+      "jobsSeen": 36,
       "relevantRoles": 0
     },
     {
@@ -728,10 +729,32 @@
       "resolvedUrl": "https://hl.com/careers/",
       "pageOk": true,
       "pageStatus": 200,
-      "atsTokens": {},
-      "unsupportedAts": [],
-      "boards": [],
-      "jobsSeen": 0,
+      "atsTokens": {
+        "workday": [
+          {
+            "host": "hl.wd1.myworkdayjobs.com",
+            "site": "Campus"
+          },
+          {
+            "host": "hl.wd1.myworkdayjobs.com",
+            "site": "Lateral"
+          },
+          {
+            "host": "hl.wd1.myworkdayjobs.com",
+            "site": "Corporate"
+          }
+        ]
+      },
+      "unsupportedAts": [
+        "taleo"
+      ],
+      "boards": [
+        {
+          "source": "Workday:hl/Corporate",
+          "jobsSeen": 23
+        }
+      ],
+      "jobsSeen": 23,
       "relevantRoles": 0
     },
     {
@@ -922,6 +945,18 @@
       "relevantRoles": 0
     },
     {
+      "company": "Ashenfelter & Ashmore",
+      "pageUrl": "https://www.ashmoregroup.com/en-gb/careers",
+      "resolvedUrl": "https://www.ashmoregroup.com/en-gb/careers",
+      "pageOk": true,
+      "pageStatus": 200,
+      "atsTokens": {},
+      "unsupportedAts": [],
+      "boards": [],
+      "jobsSeen": 0,
+      "relevantRoles": 0
+    },
+    {
       "company": "Fideres",
       "pageUrl": "https://job-boards.eu.greenhouse.io/fideres",
       "resolvedUrl": "https://job-boards.eu.greenhouse.io/fideres",
@@ -1046,6 +1081,18 @@
       "relevantRoles": 0
     },
     {
+      "company": "Market Platform Dynamics",
+      "pageUrl": "https://d365market.com/",
+      "resolvedUrl": "https://d365market.com/",
+      "pageOk": false,
+      "pageStatus": 429,
+      "atsTokens": {},
+      "unsupportedAts": [],
+      "boards": [],
+      "jobsSeen": 0,
+      "relevantRoles": 0
+    },
+    {
       "company": "J.S. Held",
       "pageUrl": "https://www.jsheld.com/about-us/careers",
       "resolvedUrl": "https://www.jsheld.com/about-us/careers",
@@ -1072,10 +1119,10 @@
       "boards": [
         {
           "source": "SmartRecruiters:JSHeldLLC",
-          "jobsSeen": 106
+          "jobsSeen": 108
         }
       ],
-      "jobsSeen": 106,
+      "jobsSeen": 108,
       "relevantRoles": 0
     },
     {
@@ -1154,8 +1201,8 @@
       "company": "Bates Group",
       "pageUrl": "https://my.batestech.edu/",
       "resolvedUrl": "https://my.batestech.edu/",
-      "pageOk": true,
-      "pageStatus": 202,
+      "pageOk": false,
+      "pageStatus": 0,
       "atsTokens": {},
       "unsupportedAts": [],
       "boards": [],
@@ -1166,8 +1213,8 @@
       "company": "Alvarez & Marsal (Disputes & Investigations)",
       "pageUrl": "https://alvarezguitars.com/",
       "resolvedUrl": "https://alvarezguitars.com/",
-      "pageOk": true,
-      "pageStatus": 202,
+      "pageOk": false,
+      "pageStatus": 0,
       "atsTokens": {},
       "unsupportedAts": [],
       "boards": [],
@@ -1358,10 +1405,10 @@
       "boards": [
         {
           "source": "Pinpoint:auroraer.pinpointhq.com",
-          "jobsSeen": 77
+          "jobsSeen": 78
         }
       ],
-      "jobsSeen": 77,
+      "jobsSeen": 78,
       "relevantRoles": 6
     },
     {
@@ -1519,6 +1566,18 @@
       "relevantRoles": 0
     },
     {
+      "company": "Perspective Economics",
+      "pageUrl": "https://economicsperspective.com/",
+      "resolvedUrl": "https://economicsperspective.com/",
+      "pageOk": true,
+      "pageStatus": 200,
+      "atsTokens": {},
+      "unsupportedAts": [],
+      "boards": [],
+      "jobsSeen": 0,
+      "relevantRoles": 0
+    },
+    {
       "company": "DotEcon",
       "pageUrl": "https://www.dotecon.com/careers",
       "resolvedUrl": "https://www.dotecon.com/careers",
@@ -1570,8 +1629,8 @@
       "company": "Volterra Partners",
       "pageUrl": "https://volterrakirkland.com/",
       "resolvedUrl": "https://volterrakirkland.com/",
-      "pageOk": true,
-      "pageStatus": 202,
+      "pageOk": false,
+      "pageStatus": 502,
       "atsTokens": {},
       "unsupportedAts": [],
       "boards": [],
@@ -1630,42 +1689,24 @@
       "company": "Analysys Mason",
       "pageUrl": "https://www.analysysmason.com/careers/",
       "resolvedUrl": "https://www.analysysmason.com/careers/",
-      "pageOk": true,
-      "pageStatus": 200,
-      "atsTokens": {
-        "smartrecruiters": [
-          "AnalysysMason1"
-        ]
-      },
+      "pageOk": false,
+      "pageStatus": 403,
+      "atsTokens": {},
       "unsupportedAts": [],
-      "boards": [
-        {
-          "source": "SmartRecruiters:AnalysysMason1",
-          "jobsSeen": 44
-        }
-      ],
-      "jobsSeen": 44,
+      "boards": [],
+      "jobsSeen": 0,
       "relevantRoles": 0
     },
     {
       "company": "Analysys Mason",
       "pageUrl": "https://www.analysysmason.com/careers/your-career-journey/",
       "resolvedUrl": "https://www.analysysmason.com/careers/your-career-journey/",
-      "pageOk": true,
-      "pageStatus": 200,
-      "atsTokens": {
-        "smartrecruiters": [
-          "AnalysysMason1"
-        ]
-      },
+      "pageOk": false,
+      "pageStatus": 403,
+      "atsTokens": {},
       "unsupportedAts": [],
-      "boards": [
-        {
-          "source": "SmartRecruiters:AnalysysMason1",
-          "jobsSeen": 44
-        }
-      ],
-      "jobsSeen": 44,
+      "boards": [],
+      "jobsSeen": 0,
       "relevantRoles": 0
     },
     {
@@ -1741,10 +1782,10 @@
       "boards": [
         {
           "source": "Greenhouse:baringa",
-          "jobsSeen": 99
+          "jobsSeen": 96
         }
       ],
-      "jobsSeen": 99,
+      "jobsSeen": 96,
       "relevantRoles": 0
     },
     {
@@ -1956,8 +1997,8 @@
       "company": "REF-E",
       "pageUrl": "https://asktheref.org/",
       "resolvedUrl": "https://asktheref.org/",
-      "pageOk": true,
-      "pageStatus": 202,
+      "pageOk": false,
+      "pageStatus": 0,
       "atsTokens": {},
       "unsupportedAts": [],
       "boards": [],
@@ -2116,6 +2157,18 @@
       "resolvedUrl": "https://www.synergies.com.au/careers/",
       "pageOk": true,
       "pageStatus": 200,
+      "atsTokens": {},
+      "unsupportedAts": [],
+      "boards": [],
+      "jobsSeen": 0,
+      "relevantRoles": 0
+    },
+    {
+      "company": "The Centre for International Economics",
+      "pageUrl": "https://www.imf.org/en/about/careers",
+      "resolvedUrl": "https://www.imf.org/en/about/careers",
+      "pageOk": false,
+      "pageStatus": 403,
       "atsTokens": {},
       "unsupportedAts": [],
       "boards": [],
@@ -2333,10 +2386,10 @@
       "boards": [
         {
           "source": "Greenhouse:americaninstitutesforresearch",
-          "jobsSeen": 10
+          "jobsSeen": 11
         }
       ],
-      "jobsSeen": 10,
+      "jobsSeen": 11,
       "relevantRoles": 0
     },
     {
@@ -3018,10 +3071,10 @@
       "boards": [
         {
           "source": "Oracle:ebqb/BDOExperiencedCareers",
-          "jobsSeen": 632
+          "jobsSeen": 633
         }
       ],
-      "jobsSeen": 632,
+      "jobsSeen": 633,
       "relevantRoles": 4
     },
     {
@@ -3039,16 +3092,21 @@
         ]
       },
       "unsupportedAts": [],
-      "boards": [],
-      "jobsSeen": 0,
+      "boards": [
+        {
+          "source": "Workday:rsm/RSMCareers",
+          "jobsSeen": 160
+        }
+      ],
+      "jobsSeen": 160,
       "relevantRoles": 0
     },
     {
       "company": "Crowe (Transfer Pricing)",
       "pageUrl": "https://www.crowe.com/careers",
       "resolvedUrl": "https://www.crowe.com/careers",
-      "pageOk": true,
-      "pageStatus": 200,
+      "pageOk": false,
+      "pageStatus": 403,
       "atsTokens": {},
       "unsupportedAts": [],
       "boards": [],
@@ -3251,8 +3309,8 @@
       "company": "IQVIA (HEOR)",
       "pageUrl": "https://iqvia.wd1.myworkdayjobs.com/IQVIA/",
       "resolvedUrl": "https://iqvia.wd1.myworkdayjobs.com/IQVIA/",
-      "pageOk": false,
-      "pageStatus": 429,
+      "pageOk": true,
+      "pageStatus": 200,
       "atsTokens": {
         "workday": [
           {
@@ -3374,7 +3432,7 @@
       "boards": [
         {
           "source": "iCIMS:uscareers-lumanity",
-          "jobsSeen": 28
+          "jobsSeen": 30
         },
         {
           "source": "iCIMS:emeacareers-lumanity",
@@ -3385,7 +3443,7 @@
           "jobsSeen": 0
         }
       ],
-      "jobsSeen": 53,
+      "jobsSeen": 55,
       "relevantRoles": 0
     },
     {
@@ -3403,8 +3461,13 @@
         ]
       },
       "unsupportedAts": [],
-      "boards": [],
-      "jobsSeen": 0,
+      "boards": [
+        {
+          "source": "Workday:myhrabc/Global",
+          "jobsSeen": 100
+        }
+      ],
+      "jobsSeen": 100,
       "relevantRoles": 0
     },
     {
@@ -3508,10 +3571,10 @@
         },
         {
           "source": "iCIMS:rtihs-rtiinc",
-          "jobsSeen": 10
+          "jobsSeen": 9
         }
       ],
-      "jobsSeen": 10,
+      "jobsSeen": 9,
       "relevantRoles": 0
     },
     {
