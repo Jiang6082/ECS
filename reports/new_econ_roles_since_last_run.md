@@ -1,11 +1,11 @@
 # New Econ Consulting Roles Since Last Run
 
-Previous scan: 2026-12-08T23:59:29.757Z
-Current scan: 2026-12-10T04:00:58.700Z
-Previous rows: 69
-Current rows: 75
+Previous scan: 2026-12-10T04:00:58.700Z
+Current scan: 2026-12-11T06:30:26.323Z
+Previous rows: 75
+Current rows: 69
 New stable job URLs: 0
-No longer present: 0
+No longer present: 1
 
 ## New Roles By Region
 
@@ -47,4 +47,4 @@ _None._
 
 ## No Longer Present
 
-_None._
+- **Compass Lexecon** - [Intern | Energy Practice | Paris](https://fticonsulting.wd108.myworkdayjobs.com/CompassLexeconCareers/job/Paris-France/Intern---Energy-Practice---Paris_JR261413)

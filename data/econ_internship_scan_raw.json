@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-12-10T04:00:30.154Z",
+  "scannedAt": "2026-12-11T06:30:07.272Z",
   "results": [
     {
       "company": "Analysis Group",
@@ -9,7 +9,7 @@
           "source": "iCIMS:analystcareers-analysisgroup",
           "origin": "seeded",
           "ok": true,
-          "count": 12
+          "count": 11
         },
         {
           "source": "iCIMS:associatecareers-analysisgroup",
@@ -18,9 +18,8 @@
           "count": 8
         }
       ],
-      "jobsSeen": 20,
+      "jobsSeen": 19,
       "rejected": {
-        "non-economics practice": 1,
         "not an internship or entry-level role": 2,
         "PhD/MBA/JD-only": 2
       },
@@ -200,12 +199,12 @@
           "source": "Workday:cornerstone/CornerstoneResearch_Careers",
           "origin": "seeded",
           "ok": true,
-          "count": 9
+          "count": 8
         }
       ],
-      "jobsSeen": 9,
+      "jobsSeen": 8,
       "rejected": {
-        "not an internship or entry-level role": 5,
+        "not an internship or entry-level role": 4,
         "non-economics function": 4
       },
       "matches": []
@@ -224,12 +223,12 @@
           "source": "Workday:fticonsulting/CompassLexeconCareers",
           "origin": "seeded",
           "ok": true,
-          "count": 21
+          "count": 22
         }
       ],
-      "jobsSeen": 21,
+      "jobsSeen": 22,
       "rejected": {
-        "not an internship or entry-level role": 11
+        "not an internship or entry-level role": 12
       },
       "matches": [
         {
@@ -240,7 +239,7 @@
           "Location": "Madrid, Spain",
           "URL": "https://fticonsulting.wd108.myworkdayjobs.com/CompassLexeconCareers/job/Madrid-Spain/Intern---Competition-Practice---Madrid_JR261344",
           "Source": "Official ATS Workday:fticonsulting/CompassLexeconCareers",
-          "PostedAt": "Posted 2 Days Ago",
+          "PostedAt": "Posted 3 Days Ago",
           "Notes": "timing not stated in title"
         },
         {
@@ -352,13 +351,13 @@
           "source": "Greenhouse:charlesriverassociates",
           "origin": "seeded",
           "ok": true,
-          "count": 95
+          "count": 93
         }
       ],
-      "jobsSeen": 95,
+      "jobsSeen": 93,
       "rejected": {
         "not an internship or entry-level role": 58,
-        "non-economics practice": 11,
+        "non-economics practice": 9,
         "PhD/MBA/JD-only": 3,
         "non-economics function": 15
       },
@@ -476,15 +475,15 @@
           "source": "Greenhouse:thebrattlegroup",
           "origin": "seeded",
           "ok": true,
-          "count": 42
+          "count": 41
         }
       ],
-      "jobsSeen": 42,
+      "jobsSeen": 41,
       "rejected": {
         "not an internship or entry-level role": 9,
         "non-economics practice": 1,
         "PhD/MBA/JD-only": 17,
-        "non-economics function": 6
+        "non-economics function": 5
       },
       "matches": [
         {
@@ -536,17 +535,6 @@
           "Category": "Litigation, Antitrust & Damages",
           "Track": "Internship",
           "Title": "Research Analyst Intern (Economics & Finance) - Summer 2027",
-          "Location": "New York, New York, United States",
-          "URL": "https://job-boards.greenhouse.io/thebrattlegroup/jobs/4735791005",
-          "Source": "Official ATS Greenhouse:thebrattlegroup",
-          "PostedAt": "2026-09-18T16:58:40-04:00",
-          "Notes": "timing: Summer 2027"
-        },
-        {
-          "Company": "The Brattle Group",
-          "Category": "Litigation, Antitrust & Damages",
-          "Track": "Internship",
-          "Title": "Research Analyst Intern (Economics & Finance) - Summer 2027",
           "Location": "Washington, District of Columbia, United States",
           "URL": "https://job-boards.greenhouse.io/thebrattlegroup/jobs/4735792005",
           "Source": "Official ATS Greenhouse:thebrattlegroup",
@@ -562,6 +550,17 @@
           "URL": "https://job-boards.greenhouse.io/thebrattlegroup/jobs/4735518005",
           "Source": "Official ATS Greenhouse:thebrattlegroup",
           "PostedAt": "2026-09-18T16:58:45-04:00",
+          "Notes": "timing: Summer 2027"
+        },
+        {
+          "Company": "The Brattle Group",
+          "Category": "Litigation, Antitrust & Damages",
+          "Track": "Internship",
+          "Title": "Research Analyst Intern (Economics & Finance) - Summer 2027",
+          "Location": "New York, New York, United States",
+          "URL": "https://job-boards.greenhouse.io/thebrattlegroup/jobs/4735791005",
+          "Source": "Official ATS Greenhouse:thebrattlegroup",
+          "PostedAt": "2026-09-18T16:58:40-04:00",
           "Notes": "timing: Summer 2027"
         },
         {
@@ -655,17 +654,28 @@
           "source": "Workday:fticonsulting/FTIConsultingCareers",
           "origin": "seeded",
           "ok": true,
-          "count": 218
+          "count": 222
         }
       ],
-      "jobsSeen": 218,
+      "jobsSeen": 222,
       "rejected": {
-        "non-economics function": 42,
+        "non-economics function": 45,
+        "non-economics practice": 81,
         "outside firm scope (econ)": 71,
-        "non-economics practice": 82,
-        "not an internship or entry-level role": 20
+        "not an internship or entry-level role": 21
       },
       "matches": [
+        {
+          "Company": "FTI Consulting (Economic Consulting)",
+          "Category": "Litigation, Antitrust & Damages",
+          "Track": "Internship",
+          "Title": "Intern, Risk & Investigations",
+          "Location": "Singapore, Singapore",
+          "URL": "https://fticonsulting.wd108.myworkdayjobs.com/FTIConsultingCareers/job/Singapore-Singapore/Intern--Risk---Investigations_JR261777-1",
+          "Source": "Official ATS Workday:fticonsulting/FTIConsultingCareers",
+          "PostedAt": "Posted Today",
+          "Notes": "timing not stated in title"
+        },
         {
           "Company": "FTI Consulting (Economic Consulting)",
           "Category": "Litigation, Antitrust & Damages",
@@ -674,7 +684,7 @@
           "Location": "Bogota, Colombia",
           "URL": "https://fticonsulting.wd108.myworkdayjobs.com/FTIConsultingCareers/job/Bogota-Colombia/Intern--Economic-Consulting_JR261985",
           "Source": "Official ATS Workday:fticonsulting/FTIConsultingCareers",
-          "PostedAt": "Posted 6 Days Ago",
+          "PostedAt": "Posted 7 Days Ago",
           "Notes": "timing not stated in title"
         },
         {
@@ -685,7 +695,7 @@
           "Location": "Paris, France",
           "URL": "https://fticonsulting.wd108.myworkdayjobs.com/FTIConsultingCareers/job/Paris-France/ET-2027--Intern--Economic---Financial-Consulting_JR261872",
           "Source": "Official ATS Workday:fticonsulting/FTIConsultingCareers",
-          "PostedAt": "Posted 20 Days Ago",
+          "PostedAt": "Posted 21 Days Ago",
           "Notes": "timing: 2027"
         },
         {
@@ -726,7 +736,7 @@
           "source": "Greenhouse:secretariatadvisorsllc",
           "origin": "seeded",
           "ok": true,
-          "count": 79
+          "count": 78
         },
         {
           "source": "workday:secretariat.wd5.myworkdayjobs.com/Secretariat_careers",
@@ -735,10 +745,10 @@
           "count": 0
         }
       ],
-      "jobsSeen": 79,
+      "jobsSeen": 78,
       "rejected": {
-        "non-economics practice": 48,
-        "not an internship or entry-level role": 26,
+        "non-economics practice": 46,
+        "not an internship or entry-level role": 27,
         "non-economics function": 1
       },
       "matches": [
@@ -758,10 +768,10 @@
           "Category": "Litigation, Antitrust & Damages",
           "Track": "Internship",
           "Title": "Intern, Damages & Valuations (Summer 2027)",
-          "Location": "Washington, District of Columbia, United States",
-          "URL": "https://job-boards.greenhouse.io/secretariatadvisorsllc/jobs/4401585009",
+          "Location": "Los Angeles, California, United States",
+          "URL": "https://job-boards.greenhouse.io/secretariatadvisorsllc/jobs/4401579009",
           "Source": "Official ATS Greenhouse:secretariatadvisorsllc",
-          "PostedAt": "2026-09-10T12:06:59-04:00",
+          "PostedAt": "2026-09-10T12:06:38-04:00",
           "Notes": "timing: Summer 2027"
         },
         {
@@ -769,10 +779,10 @@
           "Category": "Litigation, Antitrust & Damages",
           "Track": "Internship",
           "Title": "Intern, Damages & Valuations (Summer 2027)",
-          "Location": "Los Angeles, California, United States",
-          "URL": "https://job-boards.greenhouse.io/secretariatadvisorsllc/jobs/4401579009",
+          "Location": "Washington, District of Columbia, United States",
+          "URL": "https://job-boards.greenhouse.io/secretariatadvisorsllc/jobs/4401585009",
           "Source": "Official ATS Greenhouse:secretariatadvisorsllc",
-          "PostedAt": "2026-09-10T12:06:38-04:00",
+          "PostedAt": "2026-09-10T12:06:59-04:00",
           "Notes": "timing: Summer 2027"
         },
         {
@@ -801,164 +811,15 @@
       "category": "Litigation, Antitrust & Damages",
       "boards": [
         {
-          "source": "Workday:ankura/Ankura",
+          "source": "workday:ankura.wd5.myworkdayjobs.com/Ankura",
           "origin": "seeded",
-          "ok": true,
-          "count": 81
+          "ok": false,
+          "count": 0
         }
       ],
-      "jobsSeen": 81,
-      "rejected": {
-        "outside firm scope (econ)": 39,
-        "non-economics function": 5,
-        "not an internship or entry-level role": 6,
-        "non-economics practice": 18
-      },
-      "matches": [
-        {
-          "Company": "Ankura",
-          "Category": "Litigation, Antitrust & Damages",
-          "Track": "Internship",
-          "Title": "University Intern, Sachs Policy Group",
-          "Location": "USA NY New York East 42nd Street",
-          "URL": "https://ankura.wd5.myworkdayjobs.com/Ankura/job/USA-NY-New-York-East-42nd-Street/University-Intern--Sachs-Policy-Group_R105203",
-          "Source": "Official ATS Workday:ankura/Ankura",
-          "PostedAt": "Posted Yesterday",
-          "Notes": "timing not stated in title"
-        },
-        {
-          "Company": "Ankura",
-          "Category": "Litigation, Antitrust & Damages",
-          "Track": "Entry-level",
-          "Title": "University Associate, Disputes & Economics - Intellectual Property (Ann Arbor - Jan 2027)",
-          "Location": "Ann Arbor, MI",
-          "URL": "https://ankura.wd5.myworkdayjobs.com/Ankura/job/Ann-Arbor-MI/University-Associate--Disputes---Economics---Intellectual-Property--Ann-Arbor---Jan-2027-_R105201",
-          "Source": "Official ATS Workday:ankura/Ankura",
-          "PostedAt": "Posted 2 Days Ago",
-          "Notes": "timing: 2027"
-        },
-        {
-          "Company": "Ankura",
-          "Category": "Litigation, Antitrust & Damages",
-          "Track": "Internship",
-          "Title": "University Intern, Disputes & Economics - Financial Services Disputes",
-          "Location": "Washington D.C.",
-          "URL": "https://ankura.wd5.myworkdayjobs.com/Ankura/job/Washington-DC/University-Intern--Disputes---Economics---Financial-Services-Disputes_R104993",
-          "Source": "Official ATS Workday:ankura/Ankura",
-          "PostedAt": "Posted 30+ Days Ago",
-          "Notes": "timing not stated in title"
-        },
-        {
-          "Company": "Ankura",
-          "Category": "Litigation, Antitrust & Damages",
-          "Track": "Internship",
-          "Title": "University Intern, Disputes & Economics - Financial Services Disputes",
-          "Location": "New York, NY",
-          "URL": "https://ankura.wd5.myworkdayjobs.com/Ankura/job/New-York-NY/University-Intern--Disputes---Economics---Financial-Services-Disputes_R104995",
-          "Source": "Official ATS Workday:ankura/Ankura",
-          "PostedAt": "Posted 30+ Days Ago",
-          "Notes": "timing not stated in title"
-        },
-        {
-          "Company": "Ankura",
-          "Category": "Litigation, Antitrust & Damages",
-          "Track": "Entry-level",
-          "Title": "University Associate, Disputes & Economics - Financial Services Advisory (NYC)",
-          "Location": "New York, NY",
-          "URL": "https://ankura.wd5.myworkdayjobs.com/Ankura/job/New-York-NY/University-Associate--Disputes---Economics---Financial-Services-Advisory--NYC-_R104989",
-          "Source": "Official ATS Workday:ankura/Ankura",
-          "PostedAt": "Posted 30+ Days Ago",
-          "Notes": "timing not stated in title"
-        },
-        {
-          "Company": "Ankura",
-          "Category": "Litigation, Antitrust & Damages",
-          "Track": "Entry-level",
-          "Title": "University Associate, Disputes & Economics - Valuation & Transaction Advisory",
-          "Location": "Chicago, IL",
-          "URL": "https://ankura.wd5.myworkdayjobs.com/Ankura/job/Chicago-IL/University-Associate--Disputes---Economics---Valuation---Transaction-Advisory_R104983",
-          "Source": "Official ATS Workday:ankura/Ankura",
-          "PostedAt": "Posted 30+ Days Ago",
-          "Notes": "timing not stated in title"
-        },
-        {
-          "Company": "Ankura",
-          "Category": "Litigation, Antitrust & Damages",
-          "Track": "Internship",
-          "Title": "University Intern, Disputes & Economics",
-          "Location": "Los Angeles, CA",
-          "URL": "https://ankura.wd5.myworkdayjobs.com/Ankura/job/Los-Angeles-CA/University-Intern--Disputes---Economics_R104987",
-          "Source": "Official ATS Workday:ankura/Ankura",
-          "PostedAt": "Posted 30+ Days Ago",
-          "Notes": "timing not stated in title"
-        },
-        {
-          "Company": "Ankura",
-          "Category": "Litigation, Antitrust & Damages",
-          "Track": "Internship",
-          "Title": "University Intern, Disputes & Economics - Valuation & Transaction Advisory",
-          "Location": "Chicago, IL",
-          "URL": "https://ankura.wd5.myworkdayjobs.com/Ankura/job/Chicago-IL/University-Intern--Disputes---Economics---Valuation---Transaction-Advisory_R104985",
-          "Source": "Official ATS Workday:ankura/Ankura",
-          "PostedAt": "Posted 30+ Days Ago",
-          "Notes": "timing not stated in title"
-        },
-        {
-          "Company": "Ankura",
-          "Category": "Litigation, Antitrust & Damages",
-          "Track": "Entry-level",
-          "Title": "University Associate, Disputes & Economics - Healthcare and Life Sciences",
-          "Location": "New York, NY",
-          "URL": "https://ankura.wd5.myworkdayjobs.com/Ankura/job/New-York-NY/University-Associate--Disputes---Economics---Healthcare-and-Life-Sciences_R104982",
-          "Source": "Official ATS Workday:ankura/Ankura",
-          "PostedAt": "Posted 30+ Days Ago",
-          "Notes": "timing not stated in title"
-        },
-        {
-          "Company": "Ankura",
-          "Category": "Litigation, Antitrust & Damages",
-          "Track": "Internship",
-          "Title": "University Intern, Disputes & Economics - Healthcare and Life Sciences",
-          "Location": "Washington D.C.",
-          "URL": "https://ankura.wd5.myworkdayjobs.com/Ankura/job/Washington-DC/University-Intern--Disputes---Economics---Healthcare-and-Life-Sciences_R104981",
-          "Source": "Official ATS Workday:ankura/Ankura",
-          "PostedAt": "Posted 30+ Days Ago",
-          "Notes": "timing not stated in title"
-        },
-        {
-          "Company": "Ankura",
-          "Category": "Litigation, Antitrust & Damages",
-          "Track": "Entry-level",
-          "Title": "University Associate, Disputes & Economics - Healthcare and Life Sciences",
-          "Location": "Washington D.C.",
-          "URL": "https://ankura.wd5.myworkdayjobs.com/Ankura/job/Washington-DC/University-Associate--Disputes---Economics---Healthcare-and-Life-Sciences_R104980",
-          "Source": "Official ATS Workday:ankura/Ankura",
-          "PostedAt": "Posted 30+ Days Ago",
-          "Notes": "timing not stated in title"
-        },
-        {
-          "Company": "Ankura",
-          "Category": "Litigation, Antitrust & Damages",
-          "Track": "Internship",
-          "Title": "University Intern, Disputes & Economics - Healthcare and Life Sciences",
-          "Location": "Chicago, IL",
-          "URL": "https://ankura.wd5.myworkdayjobs.com/Ankura/job/Chicago-IL/University-Intern--Disputes---Economics---Healthcare-and-Life-Sciences_R104974",
-          "Source": "Official ATS Workday:ankura/Ankura",
-          "PostedAt": "Posted 30+ Days Ago",
-          "Notes": "timing not stated in title"
-        },
-        {
-          "Company": "Ankura",
-          "Category": "Litigation, Antitrust & Damages",
-          "Track": "Entry-level",
-          "Title": "University Associate, Disputes & Economics - Healthcare and Life Sciences",
-          "Location": "Chicago, IL",
-          "URL": "https://ankura.wd5.myworkdayjobs.com/Ankura/job/Chicago-IL/University-Associate--Disputes---Economics---Healthcare-and-Life-Sciences_R104973",
-          "Source": "Official ATS Workday:ankura/Ankura",
-          "PostedAt": "Posted 30+ Days Ago",
-          "Notes": "timing not stated in title"
-        }
-      ]
+      "jobsSeen": 0,
+      "rejected": {},
+      "matches": []
     },
     {
       "company": "AlixPartners",
@@ -968,14 +829,14 @@
           "source": "Greenhouse:alixpartners",
           "origin": "seeded",
           "ok": true,
-          "count": 147
+          "count": 148
         }
       ],
-      "jobsSeen": 147,
+      "jobsSeen": 148,
       "rejected": {
         "non-economics function": 15,
         "outside firm scope (econ)": 98,
-        "not an internship or entry-level role": 20,
+        "not an internship or entry-level role": 21,
         "non-economics practice": 14
       },
       "matches": []
@@ -1014,24 +875,14 @@
           "count": 0
         },
         {
-          "source": "Workday:stout/Stout-Careers",
+          "source": "workday:stout.wd5.myworkdayjobs.com/Stout-Careers",
           "origin": "seeded",
-          "ok": true,
-          "count": 39
-        },
-        {
-          "source": "Ashby:stout",
-          "origin": "guessed",
-          "ok": true,
+          "ok": false,
           "count": 0
         }
       ],
-      "jobsSeen": 39,
-      "rejected": {
-        "not an internship or entry-level role": 14,
-        "outside firm scope (econ)": 23,
-        "non-economics function": 2
-      },
+      "jobsSeen": 0,
+      "rejected": {},
       "matches": []
     },
     {
@@ -1218,12 +1069,12 @@
           "source": "Ashby:resolution",
           "origin": "guessed",
           "ok": true,
-          "count": 3
+          "count": 2
         }
       ],
-      "jobsSeen": 3,
+      "jobsSeen": 2,
       "rejected": {
-        "not an internship or entry-level role": 3
+        "not an internship or entry-level role": 2
       },
       "matches": []
     },
@@ -2022,13 +1873,13 @@
           "source": "Greenhouse:baringa",
           "origin": "guessed",
           "ok": true,
-          "count": 96
+          "count": 98
         }
       ],
-      "jobsSeen": 96,
+      "jobsSeen": 98,
       "rejected": {
         "non-economics function": 5,
-        "outside firm scope (econ)": 76,
+        "outside firm scope (econ)": 78,
         "not an internship or entry-level role": 5,
         "non-economics practice": 7,
         "recruiting event / talent pool": 3
@@ -2352,8 +2203,8 @@
       ],
       "jobsSeen": 16,
       "rejected": {
-        "not an internship or entry-level role": 9,
-        "non-economics function": 7
+        "not an internship or entry-level role": 10,
+        "non-economics function": 6
       },
       "matches": []
     },
@@ -2431,12 +2282,12 @@
           "source": "Oracle:egpy/JoinAbt",
           "origin": "seeded",
           "ok": true,
-          "count": 19
+          "count": 25
         }
       ],
-      "jobsSeen": 19,
+      "jobsSeen": 25,
       "rejected": {
-        "outside firm scope (econ)": 18,
+        "outside firm scope (econ)": 24,
         "non-economics function": 1
       },
       "matches": []
@@ -2481,12 +2332,12 @@
           "source": "Lever:erg",
           "origin": "seeded",
           "ok": true,
-          "count": 62
+          "count": 59
         }
       ],
-      "jobsSeen": 62,
+      "jobsSeen": 59,
       "rejected": {
-        "not an internship or entry-level role": 46,
+        "not an internship or entry-level role": 43,
         "non-economics function": 14,
         "non-economics practice": 1
       },
@@ -2536,13 +2387,13 @@
           "source": "Greenhouse:americaninstitutesforresearch",
           "origin": "guessed",
           "ok": true,
-          "count": 11
+          "count": 20
         }
       ],
-      "jobsSeen": 11,
+      "jobsSeen": 20,
       "rejected": {
-        "outside firm scope (econ)": 5,
-        "not an internship or entry-level role": 6
+        "not an internship or entry-level role": 14,
+        "outside firm scope (econ)": 6
       },
       "matches": []
     },
@@ -2569,13 +2420,13 @@
           "source": "iCIMS:careers-cadmusgroup",
           "origin": "seeded",
           "ok": true,
-          "count": 34
+          "count": 35
         }
       ],
-      "jobsSeen": 34,
+      "jobsSeen": 35,
       "rejected": {
+        "outside firm scope (econ)": 32,
         "not an internship or entry-level role": 1,
-        "outside firm scope (econ)": 31,
         "non-economics function": 2
       },
       "matches": []
@@ -2860,12 +2711,12 @@
           "source": "Greenhouse:acumen",
           "origin": "guessed",
           "ok": true,
-          "count": 13
+          "count": 11
         }
       ],
-      "jobsSeen": 13,
+      "jobsSeen": 11,
       "rejected": {
-        "not an internship or entry-level role": 12,
+        "not an internship or entry-level role": 10,
         "non-economics function": 1
       },
       "matches": []
@@ -3148,20 +2999,20 @@
           "source": "Oracle:ehzq/CX_1",
           "origin": "seeded",
           "ok": true,
-          "count": 163
+          "count": 162
         },
         {
           "source": "Oracle:ehzq/CX_4",
           "origin": "seeded",
           "ok": true,
-          "count": 162
+          "count": 161
         }
       ],
-      "jobsSeen": 325,
+      "jobsSeen": 323,
       "rejected": {
-        "outside firm scope (econ)": 254,
+        "outside firm scope (econ)": 256,
         "non-economics practice": 37,
-        "non-economics function": 28,
+        "non-economics function": 24,
         "not an internship or entry-level role": 6
       },
       "matches": []
@@ -3174,18 +3025,18 @@
           "source": "Oracle:ebqb/CX_1001",
           "origin": "seeded",
           "ok": true,
-          "count": 45
+          "count": 46
         },
         {
           "source": "Oracle:ebqb/BDOEntryLevelCareers",
           "origin": "seeded",
           "ok": true,
-          "count": 633
+          "count": 630
         }
       ],
-      "jobsSeen": 678,
+      "jobsSeen": 676,
       "rejected": {
-        "outside firm scope (econ)": 598,
+        "outside firm scope (econ)": 596,
         "non-economics function": 40,
         "not an internship or entry-level role": 19,
         "non-economics practice": 13
@@ -3377,13 +3228,13 @@
           "source": "Greenhouse:precisionaq",
           "origin": "seeded",
           "ok": true,
-          "count": 37
+          "count": 36
         }
       ],
-      "jobsSeen": 37,
+      "jobsSeen": 36,
       "rejected": {
         "outside firm scope (econ)": 12,
-        "not an internship or entry-level role": 12,
+        "not an internship or entry-level role": 11,
         "non-economics function": 12
       },
       "matches": [
@@ -3413,10 +3264,9 @@
       ],
       "jobsSeen": 200,
       "rejected": {
-        "outside firm scope (heor|health economics|outcomes research|market access|real world)": 182,
-        "non-economics function": 9,
-        "not an internship or entry-level role": 7,
-        "non-economics practice": 2
+        "outside firm scope (heor|health economics|outcomes research|market access|real world)": 186,
+        "non-economics function": 11,
+        "not an internship or entry-level role": 3
       },
       "matches": []
     },
@@ -3436,12 +3286,12 @@
           "source": "Lever:avalerehealth",
           "origin": "seeded",
           "ok": true,
-          "count": 71
+          "count": 68
         }
       ],
-      "jobsSeen": 71,
+      "jobsSeen": 68,
       "rejected": {
-        "not an internship or entry-level role": 59,
+        "not an internship or entry-level role": 56,
         "non-economics function": 12
       },
       "matches": []
@@ -3502,12 +3352,12 @@
           "source": "Workday:trinitylifesciences/Trinity",
           "origin": "seeded",
           "ok": true,
-          "count": 60
+          "count": 63
         }
       ],
-      "jobsSeen": 60,
+      "jobsSeen": 63,
       "rejected": {
-        "outside firm scope (\\bvap\\b|value|access|pricing|heor|outcomes|evidence|health economics)": 30,
+        "outside firm scope (\\bvap\\b|value|access|pricing|heor|outcomes|evidence|health economics)": 33,
         "non-economics function": 4,
         "not an internship or entry-level role": 15,
         "non-economics practice": 11

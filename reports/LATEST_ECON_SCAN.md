@@ -1,23 +1,23 @@
 # ECS Latest Econ Consulting Scan
 
-Last updated: 2026-12-10T04:00:58.700Z
+Last updated: 2026-12-11T06:30:26.323Z
 
 ## Summary
 
 - Firms searched: 232
 - Career pages checked: 233
-- Current internship roles: 75
-- Entry-level analyst roles: 27 ([list](econ_entry_level_roles.md))
+- Current internship roles: 69
+- Entry-level analyst roles: 21 ([list](econ_entry_level_roles.md))
 - New stable job URLs since previous scan: 0
-- No longer present since previous scan: 0
-- Firms with matching roles: 18
+- No longer present since previous scan: 1
+- Firms with matching roles: 17
 - Confirmed no open postings: 8
-- Openings but no matching role: 28
-- Could not fully verify: 178
+- Openings but no matching role: 27
+- Could not fully verify: 180
 
 ## Internships By Practice Area
 
-- Litigation, Antitrust & Damages: 57
+- Litigation, Antitrust & Damages: 51
 - Policy & Research Economics: 5
 - Energy & Environmental Economics: 4
 - Transfer Pricing & Valuation: 3
@@ -65,7 +65,7 @@ _None._
 
 ## No Longer Present
 
-_None._
+- **Compass Lexecon** - [Intern | Energy Practice | Paris](https://fticonsulting.wd108.myworkdayjobs.com/CompassLexeconCareers/job/Paris-France/Intern---Energy-Practice---Paris_JR261413) - Paris, France
 
 ## Full Reports
 

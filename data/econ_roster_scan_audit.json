@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-10T04:02:29.591Z",
-  "scanStartedAt": "2026-12-10T04:00:58.700Z",
+  "generatedAt": "2026-12-11T06:31:37.119Z",
+  "scanStartedAt": "2026-12-11T06:30:26.323Z",
   "sourceRosterEntries": 232,
   "canonicalCompanies": 232,
   "counts": {
-    "matching-role-found": 18,
+    "matching-role-found": 17,
     "confirmed-no-open-postings": 8,
-    "confirmed-openings-no-matching-role": 28,
-    "could-not-fully-verify": 178
+    "confirmed-openings-no-matching-role": 27,
+    "could-not-fully-verify": 180
   },
   "companies": [
     {
@@ -228,7 +228,7 @@
         "Ankura"
       ],
       "category": "Litigation, Antitrust & Damages",
-      "status": "matching-role-found",
+      "status": "could-not-fully-verify",
       "careerPages": [
         "https://ankura.com/job-openings"
       ],
@@ -288,7 +288,7 @@
         "Stout"
       ],
       "category": "Transfer Pricing & Valuation",
-      "status": "confirmed-openings-no-matching-role",
+      "status": "could-not-fully-verify",
       "careerPages": [
         "https://www.stout.com/en/careers",
         "https://www.stout.com/en/careers/search",
@@ -296,7 +296,7 @@
       ],
       "livePages": 2,
       "attemptedPages": 3,
-      "jobsSeen": 36,
+      "jobsSeen": 0,
       "relevantRoles": 0
     },
     {
@@ -311,7 +311,7 @@
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 23,
+      "jobsSeen": 0,
       "relevantRoles": 0
     },
     {
@@ -369,7 +369,7 @@
       "careerPages": [
         "https://www.gma-us.com/openings/"
       ],
-      "livePages": 1,
+      "livePages": 0,
       "attemptedPages": 1,
       "jobsSeen": 0,
       "relevantRoles": 0
@@ -1514,9 +1514,9 @@
         "https://www.baringa.com/en/careers/experienced/",
         "https://job-boards.greenhouse.io/baringa"
       ],
-      "livePages": 2,
+      "livePages": 3,
       "attemptedPages": 3,
-      "jobsSeen": 96,
+      "jobsSeen": 98,
       "relevantRoles": 0
     },
     {
@@ -1563,7 +1563,7 @@
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 27,
+      "jobsSeen": 14,
       "relevantRoles": 0
     },
     {
@@ -2302,7 +2302,7 @@
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 11,
+      "jobsSeen": 20,
       "relevantRoles": 0
     },
     {
@@ -2317,7 +2317,7 @@
         "https://urban.wd115.myworkdayjobs.com/Urban-Careers/",
         "https://www.urban.org/tags/job-opportunities"
       ],
-      "livePages": 3,
+      "livePages": 2,
       "attemptedPages": 3,
       "jobsSeen": 6,
       "relevantRoles": 0
@@ -2544,7 +2544,7 @@
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 13,
+      "jobsSeen": 11,
       "relevantRoles": 0
     },
     {
@@ -2948,7 +2948,7 @@
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 633,
+      "jobsSeen": 630,
       "relevantRoles": 4
     },
     {
@@ -2963,7 +2963,7 @@
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 160,
+      "jobsSeen": 60,
       "relevantRoles": 0
     },
     {
@@ -3221,7 +3221,7 @@
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 7,
+      "jobsSeen": 6,
       "relevantRoles": 0
     },
     {
@@ -3251,7 +3251,7 @@
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 55,
+      "jobsSeen": 57,
       "relevantRoles": 0
     },
     {
@@ -3266,7 +3266,7 @@
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 100,
+      "jobsSeen": 120,
       "relevantRoles": 0
     },
     {

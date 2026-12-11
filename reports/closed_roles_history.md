@@ -1,11 +1,15 @@
 # Closed / Removed Roles History
 
-Total closures recorded: 131
-Last updated: 2026-12-10T04:00:58.700Z
+Total closures recorded: 132
+Last updated: 2026-12-11T06:30:26.323Z
 
 Each role below was present in an earlier scan and absent in a later one. "Detected closed" is the first scan that no longer saw the posting; it actually came down sometime between the previous scan and that one. Roles later seen open again are annotated as reopened.
 
 ## Closures By Date Detected
+
+### 2026-12-11 (1)
+
+- **Compass Lexecon** - [Intern | Energy Practice | Paris](https://fticonsulting.wd108.myworkdayjobs.com/CompassLexeconCareers/job/Paris-France/Intern---Energy-Practice---Paris_JR261413) - Paris, France
 
 ### 2026-12-08 (4)
 
