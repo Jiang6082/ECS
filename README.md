@@ -2,7 +2,7 @@
 
 Automated scan of economic-consulting internships — litigation & antitrust economics, competition & regulatory, policy research, energy, transfer pricing & valuation, Big-4 economics practices, and health economics / HEOR — across a **232-firm universe**. GitHub is the shared source of truth — pull the repo, run the scan, and everyone sees the same latest roles.
 
-> **Last scan:** 2026-12-11 &nbsp;•&nbsp; **69 open internships** &nbsp;•&nbsp; **0 new today** &nbsp;•&nbsp; **21 entry-level analyst roles** ([list](reports/econ_entry_level_roles.md)) &nbsp;•&nbsp; **132 closed** ([history](reports/closed_roles_history.md))
+> **Last scan:** 2026-12-12 &nbsp;•&nbsp; **77 open internships** &nbsp;•&nbsp; **1 new today** &nbsp;•&nbsp; **21 entry-level analyst roles** ([list](reports/econ_entry_level_roles.md)) &nbsp;•&nbsp; **132 closed** ([history](reports/closed_roles_history.md))
 
 > ✅ **[Open roles list](reports/VERIFIED_OPEN_ROLES.md)** — every currently open econ-consulting internship with title + link, refreshed each scan ([CSV](reports/VERIFIED_OPEN_ROLES.csv)).
 
@@ -12,17 +12,21 @@ Automated scan of economic-consulting internships — litigation & antitrust eco
 
 ## 🆕 New Roles Released Today
 
-_Scan date: 2026-12-11_
+_Scan date: 2026-12-12_
 
-_No new roles detected in the latest scan._
+**1** new stable job posting since the previous scan:
+
+**Asia**
+
+- **FTI Consulting (Economic Consulting)** — [Intern, Risk & Investigations](https://fticonsulting.wd108.myworkdayjobs.com/FTIConsultingCareers/job/Singapore-Singapore/Intern--Risk---Investigations_JR261777-1) — Singapore, Singapore
 
 ---
 
 ## 📋 All Roles Available
 
-**69** open internship roles, grouped by region. Click a title to open the posting. Rows marked _(verify)_ are web-discovered leads rather than direct ATS postings.
+**77** open internship roles, grouped by region. Click a title to open the posting. Rows marked _(verify)_ are web-discovered leads rather than direct ATS postings.
 
-**Regions:** [North America (33)](#north-america) · [Europe (29)](#europe) · [Asia (3)](#asia) · [South America (3)](#south-america) · [Remote / Unspecified (1)](#remote--unspecified)
+**Regions:** [North America (33)](#north-america) · [Europe (29)](#europe) · [Asia (3)](#asia) · [South America (3)](#south-america) · [Remote / Unspecified (9)](#remote--unspecified)
 
 ### North America
 
@@ -127,8 +131,16 @@ _No new roles detected in the latest scan._
 ### Remote / Unspecified
 
 <details>
-<summary><strong>1 role</strong> — click to expand</summary>
+<summary><strong>9 roles</strong> — click to expand</summary>
 
+- **Health Advances** — [Analyst Intern (SF, June 2027) - Health Advances](https://www.simplyhired.com/job/jTU8-vgQktlmcBJcgNVTmuh2jclbKItVXjb8_JTnASiYdDWELT8ZGA) _(verify)_
+- **Health Advances** — [Analyst Intern (SF, June 2027) at Health Advances](https://apply.clearcompany.com/healthadvances?jobId=670bc869-b6d4-4a73-6ce0-b01391d9b889) _(verify)_
+- **Health Advances** — [Analyst Intern (SF, June 2027) at Health Advances](https://apply.clearcompany.com/healthadvances?noheader=False&jobId=670bc869-b6d4-4a73-6ce0-b01391d9b889) _(verify)_
+- **Health Advances** — [Analyst Intern (SF, June 2027) at Health Advances](https://hireft.com/jobs/health-advances-analyst-intern-sf-june-2027-eeb76222-7940-41f3-8542-71a028e9e1ce) _(verify)_
+- **Health Advances** — [Health Advances hiring Analyst Intern (Newton, June 2027) in](https://www.linkedin.com/jobs/view/analyst-intern-newton-june-2027-at-health-advances-4451438570?pageNum=0) _(verify)_
+- **Health Advances** — [Health Advances Internship 2027–2028: How to Apply](https://www.extern.com/post/health-advances-internship-guide) _(verify)_
+- **Health Advances** — [Intern Program](https://www.healthadvances.com/careers/career-development/intern-program) _(verify)_
+- **Health Advances** — [MBA Intern (Summer 2027) at Health Advances](https://www.linkedin.com/jobs/view/mba-intern-summer-2027-at-health-advances-4494080556) _(verify)_
 - **Oxford Economics** — [Junior Analyst, APAC Healthcare Strategic Insights (Internship)](https://careers.oxfordeconomics.com/en/postings/99b7d294-5300-4554-b954-86682a0ba927) — Remote
 
 </details>

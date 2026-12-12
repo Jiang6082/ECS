@@ -1,6 +1,6 @@
 # Entry-Level Econ Consulting Analyst Roles
 
-Scanned: 2026-12-11T06:30:26.323Z
+Scanned: 2026-12-12T06:27:44.766Z
 Roles: 21
 
 Full-time analyst / research analyst / associate roles aimed at new graduates, found on the same official boards as the internship scan.

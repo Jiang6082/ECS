@@ -1,9 +1,9 @@
 # Econ Consulting Internship Scan v2
 
-Scanned: 2026-12-11T06:30:26.323Z
+Scanned: 2026-12-12T06:27:44.766Z
 Firms searched: 232
-Career pages checked: 233
-Internship roles/leads retained: 69
+Career pages checked: 234
+Internship roles/leads retained: 77
 Entry-level analyst roles (separate report): 21
 
 Scope: litigation/antitrust economics, competition & regulatory economics, policy & research economics, energy economics, transfer pricing & valuation, Big-4 economics practices, health economics / HEOR, and macro research consultancies. Target: internships, summer analyst/associate/consultant programs, placements and vacation schemes for the 2027 cycle (undated postings kept).
@@ -111,8 +111,16 @@ _None._
 
 _None._
 
-### Remote / Unspecified (1)
+### Remote / Unspecified (9)
 
+- **Health Advances** - [Analyst Intern (SF, June 2027) - Health Advances](https://www.simplyhired.com/job/jTU8-vgQktlmcBJcgNVTmuh2jclbKItVXjb8_JTnASiYdDWELT8ZGA) - Aggregator/web lead; verify on official site (Web-discovered lead): Oct 14, 2026 · Health Advances offers a specialized summer internship program, which is an ideal opportunity for individuals seeking …
+- **Health Advances** - [Analyst Intern (SF, June 2027) at Health Advances](https://apply.clearcompany.com/healthadvances?jobId=670bc869-b6d4-4a73-6ce0-b01391d9b889) - Aggregator/web lead; verify on official site (Web-discovered lead): Oct 14, 2026 · Health Advances offers a specialized summer internship program, which is an ideal opportunity for individuals seeking …
+- **Health Advances** - [Analyst Intern (SF, June 2027) at Health Advances](https://apply.clearcompany.com/healthadvances?noheader=False&jobId=670bc869-b6d4-4a73-6ce0-b01391d9b889) - Aggregator/web lead; verify on official site (Web-discovered lead): Candidates will be interviewed in October and November. Overview Health Advances offers a specialized summer internship …
+- **Health Advances** - [Analyst Intern (SF, June 2027) at Health Advances](https://hireft.com/jobs/health-advances-analyst-intern-sf-june-2027-eeb76222-7940-41f3-8542-71a028e9e1ce) - Aggregator/web lead; verify on official site (Web-discovered lead): An analyst intern will spend 8 weeks gaining exposure to a variety of projects for a diverse range of clients. This is a unique …
+- **Health Advances** - [Health Advances hiring Analyst Intern (Newton, June 2027) in](https://www.linkedin.com/jobs/view/analyst-intern-newton-june-2027-at-health-advances-4451438570?pageNum=0) - Aggregator/web lead; verify on official site (Web-discovered lead): Aug 10, 2026 · Health Advances offers a specialized summer internship program, which is an ideal opportunity for individuals …
+- **Health Advances** - [Health Advances Internship 2027–2028: How to Apply](https://www.extern.com/post/health-advances-internship-guide) - Aggregator/web lead; verify on official site (Web-discovered lead): A Health Advances internship is a paid summer placement, about 8 weeks in 2027 (June 14 to August 6, …
+- **Health Advances** - [Intern Program](https://www.healthadvances.com/careers/career-development/intern-program) - Likely official; verify application form (Official posting/page (web-discovered)): We offer individually tailored 8-10-week internships for students (undergrad, master's, and PhDs) who are graduating within 12-15 …
+- **Health Advances** - [MBA Intern (Summer 2027) at Health Advances](https://www.linkedin.com/jobs/view/mba-intern-summer-2027-at-health-advances-4494080556) - Aggregator/web lead; verify on official site (Web-discovered lead): Apply for MBA Intern (Summer 2027) at Health Advances in Weston, MA. Volunteer Internship role. See responsibilities, …
 - **Oxford Economics** - [Junior Analyst, APAC Healthcare Strategic Insights (Internship)](https://careers.oxfordeconomics.com/en/postings/99b7d294-5300-4554-b954-86682a0ba927) - Remote - Confirmed official posting (Official ATS Pinpoint:careers.oxfordeconomics.com): timing not stated in title
 
 ## Confirmed: Enumerated Source Reports No Open Postings
@@ -143,7 +151,6 @@ _None._
 - Grant Thornton (Transfer Pricing / Economics)
 - HKA
 - Health Management Associates
-- IQVIA (HEOR)
 - J.S. Held
 - Lightcast
 - Lumanity
@@ -242,12 +249,12 @@ No official source was enumerated (email-only applications, unsupported ATS, or 
 - Grant Thornton UK Economic Consulting
 - Greylock McKinnon Associates
 - Guidehouse
-- Health Advances
 - Hemming Morse
 - Houlihan Lokey (Dispute Resolution Consulting)
 - HoustonKemp
 - ICF
 - INFRAS
+- IQVIA (HEOR)
 - Incenta Economic Consulting
 - Indecon
 - Indepen

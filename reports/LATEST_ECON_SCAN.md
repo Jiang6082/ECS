@@ -1,29 +1,29 @@
 # ECS Latest Econ Consulting Scan
 
-Last updated: 2026-12-11T06:30:26.323Z
+Last updated: 2026-12-12T06:27:44.766Z
 
 ## Summary
 
 - Firms searched: 232
-- Career pages checked: 233
-- Current internship roles: 69
+- Career pages checked: 234
+- Current internship roles: 77
 - Entry-level analyst roles: 21 ([list](econ_entry_level_roles.md))
-- New stable job URLs since previous scan: 0
-- No longer present since previous scan: 1
-- Firms with matching roles: 17
+- New stable job URLs since previous scan: 1
+- No longer present since previous scan: 0
+- Firms with matching roles: 18
 - Confirmed no open postings: 8
-- Openings but no matching role: 27
+- Openings but no matching role: 26
 - Could not fully verify: 180
 
 ## Internships By Practice Area
 
 - Litigation, Antitrust & Damages: 51
+- Health Economics & HEOR: 9
 - Policy & Research Economics: 5
 - Energy & Environmental Economics: 4
 - Transfer Pricing & Valuation: 3
 - Competition & Regulatory (Europe): 3
 - Macro & Economic Research: 2
-- Health Economics & HEOR: 1
 
 ## New Roles Since Previous Scan
 
@@ -35,9 +35,9 @@ _None._
 
 _None._
 
-### Asia (0)
+### Asia (1)
 
-_None._
+- **FTI Consulting (Economic Consulting)** - [Intern, Risk & Investigations](https://fticonsulting.wd108.myworkdayjobs.com/FTIConsultingCareers/job/Singapore-Singapore/Intern--Risk---Investigations_JR261777-1) - Singapore, Singapore
 
 ### Oceania (0)
 
@@ -65,7 +65,7 @@ _None._
 
 ## No Longer Present
 
-- **Compass Lexecon** - [Intern | Energy Practice | Paris](https://fticonsulting.wd108.myworkdayjobs.com/CompassLexeconCareers/job/Paris-France/Intern---Energy-Practice---Paris_JR261413) - Paris, France
+_None._
 
 ## Full Reports
 

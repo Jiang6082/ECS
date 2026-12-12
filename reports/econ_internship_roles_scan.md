@@ -1,8 +1,8 @@
 # Econ Consulting Internship Scan (v1: ATS boards)
 
-Scanned: 2026-12-11T06:30:07.272Z
+Scanned: 2026-12-12T06:27:31.209Z
 Firms in universe: 232
-Firms with at least one live ATS board: 49
+Firms with at least one live ATS board: 48
 Internship roles: 66
 Entry-level analyst roles: 20
 
@@ -269,6 +269,7 @@ Criteria: open posting on an official ATS board; internship / summer analyst / s
 - EY UK Economic Advisory
 - Grant Thornton UK Economic Consulting
 - KPMG Singapore Economics & Regulation
+- IQVIA (HEOR)
 - Evidera (Thermo Fisher)
 - Dobson DaVanzo & Associates
 - Milliman

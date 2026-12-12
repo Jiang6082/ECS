@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T06:30:26.324Z",
+  "generatedAt": "2026-12-12T06:27:44.767Z",
   "companies": {
     "Analysis Group": {
       "careerPages": [
@@ -242,8 +242,10 @@
       "updatedAt": "2026-10-09T11:19:17.140Z"
     },
     "Precision Economics": {
-      "careerPages": [],
-      "updatedAt": "2026-09-27T00:00:00.000Z"
+      "careerPages": [
+        "https://precisiondeliveries.com/contact/"
+      ],
+      "updatedAt": "2026-12-12T06:27:44.767Z"
     },
     "Capital Trade": {
       "careerPages": [

@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-11T06:31:37.119Z",
-  "scanStartedAt": "2026-12-11T06:30:26.323Z",
+  "generatedAt": "2026-12-12T06:28:54.116Z",
+  "scanStartedAt": "2026-12-12T06:27:44.766Z",
   "sourceRosterEntries": 232,
   "canonicalCompanies": 232,
   "counts": {
-    "matching-role-found": 17,
+    "matching-role-found": 18,
     "confirmed-no-open-postings": 8,
-    "confirmed-openings-no-matching-role": 27,
+    "confirmed-openings-no-matching-role": 26,
     "could-not-fully-verify": 180
   },
   "companies": [
@@ -37,7 +37,7 @@
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 14,
+      "jobsSeen": 15,
       "relevantRoles": 2
     },
     {
@@ -369,7 +369,7 @@
       "careerPages": [
         "https://www.gma-us.com/openings/"
       ],
-      "livePages": 0,
+      "livePages": 1,
       "attemptedPages": 1,
       "jobsSeen": 0,
       "relevantRoles": 0
@@ -626,9 +626,11 @@
       ],
       "category": "Litigation, Antitrust & Damages",
       "status": "could-not-fully-verify",
-      "careerPages": [],
-      "livePages": 0,
-      "attemptedPages": 0,
+      "careerPages": [
+        "https://precisiondeliveries.com/contact/"
+      ],
+      "livePages": 1,
+      "attemptedPages": 1,
       "jobsSeen": 0,
       "relevantRoles": 0
     },
@@ -658,7 +660,7 @@
         "https://www.georgetown.edu/admissions/",
         "https://uadmissions.georgetown.edu/apply/first-year-applicants/"
       ],
-      "livePages": 2,
+      "livePages": 1,
       "attemptedPages": 2,
       "jobsSeen": 0,
       "relevantRoles": 0
@@ -818,7 +820,7 @@
       ],
       "livePages": 1,
       "attemptedPages": 3,
-      "jobsSeen": 108,
+      "jobsSeen": 107,
       "relevantRoles": 0
     },
     {
@@ -857,7 +859,7 @@
       "careerPages": [
         "https://www.summitsalonacademyportland.com/"
       ],
-      "livePages": 1,
+      "livePages": 0,
       "attemptedPages": 1,
       "jobsSeen": 0,
       "relevantRoles": 0
@@ -1153,7 +1155,7 @@
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 78,
+      "jobsSeen": 79,
       "relevantRoles": 6
     },
     {
@@ -1499,7 +1501,7 @@
       ],
       "livePages": 1,
       "attemptedPages": 3,
-      "jobsSeen": 44,
+      "jobsSeen": 43,
       "relevantRoles": 0
     },
     {
@@ -2302,7 +2304,7 @@
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 20,
+      "jobsSeen": 22,
       "relevantRoles": 0
     },
     {
@@ -2317,7 +2319,7 @@
         "https://urban.wd115.myworkdayjobs.com/Urban-Careers/",
         "https://www.urban.org/tags/job-opportunities"
       ],
-      "livePages": 2,
+      "livePages": 1,
       "attemptedPages": 3,
       "jobsSeen": 6,
       "relevantRoles": 0
@@ -2379,7 +2381,7 @@
       "careerPages": [
         "https://econsultsolutions.com/careers/"
       ],
-      "livePages": 1,
+      "livePages": 0,
       "attemptedPages": 1,
       "jobsSeen": 0,
       "relevantRoles": 0
@@ -2544,7 +2546,7 @@
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 11,
+      "jobsSeen": 12,
       "relevantRoles": 0
     },
     {
@@ -2948,7 +2950,7 @@
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 630,
+      "jobsSeen": 645,
       "relevantRoles": 4
     },
     {
@@ -2963,7 +2965,7 @@
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 60,
+      "jobsSeen": 0,
       "relevantRoles": 0
     },
     {
@@ -3139,12 +3141,12 @@
         "IQVIA (HEOR)"
       ],
       "category": "Health Economics & HEOR",
-      "status": "confirmed-openings-no-matching-role",
+      "status": "could-not-fully-verify",
       "careerPages": [
         "https://jobs.iqvia.com/en",
         "https://iqvia.wd1.myworkdayjobs.com/IQVIA/"
       ],
-      "livePages": 1,
+      "livePages": 0,
       "attemptedPages": 2,
       "jobsSeen": 0,
       "relevantRoles": 0
@@ -3251,7 +3253,7 @@
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 57,
+      "jobsSeen": 55,
       "relevantRoles": 0
     },
     {
@@ -3266,7 +3268,7 @@
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 120,
+      "jobsSeen": 0,
       "relevantRoles": 0
     },
     {
@@ -3366,7 +3368,7 @@
         "Health Advances"
       ],
       "category": "Health Economics & HEOR",
-      "status": "could-not-fully-verify",
+      "status": "matching-role-found",
       "careerPages": [
         "https://www.healthadvances.com/careers",
         "https://www.healthadvances.com/careers/explore",
@@ -3389,7 +3391,7 @@
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 13,
+      "jobsSeen": 14,
       "relevantRoles": 0
     },
     {

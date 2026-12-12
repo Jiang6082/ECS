@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-11T06:31:37.158Z",
-  "previousScanAt": "2026-12-10T04:00:58.700Z",
-  "currentScanAt": "2026-12-11T06:30:26.323Z",
-  "previousRows": 75,
-  "currentRows": 69,
-  "added": [],
-  "removed": [
+  "generatedAt": "2026-12-12T06:28:54.162Z",
+  "previousScanAt": "2026-12-11T06:30:26.323Z",
+  "currentScanAt": "2026-12-12T06:27:44.766Z",
+  "previousRows": 69,
+  "currentRows": 77,
+  "added": [
     {
-      "Company": "Compass Lexecon",
+      "Company": "FTI Consulting (Economic Consulting)",
       "Category": "Litigation, Antitrust & Damages",
-      "Title": "Intern | Energy Practice | Paris",
-      "Location": "Paris, France",
-      "Region": "Europe",
-      "URL": "https://fticonsulting.wd108.myworkdayjobs.com/CompassLexeconCareers/job/Paris-France/Intern---Energy-Practice---Paris_JR261413",
-      "Source": "Official ATS Workday:fticonsulting/CompassLexeconCareers",
+      "Title": "Intern, Risk & Investigations",
+      "Location": "Singapore, Singapore",
+      "Region": "Asia",
+      "URL": "https://fticonsulting.wd108.myworkdayjobs.com/FTIConsultingCareers/job/Singapore-Singapore/Intern--Risk---Investigations_JR261777-1",
+      "Source": "Official ATS Workday:fticonsulting/FTIConsultingCareers",
       "Status": "Confirmed official posting"
     }
-  ]
+  ],
+  "removed": []
 }
