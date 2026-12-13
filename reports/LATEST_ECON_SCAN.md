@@ -1,28 +1,28 @@
 # ECS Latest Econ Consulting Scan
 
-Last updated: 2026-12-12T06:27:44.766Z
+Last updated: 2026-12-13T05:09:03.093Z
 
 ## Summary
 
 - Firms searched: 232
 - Career pages checked: 234
-- Current internship roles: 77
-- Entry-level analyst roles: 21 ([list](econ_entry_level_roles.md))
-- New stable job URLs since previous scan: 1
+- Current internship roles: 80
+- Entry-level analyst roles: 26 ([list](econ_entry_level_roles.md))
+- New stable job URLs since previous scan: 0
 - No longer present since previous scan: 0
-- Firms with matching roles: 18
+- Firms with matching roles: 22
 - Confirmed no open postings: 8
-- Openings but no matching role: 26
-- Could not fully verify: 180
+- Openings but no matching role: 28
+- Could not fully verify: 174
 
 ## Internships By Practice Area
 
-- Litigation, Antitrust & Damages: 51
-- Health Economics & HEOR: 9
+- Litigation, Antitrust & Damages: 61
 - Policy & Research Economics: 5
 - Energy & Environmental Economics: 4
 - Transfer Pricing & Valuation: 3
 - Competition & Regulatory (Europe): 3
+- Health Economics & HEOR: 2
 - Macro & Economic Research: 2
 
 ## New Roles Since Previous Scan
@@ -35,9 +35,9 @@ _None._
 
 _None._
 
-### Asia (1)
+### Asia (0)
 
-- **FTI Consulting (Economic Consulting)** - [Intern, Risk & Investigations](https://fticonsulting.wd108.myworkdayjobs.com/FTIConsultingCareers/job/Singapore-Singapore/Intern--Risk---Investigations_JR261777-1) - Singapore, Singapore
+_None._
 
 ### Oceania (0)
 

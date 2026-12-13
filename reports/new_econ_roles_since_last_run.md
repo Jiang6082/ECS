@@ -1,10 +1,10 @@
 # New Econ Consulting Roles Since Last Run
 
-Previous scan: 2026-12-11T06:30:26.323Z
-Current scan: 2026-12-12T06:27:44.766Z
-Previous rows: 69
-Current rows: 77
-New stable job URLs: 1
+Previous scan: 2026-12-12T06:27:44.766Z
+Current scan: 2026-12-13T05:09:03.093Z
+Previous rows: 77
+Current rows: 80
+New stable job URLs: 0
 No longer present: 0
 
 ## New Roles By Region
@@ -17,9 +17,9 @@ _None._
 
 _None._
 
-### Asia (1)
+### Asia (0)
 
-- **FTI Consulting (Economic Consulting)** - [Intern, Risk & Investigations](https://fticonsulting.wd108.myworkdayjobs.com/FTIConsultingCareers/job/Singapore-Singapore/Intern--Risk---Investigations_JR261777-1) - Singapore, Singapore - Confirmed official posting (Official ATS Workday:fticonsulting/FTIConsultingCareers)
+_None._
 
 ### Oceania (0)
 

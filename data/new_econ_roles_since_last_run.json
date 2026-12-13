@@ -1,20 +1,9 @@
 {
-  "generatedAt": "2026-12-12T06:28:54.162Z",
-  "previousScanAt": "2026-12-11T06:30:26.323Z",
-  "currentScanAt": "2026-12-12T06:27:44.766Z",
-  "previousRows": 69,
-  "currentRows": 77,
-  "added": [
-    {
-      "Company": "FTI Consulting (Economic Consulting)",
-      "Category": "Litigation, Antitrust & Damages",
-      "Title": "Intern, Risk & Investigations",
-      "Location": "Singapore, Singapore",
-      "Region": "Asia",
-      "URL": "https://fticonsulting.wd108.myworkdayjobs.com/FTIConsultingCareers/job/Singapore-Singapore/Intern--Risk---Investigations_JR261777-1",
-      "Source": "Official ATS Workday:fticonsulting/FTIConsultingCareers",
-      "Status": "Confirmed official posting"
-    }
-  ],
+  "generatedAt": "2026-12-13T05:10:15.133Z",
+  "previousScanAt": "2026-12-12T06:27:44.766Z",
+  "currentScanAt": "2026-12-13T05:09:03.093Z",
+  "previousRows": 77,
+  "currentRows": 80,
+  "added": [],
   "removed": []
 }

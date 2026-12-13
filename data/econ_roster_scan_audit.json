@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-12T06:28:54.116Z",
-  "scanStartedAt": "2026-12-12T06:27:44.766Z",
+  "generatedAt": "2026-12-13T05:10:15.085Z",
+  "scanStartedAt": "2026-12-13T05:09:03.093Z",
   "sourceRosterEntries": 232,
   "canonicalCompanies": 232,
   "counts": {
-    "matching-role-found": 18,
+    "matching-role-found": 22,
     "confirmed-no-open-postings": 8,
-    "confirmed-openings-no-matching-role": 26,
-    "could-not-fully-verify": 180
+    "confirmed-openings-no-matching-role": 28,
+    "could-not-fully-verify": 174
   },
   "companies": [
     {
@@ -76,7 +76,7 @@
         "NERA Economic Consulting"
       ],
       "category": "Litigation, Antitrust & Damages",
-      "status": "could-not-fully-verify",
+      "status": "matching-role-found",
       "careerPages": [
         "https://www.nera.com/open-roles.html"
       ],
@@ -151,7 +151,7 @@
         "Berkeley Research Group"
       ],
       "category": "Litigation, Antitrust & Damages",
-      "status": "could-not-fully-verify",
+      "status": "matching-role-found",
       "careerPages": [
         "https://www.thinkbrg.com/careers/early-careers/"
       ],
@@ -228,7 +228,7 @@
         "Ankura"
       ],
       "category": "Litigation, Antitrust & Damages",
-      "status": "could-not-fully-verify",
+      "status": "matching-role-found",
       "careerPages": [
         "https://ankura.com/job-openings"
       ],
@@ -258,7 +258,7 @@
         "Guidehouse"
       ],
       "category": "Litigation, Antitrust & Damages",
-      "status": "could-not-fully-verify",
+      "status": "confirmed-openings-no-matching-role",
       "careerPages": [
         "https://guidehouse.com/careers/internship"
       ],
@@ -288,7 +288,7 @@
         "Stout"
       ],
       "category": "Transfer Pricing & Valuation",
-      "status": "could-not-fully-verify",
+      "status": "confirmed-openings-no-matching-role",
       "careerPages": [
         "https://www.stout.com/en/careers",
         "https://www.stout.com/en/careers/search",
@@ -305,13 +305,13 @@
         "Houlihan Lokey (Dispute Resolution Consulting)"
       ],
       "category": "Litigation, Antitrust & Damages",
-      "status": "could-not-fully-verify",
+      "status": "matching-role-found",
       "careerPages": [
         "https://hl.com/careers/"
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 0,
+      "jobsSeen": 109,
       "relevantRoles": 0
     },
     {
@@ -859,7 +859,7 @@
       "careerPages": [
         "https://www.summitsalonacademyportland.com/"
       ],
-      "livePages": 0,
+      "livePages": 1,
       "attemptedPages": 1,
       "jobsSeen": 0,
       "relevantRoles": 0
@@ -2319,7 +2319,7 @@
         "https://urban.wd115.myworkdayjobs.com/Urban-Careers/",
         "https://www.urban.org/tags/job-opportunities"
       ],
-      "livePages": 1,
+      "livePages": 3,
       "attemptedPages": 3,
       "jobsSeen": 6,
       "relevantRoles": 0
@@ -2381,7 +2381,7 @@
       "careerPages": [
         "https://econsultsolutions.com/careers/"
       ],
-      "livePages": 0,
+      "livePages": 1,
       "attemptedPages": 1,
       "jobsSeen": 0,
       "relevantRoles": 0
@@ -2950,7 +2950,7 @@
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 645,
+      "jobsSeen": 644,
       "relevantRoles": 4
     },
     {
@@ -2965,7 +2965,7 @@
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 0,
+      "jobsSeen": 120,
       "relevantRoles": 0
     },
     {
@@ -3141,7 +3141,7 @@
         "IQVIA (HEOR)"
       ],
       "category": "Health Economics & HEOR",
-      "status": "could-not-fully-verify",
+      "status": "matching-role-found",
       "careerPages": [
         "https://jobs.iqvia.com/en",
         "https://iqvia.wd1.myworkdayjobs.com/IQVIA/"
@@ -3268,7 +3268,7 @@
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 0,
+      "jobsSeen": 200,
       "relevantRoles": 0
     },
     {
@@ -3368,7 +3368,7 @@
         "Health Advances"
       ],
       "category": "Health Economics & HEOR",
-      "status": "matching-role-found",
+      "status": "could-not-fully-verify",
       "careerPages": [
         "https://www.healthadvances.com/careers",
         "https://www.healthadvances.com/careers/explore",

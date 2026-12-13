@@ -1,10 +1,10 @@
 # Econ Consulting Internship Scan v2
 
-Scanned: 2026-12-12T06:27:44.766Z
+Scanned: 2026-12-13T05:09:03.093Z
 Firms searched: 232
 Career pages checked: 234
-Internship roles/leads retained: 77
-Entry-level analyst roles (separate report): 21
+Internship roles/leads retained: 80
+Entry-level analyst roles (separate report): 26
 
 Scope: litigation/antitrust economics, competition & regulatory economics, policy & research economics, energy economics, transfer pricing & valuation, Big-4 economics practices, health economics / HEOR, and macro research consultancies. Target: internships, summer analyst/associate/consultant programs, placements and vacation schemes for the 2027 cycle (undated postings kept).
 
@@ -15,7 +15,7 @@ Status guide:
 
 ## Roles And Leads By Region
 
-### North America (33)
+### North America (35)
 
 - **Analysis Group** - [Associate Intern - Health Care (HEOR, Epidemiology & Market Access) - Montreal / Toronto (2027 Start Date) | Stage - Responsable de projets - Économie de la santé, biostatistique, et épidémiologie - Montréal / Toronto (Date de début 2027)](https://associatecareers-analysisgroup.icims.com/jobs/3066/job) - Montreal / Toronto - Confirmed official posting (Official ATS iCIMS:associatecareers-analysisgroup): timing: 2027
 - **Analysis Group** - [Data Science Intern (Master's) - Boston (2027 Start Date)](https://datasciencecareers-analysisgroup.icims.com/jobs/3287/job) - US-MA-Boston - Confirmed official posting (Career page iCIMS:datasciencecareers-analysisgroup): career_page=https://www.analysisgroup.com/careers/ | timing: 2027
@@ -24,6 +24,8 @@ Status guide:
 - **Analysis Group** - [Summer Analyst Intern - Accounting (2027 Start Date)](https://analystcareers-analysisgroup.icims.com/jobs/3021/job) - Boston, MA, US | Chicago, IL, US | Denver, CO, US | Los Angeles, CA, US - Confirmed official posting (Official ATS iCIMS:analystcareers-analysisgroup): timing: 2027
 - **Analysis Group** - [Summer Analyst Intern - Health Care (HEOR, Epidemiology & Market Access) (2027 Start Date)](https://analystcareers-analysisgroup.icims.com/jobs/3064/job) - Boston, MA, US | Los Angeles, CA, US | New York, NY, US - Confirmed official posting (Official ATS iCIMS:analystcareers-analysisgroup): timing: 2027
 - **Analysis Group** - [Summer Associate Intern - Health Care (HEOR, Epidemiology & Market Access) (2027 Start Date)](https://associatecareers-analysisgroup.icims.com/jobs/3067/job) - Boston, MA, US | Los Angeles, CA, US | New York, NY, US - Confirmed official posting (Official ATS iCIMS:associatecareers-analysisgroup): timing: 2027
+- **Ankura** - [University Intern, Disputes & Economics - Financial Services Disputes](https://ankura.wd5.myworkdayjobs.com/Ankura/job/New-York-NY/University-Intern--Disputes---Economics---Financial-Services-Disputes_R104995) - New York, NY - Confirmed official posting (Official ATS Workday:ankura/Ankura): timing not stated in title
+- **Ankura** - [University Intern, Disputes & Economics - Financial Services Disputes](https://ankura.wd5.myworkdayjobs.com/Ankura/job/Washington-DC/University-Intern--Disputes---Economics---Financial-Services-Disputes_R104993) - Washington D.C. - Confirmed official posting (Official ATS Workday:ankura/Ankura): timing not stated in title
 - **BDO (Transfer Pricing)** - [Advisory Intern, Forensics, Claims Recovery - Summer 2027 (Chicago, Dallas, Grand Rapids)](https://ebqb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BDOEntryLevelCareers/job/13676) - Chicago, IL, United States; Dallas, TX, United States; Grand Rapids, MI, United States; Houston, TX, United States - Confirmed official posting (Official ATS Oracle:ebqb/BDOEntryLevelCareers): timing: Summer 2027
 - **BDO (Transfer Pricing)** - [Tax Intern, Transfer Pricing - Summer 2027 (Boston)](https://ebqb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BDOEntryLevelCareers/job/11921) - Boston, MA, United States - Confirmed official posting (Official ATS Oracle:ebqb/BDOEntryLevelCareers): timing: Summer 2027
 - **BDO (Transfer Pricing)** - [Tax Intern, Transfer Pricing - Summer 2027 (Dallas)](https://ebqb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BDOEntryLevelCareers/job/13832) - Dallas, TX, United States - Confirmed official posting (Official ATS Oracle:ebqb/BDOEntryLevelCareers): timing: Summer 2027
@@ -51,13 +53,16 @@ Status guide:
 - **The Brattle Group** - [Research Analyst Intern (Economics & Finance) - Summer 2027](https://job-boards.greenhouse.io/thebrattlegroup/jobs/4757511005) - Chicago, Illinois, United States - Confirmed official posting (Official ATS Greenhouse:thebrattlegroup): timing: Summer 2027
 - **The Brattle Group** - [Research Analyst Intern (Economics) - Summer 2027](https://job-boards.greenhouse.io/thebrattlegroup/jobs/4735674005) - Washington, District of Columbia, United States - Confirmed official posting (Official ATS Greenhouse:thebrattlegroup): timing: Summer 2027
 
-### Europe (29)
+### Europe (34)
 
 - **Analysis Group** - [Analyst Intern - Generalist - Brussels (2027 Start Date)](https://analystcareers-analysisgroup.icims.com/jobs/3045/job) - Brussels, BE - Confirmed official posting (Official ATS iCIMS:analystcareers-analysisgroup): timing: 2027
 - **Analysis Group** - [Analyst Intern - Generalist / Stage - Analyste - Généraliste - Paris (2027 Start Date)](https://analystcareers-analysisgroup.icims.com/jobs/3068/job) - Paris, FR - Confirmed official posting (Official ATS iCIMS:analystcareers-analysisgroup): timing: 2027
 - **Analysis Group** - [Analyst Intern - Health Care (HEOR, Epidemiology & Market Access) - London (2027 Start Date)](https://analystcareers-analysisgroup.icims.com/jobs/3079/job) - London, UK - Confirmed official posting (Official ATS iCIMS:analystcareers-analysisgroup): timing: 2027
 - **Analysis Group** - [Analyst Intern - Health Care (HEOR, Epidemiology & Market Access) / Stage - Analyste - Économie de la santé et épidémiologie - Paris (2027 Start Date)](https://analystcareers-analysisgroup.icims.com/jobs/3014/job) - Paris, FR - Confirmed official posting (Official ATS iCIMS:analystcareers-analysisgroup): timing: 2027
 - **Analysis Group** - [Associate Intern - Health Care (HEOR, Epidemiology & Market Access) - London (2027 Start Date)](https://associatecareers-analysisgroup.icims.com/jobs/3029/job) - London, UK - Confirmed official posting (Official ATS iCIMS:associatecareers-analysisgroup): timing: 2027
+- **Berkeley Research Group** - [Intern (m/f/d) - Competition Economics (E.CA)](https://thinkbrg.wd5.myworkdayjobs.com/BRG_External_Career_Site/job/Berlin-GER/Intern--m-f-d----Competition-Economics--ECA-_JR101044) - Berlin, GER - Confirmed official posting (Official ATS Workday:thinkbrg/BRG_External_Career_Site): timing not stated in title
+- **Berkeley Research Group** - [Internship - Competition Economics (April 2027 Start)](https://thinkbrg.wd5.myworkdayjobs.com/BRG_External_Career_Site/job/Brussels-BEL/Internship---Competition-Economics--April-2027-Start-_JR101116) - Brussels, BEL - Confirmed official posting (Official ATS Workday:thinkbrg/BRG_External_Career_Site): timing: 2027
+- **Berkeley Research Group** - [Internship - Competition Economics (German Speaker)](https://thinkbrg.wd5.myworkdayjobs.com/BRG_External_Career_Site/job/Brussels-BEL/Internship---Competition-Economics--German-Speaker-_JR100948) - Brussels, BEL - Confirmed official posting (Official ATS Workday:thinkbrg/BRG_External_Career_Site): timing not stated in title
 - **Charles River Associates** - [[2028 graduates] Intern (Antitrust & Competition Economics Practice) - Summer 2027](https://job-boards.greenhouse.io/charlesriverassociates/jobs/8186451) - London, United Kingdom - Confirmed official posting (Official ATS Greenhouse:charlesriverassociates): timing: Summer 2027; graduation years mentioned: 2027, 2028
 - **Charles River Associates** - [Intern (European Competition practice)](https://job-boards.greenhouse.io/charlesriverassociates/jobs/4467334) - Brussels, Belgium - Confirmed official posting (Official ATS Greenhouse:charlesriverassociates): timing not stated in title
 - **Charles River Associates** - [Intern (European Competition practice)](https://job-boards.greenhouse.io/charlesriverassociates/jobs/8420886) - Paris, France - Confirmed official posting (Official ATS Greenhouse:charlesriverassociates): timing not stated in title
@@ -77,6 +82,8 @@ Status guide:
 - **E.CA Economics** - [Intern at Economics Consultancy (m/f/d)](https://e-ca.jobs.personio.de/job/369975) - Berlin - Confirmed official posting (Official ATS Personio:e-ca): timing not stated in title
 - **FTI Consulting (Economic Consulting)** - [2027 Intern (Energy), Economic Regulation Advisory](https://fticonsulting.wd108.myworkdayjobs.com/FTIConsultingCareers/job/Paris-France/XMLNAME-2027-Intern--Energy---Economic-Regulation-Advisory_JR260063) - Paris, France - Confirmed official posting (Official ATS Workday:fticonsulting/FTIConsultingCareers): timing: 2027
 - **FTI Consulting (Economic Consulting)** - [2027 Intern, Economic & Financial Consulting](https://fticonsulting.wd108.myworkdayjobs.com/FTIConsultingCareers/job/Paris-France/ET-2027--Intern--Economic---Financial-Consulting_JR261872) - Paris, France - Confirmed official posting (Official ATS Workday:fticonsulting/FTIConsultingCareers): timing: 2027
+- **IQVIA (HEOR)** - [Health Economics internship](https://iqvia.wd1.myworkdayjobs.com/IQVIA/job/Milan-Italy/Health-Economics-internship_R1572642) - Milan, Italy - Confirmed official posting (Official ATS Workday:iqvia/IQVIA): timing not stated in title
+- **NERA Economic Consulting** - [NERA Summer Internship 2027 - London](https://mmc.wd1.myworkdayjobs.com/MMC/job/London---St-Botolph/NERA-Summer-Intern-2027---London_R_363208) - London - St. Botolph - Confirmed official posting (Official ATS Workday:mmc/MMC): timing: 2027
 - **Oxford Economics** - [2027 UK Placement Programme (London, Belfast & Oxford)](https://careers.oxfordeconomics.com/en/postings/0f831a56-2ad7-4ee9-a267-b5a2954f37d9) - London, UK - Confirmed official posting (Official ATS Pinpoint:careers.oxfordeconomics.com): timing: 2027
 - **Secretariat** - [Intern, Damages and Valuations](https://job-boards.greenhouse.io/secretariatadvisorsllc/jobs/4279106009) - München, Bavaria, Germany - Confirmed official posting (Official ATS Greenhouse:secretariatadvisorsllc): timing not stated in title
 - **Technopolis Group** - [Full time paid Internship / Stage Paris](https://technopolis-group.jobs.personio.com/job/2247787) - Paris - Confirmed official posting (Official ATS Personio:technopolis-group): timing not stated in title
@@ -111,16 +118,12 @@ _None._
 
 _None._
 
-### Remote / Unspecified (9)
+### Remote / Unspecified (5)
 
-- **Health Advances** - [Analyst Intern (SF, June 2027) - Health Advances](https://www.simplyhired.com/job/jTU8-vgQktlmcBJcgNVTmuh2jclbKItVXjb8_JTnASiYdDWELT8ZGA) - Aggregator/web lead; verify on official site (Web-discovered lead): Oct 14, 2026 · Health Advances offers a specialized summer internship program, which is an ideal opportunity for individuals seeking …
-- **Health Advances** - [Analyst Intern (SF, June 2027) at Health Advances](https://apply.clearcompany.com/healthadvances?jobId=670bc869-b6d4-4a73-6ce0-b01391d9b889) - Aggregator/web lead; verify on official site (Web-discovered lead): Oct 14, 2026 · Health Advances offers a specialized summer internship program, which is an ideal opportunity for individuals seeking …
-- **Health Advances** - [Analyst Intern (SF, June 2027) at Health Advances](https://apply.clearcompany.com/healthadvances?noheader=False&jobId=670bc869-b6d4-4a73-6ce0-b01391d9b889) - Aggregator/web lead; verify on official site (Web-discovered lead): Candidates will be interviewed in October and November. Overview Health Advances offers a specialized summer internship …
-- **Health Advances** - [Analyst Intern (SF, June 2027) at Health Advances](https://hireft.com/jobs/health-advances-analyst-intern-sf-june-2027-eeb76222-7940-41f3-8542-71a028e9e1ce) - Aggregator/web lead; verify on official site (Web-discovered lead): An analyst intern will spend 8 weeks gaining exposure to a variety of projects for a diverse range of clients. This is a unique …
-- **Health Advances** - [Health Advances hiring Analyst Intern (Newton, June 2027) in](https://www.linkedin.com/jobs/view/analyst-intern-newton-june-2027-at-health-advances-4451438570?pageNum=0) - Aggregator/web lead; verify on official site (Web-discovered lead): Aug 10, 2026 · Health Advances offers a specialized summer internship program, which is an ideal opportunity for individuals …
-- **Health Advances** - [Health Advances Internship 2027–2028: How to Apply](https://www.extern.com/post/health-advances-internship-guide) - Aggregator/web lead; verify on official site (Web-discovered lead): A Health Advances internship is a paid summer placement, about 8 weeks in 2027 (June 14 to August 6, …
-- **Health Advances** - [Intern Program](https://www.healthadvances.com/careers/career-development/intern-program) - Likely official; verify application form (Official posting/page (web-discovered)): We offer individually tailored 8-10-week internships for students (undergrad, master's, and PhDs) who are graduating within 12-15 …
-- **Health Advances** - [MBA Intern (Summer 2027) at Health Advances](https://www.linkedin.com/jobs/view/mba-intern-summer-2027-at-health-advances-4494080556) - Aggregator/web lead; verify on official site (Web-discovered lead): Apply for MBA Intern (Summer 2027) at Health Advances in Weston, MA. Volunteer Internship role. See responsibilities, …
+- **Berkeley Research Group** - [Summer Economist- 2027](https://thinkbrg.wd5.myworkdayjobs.com/BRG_External_Career_Site/job/Washington-DC/Economist-Intern--2027_JR101164) - 2 Locations - Confirmed official posting (Official ATS Workday:thinkbrg/BRG_External_Career_Site): timing: 2027
+- **Houlihan Lokey (Dispute Resolution Consulting)** - [Summer 2028 Financial Analyst (Class of 2029), Dispute Resolution Consulting - Multiple Locations](https://hl.wd1.myworkdayjobs.com/Campus/job/Los-Angeles-CA-USA/Summer-2028-Financial-Analyst--Class-of-2029---Dispute-Resolution-Consulting---Multiple-Locations_R3806) - 2 Locations - Confirmed official posting (Official ATS Workday:hl/Campus): timing: Summer 2028
+- **NERA Economic Consulting** - [NERA Summer Internship (Summer 2028 Grads) (Multiple Locations)](https://mmc.wd1.myworkdayjobs.com/MMC/job/New-York---1166/NERA-Summer-Internship--Summer-2028-Grads---Multiple-Locations-_R_364008-1) - 6 Locations - Confirmed official posting (Official ATS Workday:mmc/MMC): timing: Summer 2028
+- **NERA Economic Consulting** - [NERA: Internship (Berlin, Frankfurt, and Paris)](https://mmc.wd1.myworkdayjobs.com/MMC/job/Berlin---Linden-14/NERA--Internship--Berlin-and-Frankfurt-_R_281719-1) - 2 Locations - Confirmed official posting (Official ATS Workday:mmc/MMC): timing not stated in title
 - **Oxford Economics** - [Junior Analyst, APAC Healthcare Strategic Insights (Internship)](https://careers.oxfordeconomics.com/en/postings/99b7d294-5300-4554-b954-86682a0ba927) - Remote - Confirmed official posting (Official ATS Pinpoint:careers.oxfordeconomics.com): timing not stated in title
 
 ## Confirmed: Enumerated Source Reports No Open Postings
@@ -149,6 +152,7 @@ _None._
 - Fideres
 - Frontier Economics
 - Grant Thornton (Transfer Pricing / Economics)
+- Guidehouse
 - HKA
 - Health Management Associates
 - J.S. Held
@@ -157,6 +161,7 @@ _None._
 - Nous Group
 - SEO Amsterdam Economics
 - Stanford Consulting Group
+- Stout
 - Synapse Energy Economics
 - The Cadmus Group
 - Trinity Life Sciences
@@ -176,7 +181,6 @@ No official source was enumerated (email-only applications, unsupported ATS, or 
 - Alvarez & Marsal (Disputes & Investigations)
 - American Institutes for Research
 - Analysis & Inference
-- Ankura
 - Appleseed
 - Applied Economics Consulting Group
 - Ashenfelter & Ashmore
@@ -189,7 +193,6 @@ No official source was enumerated (email-only applications, unsupported ATS, or 
 - Bates Group
 - Bates White
 - Beacon Economics
-- Berkeley Research Group
 - BiGGAR Economics
 - Broadstreet HEOR
 - CE Delft
@@ -248,13 +251,11 @@ No official source was enumerated (email-only applications, unsupported ATS, or 
 - Gnarus Advisors
 - Grant Thornton UK Economic Consulting
 - Greylock McKinnon Associates
-- Guidehouse
+- Health Advances
 - Hemming Morse
-- Houlihan Lokey (Dispute Resolution Consulting)
 - HoustonKemp
 - ICF
 - INFRAS
-- IQVIA (HEOR)
 - Incenta Economic Consulting
 - Indecon
 - Indepen
@@ -290,7 +291,6 @@ No official source was enumerated (email-only applications, unsupported ATS, or 
 - Monitoring Analytics
 - Monument Economics Group
 - Moody's Analytics (Economics)
-- NERA Economic Consulting
 - NORC at the University of Chicago
 - NZIER
 - Nathan Associates
@@ -329,7 +329,6 @@ No official source was enumerated (email-only applications, unsupported ATS, or 
 - Sapere Research Group
 - ScottMadden
 - Steer
-- Stout
 - Summit Consulting
 - Swiss Economics
 - Synergies Economic Consulting

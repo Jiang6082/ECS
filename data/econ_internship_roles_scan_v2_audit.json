@@ -1,5 +1,5 @@
 {
-  "searchedAt": "2026-12-12T06:27:44.766Z",
+  "searchedAt": "2026-12-13T05:09:03.093Z",
   "companies": [
     "Analysis Group",
     "Cornerstone Research",
@@ -742,8 +742,17 @@
       "unsupportedAts": [
         "taleo"
       ],
-      "boards": [],
-      "jobsSeen": 0,
+      "boards": [
+        {
+          "source": "Workday:hl/Lateral",
+          "jobsSeen": 91
+        },
+        {
+          "source": "Workday:hl/Corporate",
+          "jobsSeen": 18
+        }
+      ],
+      "jobsSeen": 109,
       "relevantRoles": 0
     },
     {
@@ -922,7 +931,7 @@
     {
       "company": "Applied Economics Consulting Group",
       "pageUrl": "https://jobs.applied.com/",
-      "resolvedUrl": "https://jobs.applied.com/ca/en",
+      "resolvedUrl": "https://jobs.applied.com/us/en",
       "pageOk": true,
       "pageStatus": 200,
       "atsTokens": {},
@@ -1142,8 +1151,8 @@
       "company": "Summit Consulting",
       "pageUrl": "https://www.summitsalonacademyportland.com/",
       "resolvedUrl": "https://www.summitsalonacademyportland.com/",
-      "pageOk": false,
-      "pageStatus": 403,
+      "pageOk": true,
+      "pageStatus": 200,
       "atsTokens": {},
       "unsupportedAts": [],
       "boards": [],
@@ -2401,12 +2410,24 @@
       "company": "Urban Institute",
       "pageUrl": "https://www.urban.org/about/careers",
       "resolvedUrl": "https://www.urban.org/about/careers",
-      "pageOk": false,
-      "pageStatus": 403,
-      "atsTokens": {},
+      "pageOk": true,
+      "pageStatus": 200,
+      "atsTokens": {
+        "workday": [
+          {
+            "host": "urban.wd115.myworkdayjobs.com",
+            "site": "Urban-Careers"
+          }
+        ]
+      },
       "unsupportedAts": [],
-      "boards": [],
-      "jobsSeen": 0,
+      "boards": [
+        {
+          "source": "Workday:urban/Urban-Careers",
+          "jobsSeen": 6
+        }
+      ],
+      "jobsSeen": 6,
       "relevantRoles": 0
     },
     {
@@ -2437,8 +2458,8 @@
       "company": "Urban Institute",
       "pageUrl": "https://www.urban.org/tags/job-opportunities",
       "resolvedUrl": "https://www.urban.org/tags/job-opportunities",
-      "pageOk": false,
-      "pageStatus": 403,
+      "pageOk": true,
+      "pageStatus": 200,
       "atsTokens": {},
       "unsupportedAts": [],
       "boards": [],
@@ -2515,8 +2536,8 @@
       "company": "Econsult Solutions",
       "pageUrl": "https://econsultsolutions.com/careers/",
       "resolvedUrl": "https://econsultsolutions.com/careers/",
-      "pageOk": false,
-      "pageStatus": 403,
+      "pageOk": true,
+      "pageStatus": 200,
       "atsTokens": {},
       "unsupportedAts": [],
       "boards": [],
@@ -3064,10 +3085,10 @@
       "boards": [
         {
           "source": "Oracle:ebqb/BDOExperiencedCareers",
-          "jobsSeen": 645
+          "jobsSeen": 644
         }
       ],
-      "jobsSeen": 645,
+      "jobsSeen": 644,
       "relevantRoles": 4
     },
     {
@@ -3085,8 +3106,13 @@
         ]
       },
       "unsupportedAts": [],
-      "boards": [],
-      "jobsSeen": 0,
+      "boards": [
+        {
+          "source": "Workday:rsm/RSMCareers",
+          "jobsSeen": 120
+        }
+      ],
+      "jobsSeen": 120,
       "relevantRoles": 0
     },
     {
@@ -3449,8 +3475,13 @@
         ]
       },
       "unsupportedAts": [],
-      "boards": [],
-      "jobsSeen": 0,
+      "boards": [
+        {
+          "source": "Workday:myhrabc/Global",
+          "jobsSeen": 200
+        }
+      ],
+      "jobsSeen": 200,
       "relevantRoles": 0
     },
     {

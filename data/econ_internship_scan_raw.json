@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-12-12T06:27:31.209Z",
+  "scannedAt": "2026-12-13T05:08:41.289Z",
   "results": [
     {
       "company": "Analysis Group",
@@ -239,7 +239,7 @@
           "Location": "Madrid, Spain",
           "URL": "https://fticonsulting.wd108.myworkdayjobs.com/CompassLexeconCareers/job/Madrid-Spain/Intern---Competition-Practice---Madrid_JR261344",
           "Source": "Official ATS Workday:fticonsulting/CompassLexeconCareers",
-          "PostedAt": "Posted 4 Days Ago",
+          "PostedAt": "Posted 5 Days Ago",
           "Notes": "timing not stated in title"
         },
         {
@@ -457,15 +457,66 @@
       "category": "Litigation, Antitrust & Damages",
       "boards": [
         {
-          "source": "workday:mmc.wd1.myworkdayjobs.com/MMC",
+          "source": "Workday:mmc/MMC",
           "origin": "seeded",
-          "ok": false,
-          "count": 0
+          "ok": true,
+          "count": 45
         }
       ],
-      "jobsSeen": 0,
-      "rejected": {},
-      "matches": []
+      "jobsSeen": 45,
+      "rejected": {
+        "not an internship or entry-level role": 6,
+        "PhD/MBA/JD-only": 1,
+        "non-economics function": 6,
+        "outside firm scope (\\bNERA\\b)": 27,
+        "non-economics practice": 1
+      },
+      "matches": [
+        {
+          "Company": "NERA Economic Consulting",
+          "Category": "Litigation, Antitrust & Damages",
+          "Track": "Internship",
+          "Title": "NERA Summer Internship 2027 - London",
+          "Location": "London - St. Botolph",
+          "URL": "https://mmc.wd1.myworkdayjobs.com/MMC/job/London---St-Botolph/NERA-Summer-Intern-2027---London_R_363208",
+          "Source": "Official ATS Workday:mmc/MMC",
+          "PostedAt": "Posted 30+ Days Ago",
+          "Notes": "timing: 2027"
+        },
+        {
+          "Company": "NERA Economic Consulting",
+          "Category": "Litigation, Antitrust & Damages",
+          "Track": "Internship",
+          "Title": "NERA: Internship (Berlin, Frankfurt, and Paris)",
+          "Location": "2 Locations",
+          "URL": "https://mmc.wd1.myworkdayjobs.com/MMC/job/Berlin---Linden-14/NERA--Internship--Berlin-and-Frankfurt-_R_281719-1",
+          "Source": "Official ATS Workday:mmc/MMC",
+          "PostedAt": "Posted 30+ Days Ago",
+          "Notes": "timing not stated in title"
+        },
+        {
+          "Company": "NERA Economic Consulting",
+          "Category": "Litigation, Antitrust & Damages",
+          "Track": "Entry-level",
+          "Title": "NERA Research Associate (Summer 2027 Grads) (Multiple Locations)",
+          "Location": "6 Locations",
+          "URL": "https://mmc.wd1.myworkdayjobs.com/MMC/job/New-York---1166/NERA-Research-Associate--Summer-2027-Grads---Multiple-Locations-_R_364004-1",
+          "Source": "Official ATS Workday:mmc/MMC",
+          "PostedAt": "Posted 30+ Days Ago",
+          "Notes": "timing: Summer 2027"
+        },
+        {
+          "Company": "NERA Economic Consulting",
+          "Category": "Litigation, Antitrust & Damages",
+          "Track": "Internship",
+          "Title": "NERA Summer Internship (Summer 2028 Grads) (Multiple Locations)",
+          "Location": "6 Locations",
+          "URL": "https://mmc.wd1.myworkdayjobs.com/MMC/job/New-York---1166/NERA-Summer-Internship--Summer-2028-Grads---Multiple-Locations-_R_364008-1",
+          "Source": "Official ATS Workday:mmc/MMC",
+          "PostedAt": "Posted 30+ Days Ago",
+          "Notes": "timing: Summer 2028"
+        }
+      ]
     },
     {
       "company": "The Brattle Group",
@@ -636,15 +687,75 @@
       "category": "Litigation, Antitrust & Damages",
       "boards": [
         {
-          "source": "workday:thinkbrg.wd5.myworkdayjobs.com/BRG_External_Career_Site",
+          "source": "Workday:thinkbrg/BRG_External_Career_Site",
           "origin": "seeded",
-          "ok": false,
-          "count": 0
+          "ok": true,
+          "count": 80
         }
       ],
-      "jobsSeen": 0,
-      "rejected": {},
-      "matches": []
+      "jobsSeen": 80,
+      "rejected": {
+        "non-economics practice": 27,
+        "not an internship or entry-level role": 44,
+        "non-economics function": 4
+      },
+      "matches": [
+        {
+          "Company": "Berkeley Research Group",
+          "Category": "Litigation, Antitrust & Damages",
+          "Track": "Internship",
+          "Title": "Summer Economist- 2027",
+          "Location": "2 Locations",
+          "URL": "https://thinkbrg.wd5.myworkdayjobs.com/BRG_External_Career_Site/job/Washington-DC/Economist-Intern--2027_JR101164",
+          "Source": "Official ATS Workday:thinkbrg/BRG_External_Career_Site",
+          "PostedAt": "Posted 30+ Days Ago",
+          "Notes": "timing: 2027"
+        },
+        {
+          "Company": "Berkeley Research Group",
+          "Category": "Litigation, Antitrust & Damages",
+          "Track": "Entry-level",
+          "Title": "Analyst, Data Analytics",
+          "Location": "Washington, DC",
+          "URL": "https://thinkbrg.wd5.myworkdayjobs.com/BRG_External_Career_Site/job/Washington-DC/Analyst--Data-Analytics_JR101209",
+          "Source": "Official ATS Workday:thinkbrg/BRG_External_Career_Site",
+          "PostedAt": "Posted 30+ Days Ago",
+          "Notes": "timing not stated in title"
+        },
+        {
+          "Company": "Berkeley Research Group",
+          "Category": "Litigation, Antitrust & Damages",
+          "Track": "Internship",
+          "Title": "Internship - Competition Economics (April 2027 Start)",
+          "Location": "Brussels, BEL",
+          "URL": "https://thinkbrg.wd5.myworkdayjobs.com/BRG_External_Career_Site/job/Brussels-BEL/Internship---Competition-Economics--April-2027-Start-_JR101116",
+          "Source": "Official ATS Workday:thinkbrg/BRG_External_Career_Site",
+          "PostedAt": "Posted 30+ Days Ago",
+          "Notes": "timing: 2027"
+        },
+        {
+          "Company": "Berkeley Research Group",
+          "Category": "Litigation, Antitrust & Damages",
+          "Track": "Internship",
+          "Title": "Intern (m/f/d) - Competition Economics (E.CA)",
+          "Location": "Berlin, GER",
+          "URL": "https://thinkbrg.wd5.myworkdayjobs.com/BRG_External_Career_Site/job/Berlin-GER/Intern--m-f-d----Competition-Economics--ECA-_JR101044",
+          "Source": "Official ATS Workday:thinkbrg/BRG_External_Career_Site",
+          "PostedAt": "Posted 30+ Days Ago",
+          "Notes": "timing not stated in title"
+        },
+        {
+          "Company": "Berkeley Research Group",
+          "Category": "Litigation, Antitrust & Damages",
+          "Track": "Internship",
+          "Title": "Internship - Competition Economics (German Speaker)",
+          "Location": "Brussels, BEL",
+          "URL": "https://thinkbrg.wd5.myworkdayjobs.com/BRG_External_Career_Site/job/Brussels-BEL/Internship---Competition-Economics--German-Speaker-_JR100948",
+          "Source": "Official ATS Workday:thinkbrg/BRG_External_Career_Site",
+          "PostedAt": "Posted 30+ Days Ago",
+          "Notes": "timing not stated in title"
+        }
+      ]
     },
     {
       "company": "FTI Consulting (Economic Consulting)",
@@ -654,15 +765,15 @@
           "source": "Workday:fticonsulting/FTIConsultingCareers",
           "origin": "seeded",
           "ok": true,
-          "count": 227
+          "count": 226
         }
       ],
-      "jobsSeen": 227,
+      "jobsSeen": 226,
       "rejected": {
         "outside firm scope (econ)": 73,
         "non-economics practice": 85,
         "non-economics function": 44,
-        "not an internship or entry-level role": 21
+        "not an internship or entry-level role": 20
       },
       "matches": [
         {
@@ -673,7 +784,7 @@
           "Location": "Singapore, Singapore",
           "URL": "https://fticonsulting.wd108.myworkdayjobs.com/FTIConsultingCareers/job/Singapore-Singapore/Intern--Risk---Investigations_JR261777-1",
           "Source": "Official ATS Workday:fticonsulting/FTIConsultingCareers",
-          "PostedAt": "Posted Today",
+          "PostedAt": "Posted Yesterday",
           "Notes": "timing not stated in title"
         },
         {
@@ -684,7 +795,7 @@
           "Location": "Bogota, Colombia",
           "URL": "https://fticonsulting.wd108.myworkdayjobs.com/FTIConsultingCareers/job/Bogota-Colombia/Intern--Economic-Consulting_JR261985",
           "Source": "Official ATS Workday:fticonsulting/FTIConsultingCareers",
-          "PostedAt": "Posted 8 Days Ago",
+          "PostedAt": "Posted 9 Days Ago",
           "Notes": "timing not stated in title"
         },
         {
@@ -695,7 +806,7 @@
           "Location": "Paris, France",
           "URL": "https://fticonsulting.wd108.myworkdayjobs.com/FTIConsultingCareers/job/Paris-France/ET-2027--Intern--Economic---Financial-Consulting_JR261872",
           "Source": "Official ATS Workday:fticonsulting/FTIConsultingCareers",
-          "PostedAt": "Posted 22 Days Ago",
+          "PostedAt": "Posted 23 Days Ago",
           "Notes": "timing: 2027"
         },
         {
@@ -739,9 +850,9 @@
           "count": 80
         },
         {
-          "source": "workday:secretariat.wd5.myworkdayjobs.com/Secretariat_careers",
+          "source": "Workday:secretariat/Secretariat_careers",
           "origin": "seeded",
-          "ok": false,
+          "ok": true,
           "count": 0
         }
       ],
@@ -811,15 +922,76 @@
       "category": "Litigation, Antitrust & Damages",
       "boards": [
         {
-          "source": "workday:ankura.wd5.myworkdayjobs.com/Ankura",
+          "source": "Workday:ankura/Ankura",
           "origin": "seeded",
-          "ok": false,
-          "count": 0
+          "ok": true,
+          "count": 60
         }
       ],
-      "jobsSeen": 0,
-      "rejected": {},
-      "matches": []
+      "jobsSeen": 60,
+      "rejected": {
+        "non-economics practice": 14,
+        "outside firm scope (econ)": 33,
+        "non-economics function": 6,
+        "not an internship or entry-level role": 2
+      },
+      "matches": [
+        {
+          "Company": "Ankura",
+          "Category": "Litigation, Antitrust & Damages",
+          "Track": "Entry-level",
+          "Title": "University Associate, Disputes & Economics - Intellectual Property (Ann Arbor - Jan 2027)",
+          "Location": "Ann Arbor, MI",
+          "URL": "https://ankura.wd5.myworkdayjobs.com/Ankura/job/Ann-Arbor-MI/University-Associate--Disputes---Economics---Intellectual-Property--Ann-Arbor---Jan-2027-_R105201",
+          "Source": "Official ATS Workday:ankura/Ankura",
+          "PostedAt": "Posted 5 Days Ago",
+          "Notes": "timing: 2027"
+        },
+        {
+          "Company": "Ankura",
+          "Category": "Litigation, Antitrust & Damages",
+          "Track": "Internship",
+          "Title": "University Intern, Disputes & Economics - Financial Services Disputes",
+          "Location": "Washington D.C.",
+          "URL": "https://ankura.wd5.myworkdayjobs.com/Ankura/job/Washington-DC/University-Intern--Disputes---Economics---Financial-Services-Disputes_R104993",
+          "Source": "Official ATS Workday:ankura/Ankura",
+          "PostedAt": "Posted 30+ Days Ago",
+          "Notes": "timing not stated in title"
+        },
+        {
+          "Company": "Ankura",
+          "Category": "Litigation, Antitrust & Damages",
+          "Track": "Internship",
+          "Title": "University Intern, Disputes & Economics - Financial Services Disputes",
+          "Location": "New York, NY",
+          "URL": "https://ankura.wd5.myworkdayjobs.com/Ankura/job/New-York-NY/University-Intern--Disputes---Economics---Financial-Services-Disputes_R104995",
+          "Source": "Official ATS Workday:ankura/Ankura",
+          "PostedAt": "Posted 30+ Days Ago",
+          "Notes": "timing not stated in title"
+        },
+        {
+          "Company": "Ankura",
+          "Category": "Litigation, Antitrust & Damages",
+          "Track": "Entry-level",
+          "Title": "University Associate, Disputes & Economics - Financial Services Advisory (NYC)",
+          "Location": "New York, NY",
+          "URL": "https://ankura.wd5.myworkdayjobs.com/Ankura/job/New-York-NY/University-Associate--Disputes---Economics---Financial-Services-Advisory--NYC-_R104989",
+          "Source": "Official ATS Workday:ankura/Ankura",
+          "PostedAt": "Posted 30+ Days Ago",
+          "Notes": "timing not stated in title"
+        },
+        {
+          "Company": "Ankura",
+          "Category": "Litigation, Antitrust & Damages",
+          "Track": "Entry-level",
+          "Title": "University Associate, Disputes & Economics - Valuation & Transaction Advisory",
+          "Location": "Chicago, IL",
+          "URL": "https://ankura.wd5.myworkdayjobs.com/Ankura/job/Chicago-IL/University-Associate--Disputes---Economics---Valuation---Transaction-Advisory_R104983",
+          "Source": "Official ATS Workday:ankura/Ankura",
+          "PostedAt": "Posted 30+ Days Ago",
+          "Notes": "timing not stated in title"
+        }
+      ]
     },
     {
       "company": "AlixPartners",
@@ -846,14 +1018,19 @@
       "category": "Litigation, Antitrust & Damages",
       "boards": [
         {
-          "source": "workday:guidehouse.wd1.myworkdayjobs.com/External",
+          "source": "Workday:guidehouse/External",
           "origin": "seeded",
-          "ok": false,
-          "count": 0
+          "ok": true,
+          "count": 140
         }
       ],
-      "jobsSeen": 0,
-      "rejected": {},
+      "jobsSeen": 140,
+      "rejected": {
+        "outside firm scope (econ)": 127,
+        "non-economics function": 5,
+        "not an internship or entry-level role": 5,
+        "non-economics practice": 3
+      },
       "matches": []
     },
     {
@@ -869,20 +1046,24 @@
       "category": "Transfer Pricing & Valuation",
       "boards": [
         {
-          "source": "workday:stout.wd5.myworkdayjobs.com/Stout-Student-Careers",
+          "source": "Workday:stout/Stout-Student-Careers",
           "origin": "seeded",
-          "ok": false,
-          "count": 0
+          "ok": true,
+          "count": 2
         },
         {
-          "source": "workday:stout.wd5.myworkdayjobs.com/Stout-Careers",
+          "source": "Workday:stout/Stout-Careers",
           "origin": "seeded",
-          "ok": false,
-          "count": 0
+          "ok": true,
+          "count": 40
         }
       ],
-      "jobsSeen": 0,
-      "rejected": {},
+      "jobsSeen": 42,
+      "rejected": {
+        "outside firm scope (econ)": 25,
+        "not an internship or entry-level role": 15,
+        "non-economics function": 2
+      },
       "matches": []
     },
     {
@@ -890,15 +1071,30 @@
       "category": "Litigation, Antitrust & Damages",
       "boards": [
         {
-          "source": "workday:hl.wd1.myworkdayjobs.com/Campus",
+          "source": "Workday:hl/Campus",
           "origin": "seeded",
-          "ok": false,
-          "count": 0
+          "ok": true,
+          "count": 52
         }
       ],
-      "jobsSeen": 0,
-      "rejected": {},
-      "matches": []
+      "jobsSeen": 52,
+      "rejected": {
+        "non-economics practice": 17,
+        "outside firm scope (dispute)": 34
+      },
+      "matches": [
+        {
+          "Company": "Houlihan Lokey (Dispute Resolution Consulting)",
+          "Category": "Litigation, Antitrust & Damages",
+          "Track": "Internship",
+          "Title": "Summer 2028 Financial Analyst (Class of 2029), Dispute Resolution Consulting - Multiple Locations",
+          "Location": "2 Locations",
+          "URL": "https://hl.wd1.myworkdayjobs.com/Campus/job/Los-Angeles-CA-USA/Summer-2028-Financial-Analyst--Class-of-2029---Dispute-Resolution-Consulting---Multiple-Locations_R3806",
+          "Source": "Official ATS Workday:hl/Campus",
+          "PostedAt": "Posted 4 Days Ago",
+          "Notes": "timing: Summer 2028"
+        }
+      ]
     },
     {
       "company": "Coherent Economics",
@@ -3000,18 +3196,18 @@
           "source": "Oracle:ehzq/CX_1",
           "origin": "seeded",
           "ok": true,
-          "count": 164
+          "count": 161
         },
         {
           "source": "Oracle:ehzq/CX_4",
           "origin": "seeded",
           "ok": true,
-          "count": 163
+          "count": 160
         }
       ],
-      "jobsSeen": 327,
+      "jobsSeen": 321,
       "rejected": {
-        "outside firm scope (econ)": 258,
+        "outside firm scope (econ)": 252,
         "non-economics practice": 39,
         "non-economics function": 24,
         "not an internship or entry-level role": 6
@@ -3032,12 +3228,12 @@
           "source": "Oracle:ebqb/BDOEntryLevelCareers",
           "origin": "seeded",
           "ok": true,
-          "count": 645
+          "count": 644
         }
       ],
-      "jobsSeen": 690,
+      "jobsSeen": 689,
       "rejected": {
-        "outside firm scope (econ)": 610,
+        "outside firm scope (econ)": 609,
         "non-economics function": 40,
         "not an internship or entry-level role": 19,
         "non-economics practice": 13
@@ -3257,15 +3453,30 @@
       "category": "Health Economics & HEOR",
       "boards": [
         {
-          "source": "workday:iqvia.wd1.myworkdayjobs.com/IQVIA",
+          "source": "Workday:iqvia/IQVIA",
           "origin": "seeded",
-          "ok": false,
-          "count": 0
+          "ok": true,
+          "count": 80
         }
       ],
-      "jobsSeen": 0,
-      "rejected": {},
-      "matches": []
+      "jobsSeen": 80,
+      "rejected": {
+        "outside firm scope (heor|health economics|outcomes research|market access|real world)": 70,
+        "non-economics function": 9
+      },
+      "matches": [
+        {
+          "Company": "IQVIA (HEOR)",
+          "Category": "Health Economics & HEOR",
+          "Track": "Internship",
+          "Title": "Health Economics internship",
+          "Location": "Milan, Italy",
+          "URL": "https://iqvia.wd1.myworkdayjobs.com/IQVIA/job/Milan-Italy/Health-Economics-internship_R1572642",
+          "Source": "Official ATS Workday:iqvia/IQVIA",
+          "PostedAt": "Posted Yesterday",
+          "Notes": "timing not stated in title"
+        }
+      ]
     },
     {
       "company": "Evidera (Thermo Fisher)",
@@ -3349,12 +3560,12 @@
           "source": "Workday:trinitylifesciences/Trinity",
           "origin": "seeded",
           "ok": true,
-          "count": 59
+          "count": 58
         }
       ],
-      "jobsSeen": 59,
+      "jobsSeen": 58,
       "rejected": {
-        "outside firm scope (\\bvap\\b|value|access|pricing|heor|outcomes|evidence|health economics)": 29,
+        "outside firm scope (\\bvap\\b|value|access|pricing|heor|outcomes|evidence|health economics)": 28,
         "non-economics function": 4,
         "not an internship or entry-level role": 15,
         "non-economics practice": 11
