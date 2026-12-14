@@ -1,5 +1,5 @@
 {
-  "searchedAt": "2026-12-13T05:09:03.093Z",
+  "searchedAt": "2026-12-14T04:19:15.585Z",
   "companies": [
     "Analysis Group",
     "Cornerstone Research",
@@ -667,8 +667,13 @@
         ]
       },
       "unsupportedAts": [],
-      "boards": [],
-      "jobsSeen": 0,
+      "boards": [
+        {
+          "source": "Workday:stout/Stout-Experienced-Careers",
+          "jobsSeen": 37
+        }
+      ],
+      "jobsSeen": 37,
       "relevantRoles": 0
     },
     {
@@ -694,8 +699,13 @@
         ]
       },
       "unsupportedAts": [],
-      "boards": [],
-      "jobsSeen": 0,
+      "boards": [
+        {
+          "source": "Workday:stout/Stout-Experienced-Careers",
+          "jobsSeen": 37
+        }
+      ],
+      "jobsSeen": 37,
       "relevantRoles": 0
     },
     {
@@ -742,17 +752,8 @@
       "unsupportedAts": [
         "taleo"
       ],
-      "boards": [
-        {
-          "source": "Workday:hl/Lateral",
-          "jobsSeen": 91
-        },
-        {
-          "source": "Workday:hl/Corporate",
-          "jobsSeen": 18
-        }
-      ],
-      "jobsSeen": 109,
+      "boards": [],
+      "jobsSeen": 0,
       "relevantRoles": 0
     },
     {
@@ -1022,8 +1023,8 @@
       "company": "Georgetown Economic Services",
       "pageUrl": "https://uadmissions.georgetown.edu/apply/first-year-applicants/",
       "resolvedUrl": "https://uadmissions.georgetown.edu/apply/first-year-applicants/",
-      "pageOk": false,
-      "pageStatus": 0,
+      "pageOk": true,
+      "pageStatus": 200,
       "atsTokens": {},
       "unsupportedAts": [],
       "boards": [],
@@ -1415,10 +1416,10 @@
       "boards": [
         {
           "source": "Pinpoint:auroraer.pinpointhq.com",
-          "jobsSeen": 79
+          "jobsSeen": 77
         }
       ],
-      "jobsSeen": 79,
+      "jobsSeen": 77,
       "relevantRoles": 6
     },
     {
@@ -1796,10 +1797,10 @@
       "boards": [
         {
           "source": "Greenhouse:baringa",
-          "jobsSeen": 98
+          "jobsSeen": 96
         }
       ],
-      "jobsSeen": 98,
+      "jobsSeen": 96,
       "relevantRoles": 0
     },
     {
@@ -3085,10 +3086,10 @@
       "boards": [
         {
           "source": "Oracle:ebqb/BDOExperiencedCareers",
-          "jobsSeen": 644
+          "jobsSeen": 642
         }
       ],
-      "jobsSeen": 644,
+      "jobsSeen": 642,
       "relevantRoles": 4
     },
     {
@@ -3109,10 +3110,10 @@
       "boards": [
         {
           "source": "Workday:rsm/RSMCareers",
-          "jobsSeen": 120
+          "jobsSeen": 40
         }
       ],
-      "jobsSeen": 120,
+      "jobsSeen": 40,
       "relevantRoles": 0
     },
     {
@@ -3475,13 +3476,8 @@
         ]
       },
       "unsupportedAts": [],
-      "boards": [
-        {
-          "source": "Workday:myhrabc/Global",
-          "jobsSeen": 200
-        }
-      ],
-      "jobsSeen": 200,
+      "boards": [],
+      "jobsSeen": 0,
       "relevantRoles": 0
     },
     {

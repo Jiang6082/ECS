@@ -1,13 +1,13 @@
 # Open Econ Consulting Internships
 
-**Last scan:** 2026-12-13 05:09 UTC · **80 roles confirmed live on official job boards** across 22 firms · **12 hand-checked roles** on sites the scanner can't read
+**Last scan:** 2026-12-14 04:19 UTC · **75 roles confirmed live on official job boards** across 20 firms · **12 hand-checked roles** on sites the scanner can't read
 
 Every role below is economics-consulting work (litigation & antitrust economics, competition, damages, transfer pricing economics, regulatory/policy, energy economics, health economics). Technology, construction, engineering, forensic accounting, restructuring and strategy-only roles are filtered out.
 
 - **Confirmed live** = returned by the firm's own applicant-tracking system during the scan above. Updated automatically every day.
 - **Hand-checked** = sites without a machine-readable job board; status as of the date shown.
 
-## ✅ Confirmed Live On Official Job Boards (80)
+## ✅ Confirmed Live On Official Job Boards (75)
 
 ### Analysis Group (13)
 
@@ -52,13 +52,10 @@ _Primary deadline (Sep 30) has passed; later applications are reviewed on a roll
 | [Tax Intern, Transfer Pricing - Summer 2027 (Boston)](https://ebqb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BDOEntryLevelCareers/job/11921) | Boston, MA, United States | North America |
 | [Tax Intern, Transfer Pricing - Summer 2027 (Dallas)](https://ebqb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BDOEntryLevelCareers/job/13832) | Dallas, TX, United States | North America |
 
-### Berkeley Research Group (4)
+### Berkeley Research Group (1)
 
 | Role | Location | Region |
 |---|---|---|
-| [Intern (m/f/d) - Competition Economics (E.CA)](https://thinkbrg.wd5.myworkdayjobs.com/BRG_External_Career_Site/job/Berlin-GER/Intern--m-f-d----Competition-Economics--ECA-_JR101044) | Berlin, GER | Europe |
-| [Internship - Competition Economics (April 2027 Start)](https://thinkbrg.wd5.myworkdayjobs.com/BRG_External_Career_Site/job/Brussels-BEL/Internship---Competition-Economics--April-2027-Start-_JR101116) | Brussels, BEL | Europe |
-| [Internship - Competition Economics (German Speaker)](https://thinkbrg.wd5.myworkdayjobs.com/BRG_External_Career_Site/job/Brussels-BEL/Internship---Competition-Economics--German-Speaker-_JR100948) | Brussels, BEL | Europe |
 | [Summer Economist- 2027](https://thinkbrg.wd5.myworkdayjobs.com/BRG_External_Career_Site/job/Washington-DC/Economist-Intern--2027_JR101164) | Multiple locations | Remote / Unspecified |
 
 ### Charles River Associates (8)
@@ -109,6 +106,14 @@ _Resume review began Oct 15 and is rolling._
 |---|---|---|
 | [2027 Consulting Internship](https://jobs.lever.co/ethree/4e029b3e-2c44-4f90-a04c-3980f4dedd57) | San Francisco, CA; Boston, MA; New York, NY; Calgary, Alberta | North America |
 
+### Frontier Economics (3)
+
+| Role | Location | Region |
+|---|---|---|
+| [2027 Economic Analyst Internship (Long-term) - Paris](https://frontiereconomics.wd3.myworkdayjobs.com/Frontier_Economics_Careers/job/Paris/XMLNAME-2027-Economic-Analyst-Internship--Long-term----Paris_JR10257) | Paris | Europe |
+| [2027 Economic Internship (Short-term) - Berlin](https://frontiereconomics.wd3.myworkdayjobs.com/Frontier_Economics_Careers/job/Berlin/XMLNAME-2027-Economic-Internship--Short-term----Berlin_JR10259) | Berlin | Europe |
+| [2027 Economic Internship (Short-term) - Cologne](https://frontiereconomics.wd3.myworkdayjobs.com/Frontier_Economics_Careers/job/Cologne/XMLNAME-2027-Economic-Internship--Short-term----Cologne_JR10249) | Cologne | Europe |
+
 ### FTI Consulting (Economic Consulting) (4)
 
 | Role | Location | Region |
@@ -117,12 +122,6 @@ _Resume review began Oct 15 and is rolling._
 | [2027 Intern, Economic & Financial Consulting](https://fticonsulting.wd108.myworkdayjobs.com/FTIConsultingCareers/job/Paris-France/ET-2027--Intern--Economic---Financial-Consulting_JR261872) | Paris, France | Europe |
 | [Intern, Economic Consulting](https://fticonsulting.wd108.myworkdayjobs.com/FTIConsultingCareers/job/Bogota-Colombia/Intern--Economic-Consulting_JR261985) | Bogota, Colombia | South America |
 | [Intern, Risk & Investigations](https://fticonsulting.wd108.myworkdayjobs.com/FTIConsultingCareers/job/Singapore-Singapore/Intern--Risk---Investigations_JR261777-1) | Singapore, Singapore | Asia |
-
-### Houlihan Lokey (Dispute Resolution Consulting) (1)
-
-| Role | Location | Region |
-|---|---|---|
-| [Summer 2028 Financial Analyst (Class of 2029), Dispute Resolution Consulting - Multiple Locations](https://hl.wd1.myworkdayjobs.com/Campus/job/Los-Angeles-CA-USA/Summer-2028-Financial-Analyst--Class-of-2029---Dispute-Resolution-Consulting---Multiple-Locations_R3806) | Multiple locations | Remote / Unspecified |
 
 ### HR&A Advisors (4)
 
@@ -141,20 +140,6 @@ _Resume review began Oct 15 and is rolling._
 | [(SPRING) Research Analyst Intern](https://job-boards.greenhouse.io/integra/jobs/5406115008) | Austin, Texas | North America |
 | [(SUMMER) Data Analyst Intern](https://job-boards.greenhouse.io/integra/jobs/5406109008) | Austin, Texas | North America |
 | [(SUMMER) Research Analyst Intern](https://job-boards.greenhouse.io/integra/jobs/5406119008) | Austin, Texas | North America |
-
-### IQVIA (HEOR) (1)
-
-| Role | Location | Region |
-|---|---|---|
-| [Health Economics internship](https://iqvia.wd1.myworkdayjobs.com/IQVIA/job/Milan-Italy/Health-Economics-internship_R1572642) | Milan, Italy | Europe |
-
-### NERA Economic Consulting (3)
-
-| Role | Location | Region |
-|---|---|---|
-| [NERA Summer Internship (Summer 2028 Grads) (Multiple Locations)](https://mmc.wd1.myworkdayjobs.com/MMC/job/New-York---1166/NERA-Summer-Internship--Summer-2028-Grads---Multiple-Locations-_R_364008-1) | Multiple locations | Remote / Unspecified |
-| [NERA Summer Internship 2027 - London](https://mmc.wd1.myworkdayjobs.com/MMC/job/London---St-Botolph/NERA-Summer-Intern-2027---London_R_363208) | London - St. Botolph | Europe |
-| [NERA: Internship (Berlin, Frankfurt, and Paris)](https://mmc.wd1.myworkdayjobs.com/MMC/job/Berlin---Linden-14/NERA--Internship--Berlin-and-Frankfurt-_R_281719-1) | Multiple locations | Remote / Unspecified |
 
 ### Oxford Economics (2)
 
@@ -251,4 +236,4 @@ _Both stated deadlines (Sep 14, Oct 12) have passed, but these postings are stil
 | BDO (Transfer Pricing) | [Tax Intern, Transfer Pricing - Summer 2027 (Atlanta)](https://ebqb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BDOEntryLevelCareers/job/11775) | 2026-12-01 |
 | Grant Thornton (Transfer Pricing / Economics) | [Transfer Pricing Intern - Summer 2027](https://ehzq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/115709) | 2026-11-30 |
 
-_Generated by ECS on 2026-12-13. Full detail: [econ_internship_roles_scan_v2.md](econ_internship_roles_scan_v2.md) · [CSV](VERIFIED_OPEN_ROLES.csv)_
+_Generated by ECS on 2026-12-14. Full detail: [econ_internship_roles_scan_v2.md](econ_internship_roles_scan_v2.md) · [CSV](VERIFIED_OPEN_ROLES.csv)_

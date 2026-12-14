@@ -1,5 +1,5 @@
 {
-  "searchedAt": "2026-12-13T05:09:03.093Z",
+  "searchedAt": "2026-12-14T04:19:15.585Z",
   "companies": [
     "Analysis Group",
     "Cornerstone Research",
@@ -235,7 +235,7 @@
     "S&P Global (Economics)"
   ],
   "careerPageDb": {
-    "generatedAt": "2026-12-13T05:09:03.094Z",
+    "generatedAt": "2026-12-14T04:19:15.586Z",
     "companies": {
       "Analysis Group": {
         "careerPages": [
@@ -2922,8 +2922,13 @@
         ]
       },
       "unsupportedAts": [],
-      "boards": [],
-      "jobsSeen": 0,
+      "boards": [
+        {
+          "source": "Workday:stout/Stout-Experienced-Careers",
+          "jobsSeen": 37
+        }
+      ],
+      "jobsSeen": 37,
       "relevantRoles": 0
     },
     {
@@ -2949,8 +2954,13 @@
         ]
       },
       "unsupportedAts": [],
-      "boards": [],
-      "jobsSeen": 0,
+      "boards": [
+        {
+          "source": "Workday:stout/Stout-Experienced-Careers",
+          "jobsSeen": 37
+        }
+      ],
+      "jobsSeen": 37,
       "relevantRoles": 0
     },
     {
@@ -2997,17 +3007,8 @@
       "unsupportedAts": [
         "taleo"
       ],
-      "boards": [
-        {
-          "source": "Workday:hl/Lateral",
-          "jobsSeen": 91
-        },
-        {
-          "source": "Workday:hl/Corporate",
-          "jobsSeen": 18
-        }
-      ],
-      "jobsSeen": 109,
+      "boards": [],
+      "jobsSeen": 0,
       "relevantRoles": 0
     },
     {
@@ -3277,8 +3278,8 @@
       "company": "Georgetown Economic Services",
       "pageUrl": "https://uadmissions.georgetown.edu/apply/first-year-applicants/",
       "resolvedUrl": "https://uadmissions.georgetown.edu/apply/first-year-applicants/",
-      "pageOk": false,
-      "pageStatus": 0,
+      "pageOk": true,
+      "pageStatus": 200,
       "atsTokens": {},
       "unsupportedAts": [],
       "boards": [],
@@ -3670,10 +3671,10 @@
       "boards": [
         {
           "source": "Pinpoint:auroraer.pinpointhq.com",
-          "jobsSeen": 79
+          "jobsSeen": 77
         }
       ],
-      "jobsSeen": 79,
+      "jobsSeen": 77,
       "relevantRoles": 6
     },
     {
@@ -4051,10 +4052,10 @@
       "boards": [
         {
           "source": "Greenhouse:baringa",
-          "jobsSeen": 98
+          "jobsSeen": 96
         }
       ],
-      "jobsSeen": 98,
+      "jobsSeen": 96,
       "relevantRoles": 0
     },
     {
@@ -5340,10 +5341,10 @@
       "boards": [
         {
           "source": "Oracle:ebqb/BDOExperiencedCareers",
-          "jobsSeen": 644
+          "jobsSeen": 642
         }
       ],
-      "jobsSeen": 644,
+      "jobsSeen": 642,
       "relevantRoles": 4
     },
     {
@@ -5364,10 +5365,10 @@
       "boards": [
         {
           "source": "Workday:rsm/RSMCareers",
-          "jobsSeen": 120
+          "jobsSeen": 40
         }
       ],
-      "jobsSeen": 120,
+      "jobsSeen": 40,
       "relevantRoles": 0
     },
     {
@@ -5730,13 +5731,8 @@
         ]
       },
       "unsupportedAts": [],
-      "boards": [
-        {
-          "source": "Workday:myhrabc/Global",
-          "jobsSeen": 200
-        }
-      ],
-      "jobsSeen": 200,
+      "boards": [],
+      "jobsSeen": 0,
       "relevantRoles": 0
     },
     {
@@ -6533,45 +6529,6 @@
       "Company": "Berkeley Research Group",
       "Category": "Litigation, Antitrust & Damages",
       "Track": "Internship",
-      "Title": "Intern (m/f/d) - Competition Economics (E.CA)",
-      "Location": "Berlin, GER",
-      "URL": "https://thinkbrg.wd5.myworkdayjobs.com/BRG_External_Career_Site/job/Berlin-GER/Intern--m-f-d----Competition-Economics--ECA-_JR101044",
-      "Source": "Official ATS Workday:thinkbrg/BRG_External_Career_Site",
-      "PostedAt": "Posted 30+ Days Ago",
-      "Notes": "timing not stated in title",
-      "Status": "Confirmed official posting",
-      "Region": "Europe"
-    },
-    {
-      "Company": "Berkeley Research Group",
-      "Category": "Litigation, Antitrust & Damages",
-      "Track": "Internship",
-      "Title": "Internship - Competition Economics (April 2027 Start)",
-      "Location": "Brussels, BEL",
-      "URL": "https://thinkbrg.wd5.myworkdayjobs.com/BRG_External_Career_Site/job/Brussels-BEL/Internship---Competition-Economics--April-2027-Start-_JR101116",
-      "Source": "Official ATS Workday:thinkbrg/BRG_External_Career_Site",
-      "PostedAt": "Posted 30+ Days Ago",
-      "Notes": "timing: 2027",
-      "Status": "Confirmed official posting",
-      "Region": "Europe"
-    },
-    {
-      "Company": "Berkeley Research Group",
-      "Category": "Litigation, Antitrust & Damages",
-      "Track": "Internship",
-      "Title": "Internship - Competition Economics (German Speaker)",
-      "Location": "Brussels, BEL",
-      "URL": "https://thinkbrg.wd5.myworkdayjobs.com/BRG_External_Career_Site/job/Brussels-BEL/Internship---Competition-Economics--German-Speaker-_JR100948",
-      "Source": "Official ATS Workday:thinkbrg/BRG_External_Career_Site",
-      "PostedAt": "Posted 30+ Days Ago",
-      "Notes": "timing not stated in title",
-      "Status": "Confirmed official posting",
-      "Region": "Europe"
-    },
-    {
-      "Company": "Berkeley Research Group",
-      "Category": "Litigation, Antitrust & Damages",
-      "Track": "Internship",
       "Title": "Summer Economist- 2027",
       "Location": "2 Locations",
       "URL": "https://thinkbrg.wd5.myworkdayjobs.com/BRG_External_Career_Site/job/Washington-DC/Economist-Intern--2027_JR101164",
@@ -6732,7 +6689,7 @@
       "Location": "Madrid, Spain",
       "URL": "https://fticonsulting.wd108.myworkdayjobs.com/CompassLexeconCareers/job/Madrid-Spain/Intern---Competition-Practice---Madrid_JR261344",
       "Source": "Official ATS Workday:fticonsulting/CompassLexeconCareers",
-      "PostedAt": "Posted 5 Days Ago",
+      "PostedAt": "Posted 6 Days Ago",
       "Notes": "timing not stated in title",
       "Status": "Confirmed official posting",
       "Region": "Europe"
@@ -6855,6 +6812,45 @@
       "Region": "North America"
     },
     {
+      "Company": "Frontier Economics",
+      "Category": "Competition & Regulatory (Europe)",
+      "Track": "Internship",
+      "Title": "2027 Economic Analyst Internship (Long-term) - Paris",
+      "Location": "Paris",
+      "URL": "https://frontiereconomics.wd3.myworkdayjobs.com/Frontier_Economics_Careers/job/Paris/XMLNAME-2027-Economic-Analyst-Internship--Long-term----Paris_JR10257",
+      "Source": "Official ATS Workday:frontiereconomics/Frontier_Economics_Careers",
+      "PostedAt": "Posted 13 Days Ago",
+      "Notes": "timing: 2027",
+      "Status": "Confirmed official posting",
+      "Region": "Europe"
+    },
+    {
+      "Company": "Frontier Economics",
+      "Category": "Competition & Regulatory (Europe)",
+      "Track": "Internship",
+      "Title": "2027 Economic Internship (Short-term) - Berlin",
+      "Location": "Berlin",
+      "URL": "https://frontiereconomics.wd3.myworkdayjobs.com/Frontier_Economics_Careers/job/Berlin/XMLNAME-2027-Economic-Internship--Short-term----Berlin_JR10259",
+      "Source": "Official ATS Workday:frontiereconomics/Frontier_Economics_Careers",
+      "PostedAt": "Posted 13 Days Ago",
+      "Notes": "timing: 2027",
+      "Status": "Confirmed official posting",
+      "Region": "Europe"
+    },
+    {
+      "Company": "Frontier Economics",
+      "Category": "Competition & Regulatory (Europe)",
+      "Track": "Internship",
+      "Title": "2027 Economic Internship (Short-term) - Cologne",
+      "Location": "Cologne",
+      "URL": "https://frontiereconomics.wd3.myworkdayjobs.com/Frontier_Economics_Careers/job/Cologne/XMLNAME-2027-Economic-Internship--Short-term----Cologne_JR10249",
+      "Source": "Official ATS Workday:frontiereconomics/Frontier_Economics_Careers",
+      "PostedAt": "Posted 13 Days Ago",
+      "Notes": "timing: 2027",
+      "Status": "Confirmed official posting",
+      "Region": "Europe"
+    },
+    {
       "Company": "FTI Consulting (Economic Consulting)",
       "Category": "Litigation, Antitrust & Damages",
       "Track": "Internship",
@@ -6875,7 +6871,7 @@
       "Location": "Paris, France",
       "URL": "https://fticonsulting.wd108.myworkdayjobs.com/FTIConsultingCareers/job/Paris-France/ET-2027--Intern--Economic---Financial-Consulting_JR261872",
       "Source": "Official ATS Workday:fticonsulting/FTIConsultingCareers",
-      "PostedAt": "Posted 23 Days Ago",
+      "PostedAt": "Posted 24 Days Ago",
       "Notes": "timing: 2027",
       "Status": "Confirmed official posting",
       "Region": "Europe"
@@ -6888,7 +6884,7 @@
       "Location": "Bogota, Colombia",
       "URL": "https://fticonsulting.wd108.myworkdayjobs.com/FTIConsultingCareers/job/Bogota-Colombia/Intern--Economic-Consulting_JR261985",
       "Source": "Official ATS Workday:fticonsulting/FTIConsultingCareers",
-      "PostedAt": "Posted 9 Days Ago",
+      "PostedAt": "Posted 10 Days Ago",
       "Notes": "timing not stated in title",
       "Status": "Confirmed official posting",
       "Region": "South America"
@@ -6901,23 +6897,10 @@
       "Location": "Singapore, Singapore",
       "URL": "https://fticonsulting.wd108.myworkdayjobs.com/FTIConsultingCareers/job/Singapore-Singapore/Intern--Risk---Investigations_JR261777-1",
       "Source": "Official ATS Workday:fticonsulting/FTIConsultingCareers",
-      "PostedAt": "Posted Yesterday",
+      "PostedAt": "Posted 2 Days Ago",
       "Notes": "timing not stated in title",
       "Status": "Confirmed official posting",
       "Region": "Asia"
-    },
-    {
-      "Company": "Houlihan Lokey (Dispute Resolution Consulting)",
-      "Category": "Litigation, Antitrust & Damages",
-      "Track": "Internship",
-      "Title": "Summer 2028 Financial Analyst (Class of 2029), Dispute Resolution Consulting - Multiple Locations",
-      "Location": "2 Locations",
-      "URL": "https://hl.wd1.myworkdayjobs.com/Campus/job/Los-Angeles-CA-USA/Summer-2028-Financial-Analyst--Class-of-2029---Dispute-Resolution-Consulting---Multiple-Locations_R3806",
-      "Source": "Official ATS Workday:hl/Campus",
-      "PostedAt": "Posted 4 Days Ago",
-      "Notes": "timing: Summer 2028",
-      "Status": "Confirmed official posting",
-      "Region": "Remote / Unspecified"
     },
     {
       "Company": "HR&A Advisors",
@@ -7022,58 +7005,6 @@
       "Notes": "timing: SUMMER",
       "Status": "Confirmed official posting",
       "Region": "North America"
-    },
-    {
-      "Company": "IQVIA (HEOR)",
-      "Category": "Health Economics & HEOR",
-      "Track": "Internship",
-      "Title": "Health Economics internship",
-      "Location": "Milan, Italy",
-      "URL": "https://iqvia.wd1.myworkdayjobs.com/IQVIA/job/Milan-Italy/Health-Economics-internship_R1572642",
-      "Source": "Official ATS Workday:iqvia/IQVIA",
-      "PostedAt": "Posted Yesterday",
-      "Notes": "timing not stated in title",
-      "Status": "Confirmed official posting",
-      "Region": "Europe"
-    },
-    {
-      "Company": "NERA Economic Consulting",
-      "Category": "Litigation, Antitrust & Damages",
-      "Track": "Internship",
-      "Title": "NERA Summer Internship (Summer 2028 Grads) (Multiple Locations)",
-      "Location": "6 Locations",
-      "URL": "https://mmc.wd1.myworkdayjobs.com/MMC/job/New-York---1166/NERA-Summer-Internship--Summer-2028-Grads---Multiple-Locations-_R_364008-1",
-      "Source": "Official ATS Workday:mmc/MMC",
-      "PostedAt": "Posted 30+ Days Ago",
-      "Notes": "timing: Summer 2028",
-      "Status": "Confirmed official posting",
-      "Region": "Remote / Unspecified"
-    },
-    {
-      "Company": "NERA Economic Consulting",
-      "Category": "Litigation, Antitrust & Damages",
-      "Track": "Internship",
-      "Title": "NERA Summer Internship 2027 - London",
-      "Location": "London - St. Botolph",
-      "URL": "https://mmc.wd1.myworkdayjobs.com/MMC/job/London---St-Botolph/NERA-Summer-Intern-2027---London_R_363208",
-      "Source": "Official ATS Workday:mmc/MMC",
-      "PostedAt": "Posted 30+ Days Ago",
-      "Notes": "timing: 2027",
-      "Status": "Confirmed official posting",
-      "Region": "Europe"
-    },
-    {
-      "Company": "NERA Economic Consulting",
-      "Category": "Litigation, Antitrust & Damages",
-      "Track": "Internship",
-      "Title": "NERA: Internship (Berlin, Frankfurt, and Paris)",
-      "Location": "2 Locations",
-      "URL": "https://mmc.wd1.myworkdayjobs.com/MMC/job/Berlin---Linden-14/NERA--Internship--Berlin-and-Frankfurt-_R_281719-1",
-      "Source": "Official ATS Workday:mmc/MMC",
-      "PostedAt": "Posted 30+ Days Ago",
-      "Notes": "timing not stated in title",
-      "Status": "Confirmed official posting",
-      "Region": "Remote / Unspecified"
     },
     {
       "Company": "Oxford Economics",
@@ -7371,7 +7302,7 @@
       "Location": "Ann Arbor, MI",
       "URL": "https://ankura.wd5.myworkdayjobs.com/Ankura/job/Ann-Arbor-MI/University-Associate--Disputes---Economics---Intellectual-Property--Ann-Arbor---Jan-2027-_R105201",
       "Source": "Official ATS Workday:ankura/Ankura",
-      "PostedAt": "Posted 5 Days Ago",
+      "PostedAt": "Posted 6 Days Ago",
       "Notes": "timing: 2027",
       "Status": "Confirmed official posting",
       "Region": "North America"
@@ -7481,6 +7412,19 @@
       "Region": "North America"
     },
     {
+      "Company": "Frontier Economics",
+      "Category": "Competition & Regulatory (Europe)",
+      "Track": "Entry-level",
+      "Title": "2027 Graduate Economic Analyst - Cologne",
+      "Location": "Cologne",
+      "URL": "https://frontiereconomics.wd3.myworkdayjobs.com/Frontier_Economics_Careers/job/Cologne/XMLNAME-2027-Graduate-Economic-Analyst---Cologne_JR10251",
+      "Source": "Official ATS Workday:frontiereconomics/Frontier_Economics_Careers",
+      "PostedAt": "Posted 13 Days Ago",
+      "Notes": "timing: 2027",
+      "Status": "Confirmed official posting",
+      "Region": "Europe"
+    },
+    {
       "Company": "HR&A Advisors",
       "Category": "Policy & Research Economics",
       "Track": "Entry-level",
@@ -7555,19 +7499,6 @@
       "Source": "Official ATS Lever:economicmodeling",
       "PostedAt": "2026-09-25T21:53:01.053Z",
       "Notes": "timing not stated in title",
-      "Status": "Confirmed official posting",
-      "Region": "Remote / Unspecified"
-    },
-    {
-      "Company": "NERA Economic Consulting",
-      "Category": "Litigation, Antitrust & Damages",
-      "Track": "Entry-level",
-      "Title": "NERA Research Associate (Summer 2027 Grads) (Multiple Locations)",
-      "Location": "6 Locations",
-      "URL": "https://mmc.wd1.myworkdayjobs.com/MMC/job/New-York---1166/NERA-Research-Associate--Summer-2027-Grads---Multiple-Locations-_R_364004-1",
-      "Source": "Official ATS Workday:mmc/MMC",
-      "PostedAt": "Posted 30+ Days Ago",
-      "Notes": "timing: Summer 2027",
       "Status": "Confirmed official posting",
       "Region": "Remote / Unspecified"
     },
@@ -7728,7 +7659,6 @@
     "Fideres",
     "Finnerty Economic Consulting",
     "First Economics",
-    "Frontier Economics",
     "Frontier Economics Australia",
     "Genesis Research Group",
     "Georgetown Economic Services",
@@ -7742,9 +7672,11 @@
     "Health Advances",
     "Health Management Associates",
     "Hemming Morse",
+    "Houlihan Lokey (Dispute Resolution Consulting)",
     "HoustonKemp",
     "ICF",
     "INFRAS",
+    "IQVIA (HEOR)",
     "Incenta Economic Consulting",
     "Indecon",
     "Indepen",
@@ -7783,6 +7715,7 @@
     "Monitoring Analytics",
     "Monument Economics Group",
     "Moody's Analytics (Economics)",
+    "NERA Economic Consulting",
     "NORC at the University of Chicago",
     "NZIER",
     "Nathan Associates",
@@ -7871,9 +7804,7 @@
     "Econ One",
     "Fathom Consulting",
     "Fideres",
-    "Frontier Economics",
     "Grant Thornton (Transfer Pricing / Economics)",
-    "Guidehouse",
     "HKA",
     "Health Management Associates",
     "J.S. Held",
@@ -7969,11 +7900,14 @@
     "Gnarus Advisors",
     "Grant Thornton UK Economic Consulting",
     "Greylock McKinnon Associates",
+    "Guidehouse",
     "Health Advances",
     "Hemming Morse",
+    "Houlihan Lokey (Dispute Resolution Consulting)",
     "HoustonKemp",
     "ICF",
     "INFRAS",
+    "IQVIA (HEOR)",
     "Incenta Economic Consulting",
     "Indecon",
     "Indepen",
@@ -8009,6 +7943,7 @@
     "Monitoring Analytics",
     "Monument Economics Group",
     "Moody's Analytics (Economics)",
+    "NERA Economic Consulting",
     "NORC at the University of Chicago",
     "NZIER",
     "Nathan Associates",

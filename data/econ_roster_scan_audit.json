@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-13T05:10:15.085Z",
-  "scanStartedAt": "2026-12-13T05:09:03.093Z",
+  "generatedAt": "2026-12-14T04:20:28.958Z",
+  "scanStartedAt": "2026-12-14T04:19:15.585Z",
   "sourceRosterEntries": 232,
   "canonicalCompanies": 232,
   "counts": {
-    "matching-role-found": 22,
+    "matching-role-found": 20,
     "confirmed-no-open-postings": 8,
-    "confirmed-openings-no-matching-role": 28,
-    "could-not-fully-verify": 174
+    "confirmed-openings-no-matching-role": 26,
+    "could-not-fully-verify": 178
   },
   "companies": [
     {
@@ -76,7 +76,7 @@
         "NERA Economic Consulting"
       ],
       "category": "Litigation, Antitrust & Damages",
-      "status": "matching-role-found",
+      "status": "could-not-fully-verify",
       "careerPages": [
         "https://www.nera.com/open-roles.html"
       ],
@@ -258,7 +258,7 @@
         "Guidehouse"
       ],
       "category": "Litigation, Antitrust & Damages",
-      "status": "confirmed-openings-no-matching-role",
+      "status": "could-not-fully-verify",
       "careerPages": [
         "https://guidehouse.com/careers/internship"
       ],
@@ -296,7 +296,7 @@
       ],
       "livePages": 2,
       "attemptedPages": 3,
-      "jobsSeen": 0,
+      "jobsSeen": 37,
       "relevantRoles": 0
     },
     {
@@ -305,13 +305,13 @@
         "Houlihan Lokey (Dispute Resolution Consulting)"
       ],
       "category": "Litigation, Antitrust & Damages",
-      "status": "matching-role-found",
+      "status": "could-not-fully-verify",
       "careerPages": [
         "https://hl.com/careers/"
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 109,
+      "jobsSeen": 0,
       "relevantRoles": 0
     },
     {
@@ -660,7 +660,7 @@
         "https://www.georgetown.edu/admissions/",
         "https://uadmissions.georgetown.edu/apply/first-year-applicants/"
       ],
-      "livePages": 1,
+      "livePages": 2,
       "attemptedPages": 2,
       "jobsSeen": 0,
       "relevantRoles": 0
@@ -1016,7 +1016,7 @@
         "Frontier Economics"
       ],
       "category": "Competition & Regulatory (Europe)",
-      "status": "confirmed-openings-no-matching-role",
+      "status": "matching-role-found",
       "careerPages": [
         "https://frontier.edu/"
       ],
@@ -1155,7 +1155,7 @@
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 79,
+      "jobsSeen": 77,
       "relevantRoles": 6
     },
     {
@@ -1518,7 +1518,7 @@
       ],
       "livePages": 3,
       "attemptedPages": 3,
-      "jobsSeen": 98,
+      "jobsSeen": 96,
       "relevantRoles": 0
     },
     {
@@ -2950,7 +2950,7 @@
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 644,
+      "jobsSeen": 642,
       "relevantRoles": 4
     },
     {
@@ -2965,7 +2965,7 @@
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 120,
+      "jobsSeen": 40,
       "relevantRoles": 0
     },
     {
@@ -3141,7 +3141,7 @@
         "IQVIA (HEOR)"
       ],
       "category": "Health Economics & HEOR",
-      "status": "matching-role-found",
+      "status": "could-not-fully-verify",
       "careerPages": [
         "https://jobs.iqvia.com/en",
         "https://iqvia.wd1.myworkdayjobs.com/IQVIA/"
@@ -3268,7 +3268,7 @@
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 200,
+      "jobsSeen": 0,
       "relevantRoles": 0
     },
     {

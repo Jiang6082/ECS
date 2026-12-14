@@ -1,35 +1,36 @@
 # ECS Latest Econ Consulting Scan
 
-Last updated: 2026-12-13T05:09:03.093Z
+Last updated: 2026-12-14T04:19:15.585Z
 
 ## Summary
 
 - Firms searched: 232
 - Career pages checked: 234
-- Current internship roles: 80
+- Current internship roles: 75
 - Entry-level analyst roles: 26 ([list](econ_entry_level_roles.md))
-- New stable job URLs since previous scan: 0
+- New stable job URLs since previous scan: 3
 - No longer present since previous scan: 0
-- Firms with matching roles: 22
+- Firms with matching roles: 20
 - Confirmed no open postings: 8
-- Openings but no matching role: 28
-- Could not fully verify: 174
+- Openings but no matching role: 26
+- Could not fully verify: 178
 
 ## Internships By Practice Area
 
-- Litigation, Antitrust & Damages: 61
+- Litigation, Antitrust & Damages: 54
+- Competition & Regulatory (Europe): 6
 - Policy & Research Economics: 5
 - Energy & Environmental Economics: 4
 - Transfer Pricing & Valuation: 3
-- Competition & Regulatory (Europe): 3
-- Health Economics & HEOR: 2
 - Macro & Economic Research: 2
+- Health Economics & HEOR: 1
 
 ## New Roles Since Previous Scan
 
-### North America (0)
+### North America (2)
 
-_None._
+- **Ankura** - [University Intern, Disputes & Economics - Financial Services Disputes](https://ankura.wd5.myworkdayjobs.com/Ankura/job/New-York-NY/University-Intern--Disputes---Economics---Financial-Services-Disputes_R104995) - New York, NY
+- **Ankura** - [University Intern, Disputes & Economics - Financial Services Disputes](https://ankura.wd5.myworkdayjobs.com/Ankura/job/Washington-DC/University-Intern--Disputes---Economics---Financial-Services-Disputes_R104993) - Washington D.C.
 
 ### Europe (0)
 
@@ -59,9 +60,9 @@ _None._
 
 _None._
 
-### Remote / Unspecified (0)
+### Remote / Unspecified (1)
 
-_None._
+- **Berkeley Research Group** - [Summer Economist- 2027](https://thinkbrg.wd5.myworkdayjobs.com/BRG_External_Career_Site/job/Washington-DC/Economist-Intern--2027_JR101164) - 2 Locations
 
 ## No Longer Present
 
