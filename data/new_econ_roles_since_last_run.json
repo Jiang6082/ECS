@@ -1,40 +1,9 @@
 {
-  "generatedAt": "2026-12-14T04:20:29.016Z",
-  "previousScanAt": "2026-12-13T05:09:03.093Z",
-  "currentScanAt": "2026-12-14T04:19:15.585Z",
-  "previousRows": 80,
-  "currentRows": 75,
-  "added": [
-    {
-      "Company": "Ankura",
-      "Category": "Litigation, Antitrust & Damages",
-      "Title": "University Intern, Disputes & Economics - Financial Services Disputes",
-      "Location": "New York, NY",
-      "Region": "North America",
-      "URL": "https://ankura.wd5.myworkdayjobs.com/Ankura/job/New-York-NY/University-Intern--Disputes---Economics---Financial-Services-Disputes_R104995",
-      "Source": "Official ATS Workday:ankura/Ankura",
-      "Status": "Confirmed official posting"
-    },
-    {
-      "Company": "Ankura",
-      "Category": "Litigation, Antitrust & Damages",
-      "Title": "University Intern, Disputes & Economics - Financial Services Disputes",
-      "Location": "Washington D.C.",
-      "Region": "North America",
-      "URL": "https://ankura.wd5.myworkdayjobs.com/Ankura/job/Washington-DC/University-Intern--Disputes---Economics---Financial-Services-Disputes_R104993",
-      "Source": "Official ATS Workday:ankura/Ankura",
-      "Status": "Confirmed official posting"
-    },
-    {
-      "Company": "Berkeley Research Group",
-      "Category": "Litigation, Antitrust & Damages",
-      "Title": "Summer Economist- 2027",
-      "Location": "2 Locations",
-      "Region": "Remote / Unspecified",
-      "URL": "https://thinkbrg.wd5.myworkdayjobs.com/BRG_External_Career_Site/job/Washington-DC/Economist-Intern--2027_JR101164",
-      "Source": "Official ATS Workday:thinkbrg/BRG_External_Career_Site",
-      "Status": "Confirmed official posting"
-    }
-  ],
+  "generatedAt": "2026-12-15T10:44:31.517Z",
+  "previousScanAt": "2026-12-14T04:19:15.585Z",
+  "currentScanAt": "2026-12-15T10:43:20.188Z",
+  "previousRows": 75,
+  "currentRows": 58,
+  "added": [],
   "removed": []
 }

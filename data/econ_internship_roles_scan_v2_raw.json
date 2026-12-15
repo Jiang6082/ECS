@@ -1,5 +1,5 @@
 {
-  "searchedAt": "2026-12-14T04:19:15.585Z",
+  "searchedAt": "2026-12-15T10:43:20.188Z",
   "companies": [
     "Analysis Group",
     "Cornerstone Research",
@@ -235,7 +235,7 @@
     "S&P Global (Economics)"
   ],
   "careerPageDb": {
-    "generatedAt": "2026-12-14T04:19:15.586Z",
+    "generatedAt": "2026-12-15T10:43:20.189Z",
     "companies": {
       "Analysis Group": {
         "careerPages": [
@@ -2547,18 +2547,9 @@
         ]
       },
       "unsupportedAts": [],
-      "boards": [
-        {
-          "source": "iCIMS:datasciencecareers-analysisgroup",
-          "jobsSeen": 8
-        },
-        {
-          "source": "iCIMS:professionalcareers-analysisgroup",
-          "jobsSeen": 8
-        }
-      ],
-      "jobsSeen": 16,
-      "relevantRoles": 2
+      "boards": [],
+      "jobsSeen": 0,
+      "relevantRoles": 0
     },
     {
       "company": "Cornerstone Research",
@@ -2582,54 +2573,9 @@
         ]
       },
       "unsupportedAts": [],
-      "boards": [
-        {
-          "source": "iCIMS:ug-chire",
-          "jobsSeen": 0
-        },
-        {
-          "source": "iCIMS:uguk-chire",
-          "jobsSeen": 1
-        },
-        {
-          "source": "iCIMS:ugbe-chire",
-          "jobsSeen": 1
-        },
-        {
-          "source": "iCIMS:grad-chire",
-          "jobsSeen": 4
-        },
-        {
-          "source": "iCIMS:graduk-chire",
-          "jobsSeen": 3
-        },
-        {
-          "source": "iCIMS:gradbe-chire",
-          "jobsSeen": 3
-        },
-        {
-          "source": "iCIMS:corpadmin-chire",
-          "jobsSeen": 0
-        },
-        {
-          "source": "iCIMS:corpadminuk-chire",
-          "jobsSeen": 0
-        },
-        {
-          "source": "iCIMS:exp-chire",
-          "jobsSeen": 1
-        },
-        {
-          "source": "iCIMS:expuk-chire",
-          "jobsSeen": 1
-        },
-        {
-          "source": "iCIMS:expbe-chire",
-          "jobsSeen": 1
-        }
-      ],
-      "jobsSeen": 15,
-      "relevantRoles": 2
+      "boards": [],
+      "jobsSeen": 0,
+      "relevantRoles": 0
     },
     {
       "company": "Compass Lexecon",
@@ -2767,8 +2713,8 @@
       "company": "Econ One",
       "pageUrl": "https://econone.com/careers/",
       "resolvedUrl": "https://econone.com/careers/",
-      "pageOk": true,
-      "pageStatus": 200,
+      "pageOk": false,
+      "pageStatus": 403,
       "atsTokens": {},
       "unsupportedAts": [],
       "boards": [],
@@ -2925,10 +2871,10 @@
       "boards": [
         {
           "source": "Workday:stout/Stout-Experienced-Careers",
-          "jobsSeen": 37
+          "jobsSeen": 38
         }
       ],
-      "jobsSeen": 37,
+      "jobsSeen": 38,
       "relevantRoles": 0
     },
     {
@@ -2954,13 +2900,8 @@
         ]
       },
       "unsupportedAts": [],
-      "boards": [
-        {
-          "source": "Workday:stout/Stout-Experienced-Careers",
-          "jobsSeen": 37
-        }
-      ],
-      "jobsSeen": 37,
+      "boards": [],
+      "jobsSeen": 0,
       "relevantRoles": 0
     },
     {
@@ -3007,8 +2948,13 @@
       "unsupportedAts": [
         "taleo"
       ],
-      "boards": [],
-      "jobsSeen": 0,
+      "boards": [
+        {
+          "source": "Workday:hl/Corporate",
+          "jobsSeen": 18
+        }
+      ],
+      "jobsSeen": 18,
       "relevantRoles": 0
     },
     {
@@ -3289,7 +3235,7 @@
     {
       "company": "BLDS",
       "pageUrl": "https://www.bldsrestaurant.net/menu/",
-      "resolvedUrl": "https://www.bldsrestaurant.net/menu/",
+      "resolvedUrl": "https://www.bldsrestaurant.net/cgi-sys/suspendedpage.cgi",
       "pageOk": true,
       "pageStatus": 200,
       "atsTokens": {},
@@ -3385,10 +3331,10 @@
       "boards": [
         {
           "source": "SmartRecruiters:JSHeldLLC",
-          "jobsSeen": 107
+          "jobsSeen": 108
         }
       ],
-      "jobsSeen": 107,
+      "jobsSeen": 108,
       "relevantRoles": 0
     },
     {
@@ -3455,8 +3401,8 @@
       "company": "ARPC",
       "pageUrl": "https://www.arpc.afrc.af.mil/Services/Assignments/",
       "resolvedUrl": "https://www.arpc.afrc.af.mil/Services/Assignments/",
-      "pageOk": true,
-      "pageStatus": 200,
+      "pageOk": false,
+      "pageStatus": 403,
       "atsTokens": {},
       "unsupportedAts": [],
       "boards": [],
@@ -3467,8 +3413,8 @@
       "company": "Bates Group",
       "pageUrl": "https://my.batestech.edu/",
       "resolvedUrl": "https://my.batestech.edu/",
-      "pageOk": false,
-      "pageStatus": 0,
+      "pageOk": true,
+      "pageStatus": 202,
       "atsTokens": {},
       "unsupportedAts": [],
       "boards": [],
@@ -3479,8 +3425,8 @@
       "company": "Alvarez & Marsal (Disputes & Investigations)",
       "pageUrl": "https://alvarezguitars.com/",
       "resolvedUrl": "https://alvarezguitars.com/",
-      "pageOk": false,
-      "pageStatus": 0,
+      "pageOk": true,
+      "pageStatus": 202,
       "atsTokens": {},
       "unsupportedAts": [],
       "boards": [],
@@ -3636,8 +3582,8 @@
       "company": "London Economics",
       "pageUrl": "https://londoneconomics.co.uk/recruitment/",
       "resolvedUrl": "https://londoneconomics.co.uk/recruitment/",
-      "pageOk": true,
-      "pageStatus": 200,
+      "pageOk": false,
+      "pageStatus": 403,
       "atsTokens": {},
       "unsupportedAts": [],
       "boards": [],
@@ -3671,10 +3617,10 @@
       "boards": [
         {
           "source": "Pinpoint:auroraer.pinpointhq.com",
-          "jobsSeen": 77
+          "jobsSeen": 78
         }
       ],
-      "jobsSeen": 77,
+      "jobsSeen": 78,
       "relevantRoles": 6
     },
     {
@@ -3709,8 +3655,8 @@
       "company": "DIW Econ",
       "pageUrl": "https://diw-econ.de/en/career/",
       "resolvedUrl": "https://diw-econ.de/en/career/",
-      "pageOk": true,
-      "pageStatus": 200,
+      "pageOk": false,
+      "pageStatus": 403,
       "atsTokens": {},
       "unsupportedAts": [],
       "boards": [],
@@ -3859,8 +3805,8 @@
       "company": "Cebr",
       "pageUrl": "https://cebr.com/join-the-team/",
       "resolvedUrl": "https://cebr.com/join-the-team/",
-      "pageOk": true,
-      "pageStatus": 200,
+      "pageOk": false,
+      "pageStatus": 403,
       "atsTokens": {},
       "unsupportedAts": [],
       "boards": [],
@@ -3895,8 +3841,8 @@
       "company": "Volterra Partners",
       "pageUrl": "https://volterrakirkland.com/",
       "resolvedUrl": "https://volterrakirkland.com/",
-      "pageOk": false,
-      "pageStatus": 502,
+      "pageOk": true,
+      "pageStatus": 202,
       "atsTokens": {},
       "unsupportedAts": [],
       "boards": [],
@@ -3992,7 +3938,7 @@
       "boards": [
         {
           "source": "SmartRecruiters:AnalysysMason1",
-          "jobsSeen": 43
+          "jobsSeen": 45
         },
         {
           "source": "SmartRecruiters:cdn-cgi",
@@ -4003,7 +3949,7 @@
           "jobsSeen": 0
         }
       ],
-      "jobsSeen": 43,
+      "jobsSeen": 45,
       "relevantRoles": 0
     },
     {
@@ -4052,10 +3998,10 @@
       "boards": [
         {
           "source": "Greenhouse:baringa",
-          "jobsSeen": 96
+          "jobsSeen": 95
         }
       ],
-      "jobsSeen": 96,
+      "jobsSeen": 95,
       "relevantRoles": 0
     },
     {
@@ -4267,8 +4213,8 @@
       "company": "REF-E",
       "pageUrl": "https://asktheref.org/",
       "resolvedUrl": "https://asktheref.org/",
-      "pageOk": false,
-      "pageStatus": 0,
+      "pageOk": true,
+      "pageStatus": 202,
       "atsTokens": {},
       "unsupportedAts": [],
       "boards": [],
@@ -4279,8 +4225,8 @@
       "company": "DKM Economic Consultants",
       "pageUrl": "https://www.dkmedigroup.com/",
       "resolvedUrl": "https://www.dkmedigroup.com/",
-      "pageOk": true,
-      "pageStatus": 200,
+      "pageOk": false,
+      "pageStatus": 403,
       "atsTokens": {},
       "unsupportedAts": [],
       "boards": [],
@@ -4291,8 +4237,8 @@
       "company": "Steer",
       "pageUrl": "https://steer.education/",
       "resolvedUrl": "https://steer.education/",
-      "pageOk": true,
-      "pageStatus": 200,
+      "pageOk": false,
+      "pageStatus": 403,
       "atsTokens": {},
       "unsupportedAts": [],
       "boards": [],
@@ -4473,8 +4419,8 @@
       "company": "Incenta Economic Consulting",
       "pageUrl": "https://incentaplus.com/",
       "resolvedUrl": "https://incentaplus.com/",
-      "pageOk": true,
-      "pageStatus": 200,
+      "pageOk": false,
+      "pageStatus": 403,
       "atsTokens": {},
       "unsupportedAts": [],
       "boards": [],
@@ -4602,16 +4548,7 @@
       "unsupportedAts": [
         "adp"
       ],
-      "boards": [
-        {
-          "source": "iCIMS:globalcareers-rtiinc",
-          "jobsSeen": 0
-        },
-        {
-          "source": "iCIMS:uscareers-rtiinc",
-          "jobsSeen": 0
-        }
-      ],
+      "boards": [],
       "jobsSeen": 0,
       "relevantRoles": 0
     },
@@ -4750,8 +4687,8 @@
       "company": "The Cadmus Group",
       "pageUrl": "https://careers-cadmusgroup.icims.com/jobs/intro",
       "resolvedUrl": "https://careers-cadmusgroup.icims.com/jobs/intro",
-      "pageOk": true,
-      "pageStatus": 200,
+      "pageOk": false,
+      "pageStatus": 406,
       "atsTokens": {
         "icims": [
           "careers-cadmusgroup"
@@ -4860,8 +4797,8 @@
       "company": "Keyser Marston Associates",
       "pageUrl": "https://www.keysermarston.com/careers/",
       "resolvedUrl": "https://www.keysermarston.com/careers/",
-      "pageOk": true,
-      "pageStatus": 200,
+      "pageOk": false,
+      "pageStatus": 403,
       "atsTokens": {},
       "unsupportedAts": [],
       "boards": [],
@@ -4946,12 +4883,10 @@
       "company": "ECONorthwest",
       "pageUrl": "https://econw.com/careers/",
       "resolvedUrl": "https://econw.com/careers/",
-      "pageOk": true,
-      "pageStatus": 200,
+      "pageOk": false,
+      "pageStatus": 403,
       "atsTokens": {},
-      "unsupportedAts": [
-        "rippling"
-      ],
+      "unsupportedAts": [],
       "boards": [],
       "jobsSeen": 0,
       "relevantRoles": 0
@@ -5072,12 +5007,10 @@
       "company": "ScottMadden",
       "pageUrl": "https://www.scottmadden.com/careers/",
       "resolvedUrl": "https://www.scottmadden.com/careers/",
-      "pageOk": true,
-      "pageStatus": 200,
+      "pageOk": false,
+      "pageStatus": 403,
       "atsTokens": {},
-      "unsupportedAts": [
-        "ultipro"
-      ],
+      "unsupportedAts": [],
       "boards": [],
       "jobsSeen": 0,
       "relevantRoles": 0
@@ -5285,12 +5218,10 @@
       "company": "KPMG (Economic & Valuation Services)",
       "pageUrl": "https://www.kpmguscareers.com/early-career/",
       "resolvedUrl": "https://www.kpmguscareers.com/early-career/",
-      "pageOk": true,
-      "pageStatus": 200,
+      "pageOk": false,
+      "pageStatus": 403,
       "atsTokens": {},
-      "unsupportedAts": [
-        "avature"
-      ],
+      "unsupportedAts": [],
       "boards": [],
       "jobsSeen": 0,
       "relevantRoles": 0
@@ -5341,34 +5272,22 @@
       "boards": [
         {
           "source": "Oracle:ebqb/BDOExperiencedCareers",
-          "jobsSeen": 642
+          "jobsSeen": 651
         }
       ],
-      "jobsSeen": 642,
+      "jobsSeen": 651,
       "relevantRoles": 4
     },
     {
       "company": "RSM (Transfer Pricing)",
       "pageUrl": "https://jobs.rsmus.com/",
       "resolvedUrl": "https://jobs.rsmus.com/",
-      "pageOk": true,
-      "pageStatus": 200,
-      "atsTokens": {
-        "workday": [
-          {
-            "host": "rsm.wd1.myworkdayjobs.com",
-            "site": "RSMCareers"
-          }
-        ]
-      },
+      "pageOk": false,
+      "pageStatus": 403,
+      "atsTokens": {},
       "unsupportedAts": [],
-      "boards": [
-        {
-          "source": "Workday:rsm/RSMCareers",
-          "jobsSeen": 40
-        }
-      ],
-      "jobsSeen": 40,
+      "boards": [],
+      "jobsSeen": 0,
       "relevantRoles": 0
     },
     {
@@ -5448,16 +5367,7 @@
         ]
       },
       "unsupportedAts": [],
-      "boards": [
-        {
-          "source": "iCIMS:careersexp-andersentax",
-          "jobsSeen": 0
-        },
-        {
-          "source": "iCIMS:careerscampus-andersentax",
-          "jobsSeen": 0
-        }
-      ],
+      "boards": [],
       "jobsSeen": 0,
       "relevantRoles": 0
     },
@@ -5525,12 +5435,10 @@
       "company": "KPMG Singapore Economics & Regulation",
       "pageUrl": "https://www.kpmguscareers.com/early-career/",
       "resolvedUrl": "https://www.kpmguscareers.com/early-career/",
-      "pageOk": true,
-      "pageStatus": 200,
+      "pageOk": false,
+      "pageStatus": 403,
       "atsTokens": {},
-      "unsupportedAts": [
-        "avature"
-      ],
+      "unsupportedAts": [],
       "boards": [],
       "jobsSeen": 0,
       "relevantRoles": 0
@@ -5539,8 +5447,8 @@
       "company": "KPMG Singapore Economics & Regulation",
       "pageUrl": "https://www.kpmguscareers.com/job-search/",
       "resolvedUrl": "https://www.kpmguscareers.com/job-search/",
-      "pageOk": true,
-      "pageStatus": 200,
+      "pageOk": false,
+      "pageStatus": 403,
       "atsTokens": {},
       "unsupportedAts": [],
       "boards": [],
@@ -5664,13 +5572,8 @@
         ]
       },
       "unsupportedAts": [],
-      "boards": [
-        {
-          "source": "iCIMS:careers-healthmanagement",
-          "jobsSeen": 6
-        }
-      ],
-      "jobsSeen": 6,
+      "boards": [],
+      "jobsSeen": 0,
       "relevantRoles": 0
     },
     {
@@ -5699,21 +5602,8 @@
         ]
       },
       "unsupportedAts": [],
-      "boards": [
-        {
-          "source": "iCIMS:uscareers-lumanity",
-          "jobsSeen": 29
-        },
-        {
-          "source": "iCIMS:emeacareers-lumanity",
-          "jobsSeen": 26
-        },
-        {
-          "source": "iCIMS:earlycareer-lumanity",
-          "jobsSeen": 0
-        }
-      ],
-      "jobsSeen": 55,
+      "boards": [],
+      "jobsSeen": 0,
       "relevantRoles": 0
     },
     {
@@ -5731,8 +5621,13 @@
         ]
       },
       "unsupportedAts": [],
-      "boards": [],
-      "jobsSeen": 0,
+      "boards": [
+        {
+          "source": "Workday:myhrabc/Global",
+          "jobsSeen": 20
+        }
+      ],
+      "jobsSeen": 20,
       "relevantRoles": 0
     },
     {
@@ -5825,21 +5720,8 @@
       "unsupportedAts": [
         "adp"
       ],
-      "boards": [
-        {
-          "source": "iCIMS:globalcareers-rtiinc",
-          "jobsSeen": 0
-        },
-        {
-          "source": "iCIMS:uscareers-rtiinc",
-          "jobsSeen": 0
-        },
-        {
-          "source": "iCIMS:rtihs-rtiinc",
-          "jobsSeen": 9
-        }
-      ],
-      "jobsSeen": 9,
+      "boards": [],
+      "jobsSeen": 0,
       "relevantRoles": 0
     },
     {
@@ -5902,13 +5784,8 @@
         ]
       },
       "unsupportedAts": [],
-      "boards": [
-        {
-          "source": "iCIMS:careers-wakely",
-          "jobsSeen": 14
-        }
-      ],
-      "jobsSeen": 14,
+      "boards": [],
+      "jobsSeen": 0,
       "relevantRoles": 0
     },
     {
@@ -6253,175 +6130,6 @@
   ],
   "rows": [
     {
-      "Company": "Analysis Group",
-      "Category": "Litigation, Antitrust & Damages",
-      "Track": "Internship",
-      "Title": "Analyst Intern - Generalist - Brussels (2027 Start Date)",
-      "Location": "Brussels, BE",
-      "URL": "https://analystcareers-analysisgroup.icims.com/jobs/3045/job",
-      "Source": "Official ATS iCIMS:analystcareers-analysisgroup",
-      "PostedAt": "",
-      "Notes": "timing: 2027",
-      "Status": "Confirmed official posting",
-      "Region": "Europe"
-    },
-    {
-      "Company": "Analysis Group",
-      "Category": "Litigation, Antitrust & Damages",
-      "Track": "Internship",
-      "Title": "Analyst Intern - Generalist / Stage - Analyste - Généraliste - Paris (2027 Start Date)",
-      "Location": "Paris, FR",
-      "URL": "https://analystcareers-analysisgroup.icims.com/jobs/3068/job",
-      "Source": "Official ATS iCIMS:analystcareers-analysisgroup",
-      "PostedAt": "",
-      "Notes": "timing: 2027",
-      "Status": "Confirmed official posting",
-      "Region": "Europe"
-    },
-    {
-      "Company": "Analysis Group",
-      "Category": "Litigation, Antitrust & Damages",
-      "Track": "Internship",
-      "Title": "Analyst Intern - Health Care (HEOR, Epidemiology & Market Access) - Beijing (2027 Start Date)",
-      "Location": "Beijing, CN",
-      "URL": "https://analystcareers-analysisgroup.icims.com/jobs/3008/job",
-      "Source": "Official ATS iCIMS:analystcareers-analysisgroup",
-      "PostedAt": "",
-      "Notes": "timing: 2027",
-      "Status": "Confirmed official posting",
-      "Region": "Asia"
-    },
-    {
-      "Company": "Analysis Group",
-      "Category": "Litigation, Antitrust & Damages",
-      "Track": "Internship",
-      "Title": "Analyst Intern - Health Care (HEOR, Epidemiology & Market Access) - London (2027 Start Date)",
-      "Location": "London, UK",
-      "URL": "https://analystcareers-analysisgroup.icims.com/jobs/3079/job",
-      "Source": "Official ATS iCIMS:analystcareers-analysisgroup",
-      "PostedAt": "",
-      "Notes": "timing: 2027",
-      "Status": "Confirmed official posting",
-      "Region": "Europe"
-    },
-    {
-      "Company": "Analysis Group",
-      "Category": "Litigation, Antitrust & Damages",
-      "Track": "Internship",
-      "Title": "Analyst Intern - Health Care (HEOR, Epidemiology & Market Access) / Stage - Analyste - Économie de la santé et épidémiologie - Paris (2027 Start Date)",
-      "Location": "Paris, FR",
-      "URL": "https://analystcareers-analysisgroup.icims.com/jobs/3014/job",
-      "Source": "Official ATS iCIMS:analystcareers-analysisgroup",
-      "PostedAt": "",
-      "Notes": "timing: 2027",
-      "Status": "Confirmed official posting",
-      "Region": "Europe"
-    },
-    {
-      "Company": "Analysis Group",
-      "Category": "Litigation, Antitrust & Damages",
-      "Track": "Internship",
-      "Title": "Associate Intern - Health Care (HEOR, Epidemiology & Market Access) - London (2027 Start Date)",
-      "Location": "London, UK",
-      "URL": "https://associatecareers-analysisgroup.icims.com/jobs/3029/job",
-      "Source": "Official ATS iCIMS:associatecareers-analysisgroup",
-      "PostedAt": "",
-      "Notes": "timing: 2027",
-      "Status": "Confirmed official posting",
-      "Region": "Europe"
-    },
-    {
-      "Company": "Analysis Group",
-      "Category": "Litigation, Antitrust & Damages",
-      "Track": "Internship",
-      "Title": "Associate Intern - Health Care (HEOR, Epidemiology & Market Access) - Montreal / Toronto (2027 Start Date) | Stage - Responsable de projets - Économie de la santé, biostatistique, et épidémiologie - Montréal / Toronto (Date de début 2027)",
-      "Location": "Montreal / Toronto",
-      "URL": "https://associatecareers-analysisgroup.icims.com/jobs/3066/job",
-      "Source": "Official ATS iCIMS:associatecareers-analysisgroup",
-      "PostedAt": "",
-      "Notes": "timing: 2027",
-      "Status": "Confirmed official posting",
-      "Region": "North America"
-    },
-    {
-      "Company": "Analysis Group",
-      "Category": "Litigation, Antitrust & Damages",
-      "Track": "Internship",
-      "Title": "Data Science Intern (Master's) - Boston (2027 Start Date)",
-      "Location": "US-MA-Boston",
-      "URL": "https://datasciencecareers-analysisgroup.icims.com/jobs/3287/job",
-      "Source": "Career page iCIMS:datasciencecareers-analysisgroup",
-      "Status": "Confirmed official posting",
-      "PostedAt": "",
-      "Notes": "career_page=https://www.analysisgroup.com/careers/ | timing: 2027",
-      "Region": "North America"
-    },
-    {
-      "Company": "Analysis Group",
-      "Category": "Litigation, Antitrust & Damages",
-      "Track": "Internship",
-      "Title": "Data Science Intern (Master's) - Montreal (2027 Start Date) | Stage - Scientifique des données (diplôme de maîtrise) - Montréal (Date de début 2027)",
-      "Location": "CA-QC-Montreal",
-      "URL": "https://datasciencecareers-analysisgroup.icims.com/jobs/3288/job",
-      "Source": "Career page iCIMS:datasciencecareers-analysisgroup",
-      "Status": "Confirmed official posting",
-      "PostedAt": "",
-      "Notes": "career_page=https://www.analysisgroup.com/careers/ | timing: 2027",
-      "Region": "North America"
-    },
-    {
-      "Company": "Analysis Group",
-      "Category": "Litigation, Antitrust & Damages",
-      "Track": "Internship",
-      "Title": "Research Professional Intern-Health Care (HEOR, Epidemiology & Market Access) -Montreal/Toronto (2027 Start Date) | Stage - Professionnel de recherche-Économie de la santé, biostatistique, et épidémiologie - Montréal/Toronto (Date de début 2027)",
-      "Location": "Montreal, QC, CA | Toronto, ON, CA",
-      "URL": "https://analystcareers-analysisgroup.icims.com/jobs/3065/job",
-      "Source": "Official ATS iCIMS:analystcareers-analysisgroup",
-      "PostedAt": "",
-      "Notes": "timing: 2027",
-      "Status": "Confirmed official posting",
-      "Region": "North America"
-    },
-    {
-      "Company": "Analysis Group",
-      "Category": "Litigation, Antitrust & Damages",
-      "Track": "Internship",
-      "Title": "Summer Analyst Intern - Accounting (2027 Start Date)",
-      "Location": "Boston, MA, US | Chicago, IL, US | Denver, CO, US | Los Angeles, CA, US",
-      "URL": "https://analystcareers-analysisgroup.icims.com/jobs/3021/job",
-      "Source": "Official ATS iCIMS:analystcareers-analysisgroup",
-      "PostedAt": "",
-      "Notes": "timing: 2027",
-      "Status": "Confirmed official posting",
-      "Region": "North America"
-    },
-    {
-      "Company": "Analysis Group",
-      "Category": "Litigation, Antitrust & Damages",
-      "Track": "Internship",
-      "Title": "Summer Analyst Intern - Health Care (HEOR, Epidemiology & Market Access) (2027 Start Date)",
-      "Location": "Boston, MA, US | Los Angeles, CA, US | New York, NY, US",
-      "URL": "https://analystcareers-analysisgroup.icims.com/jobs/3064/job",
-      "Source": "Official ATS iCIMS:analystcareers-analysisgroup",
-      "PostedAt": "",
-      "Notes": "timing: 2027",
-      "Status": "Confirmed official posting",
-      "Region": "North America"
-    },
-    {
-      "Company": "Analysis Group",
-      "Category": "Litigation, Antitrust & Damages",
-      "Track": "Internship",
-      "Title": "Summer Associate Intern - Health Care (HEOR, Epidemiology & Market Access) (2027 Start Date)",
-      "Location": "Boston, MA, US | Los Angeles, CA, US | New York, NY, US",
-      "URL": "https://associatecareers-analysisgroup.icims.com/jobs/3067/job",
-      "Source": "Official ATS iCIMS:associatecareers-analysisgroup",
-      "PostedAt": "",
-      "Notes": "timing: 2027",
-      "Status": "Confirmed official posting",
-      "Region": "North America"
-    },
-    {
       "Company": "Ankura",
       "Category": "Litigation, Antitrust & Damages",
       "Track": "Internship",
@@ -6524,19 +6232,6 @@
       "Notes": "timing: Summer 2027",
       "Status": "Confirmed official posting",
       "Region": "North America"
-    },
-    {
-      "Company": "Berkeley Research Group",
-      "Category": "Litigation, Antitrust & Damages",
-      "Track": "Internship",
-      "Title": "Summer Economist- 2027",
-      "Location": "2 Locations",
-      "URL": "https://thinkbrg.wd5.myworkdayjobs.com/BRG_External_Career_Site/job/Washington-DC/Economist-Intern--2027_JR101164",
-      "Source": "Official ATS Workday:thinkbrg/BRG_External_Career_Site",
-      "PostedAt": "Posted 30+ Days Ago",
-      "Notes": "timing: 2027",
-      "Status": "Confirmed official posting",
-      "Region": "Remote / Unspecified"
     },
     {
       "Company": "Charles River Associates",
@@ -6689,7 +6384,7 @@
       "Location": "Madrid, Spain",
       "URL": "https://fticonsulting.wd108.myworkdayjobs.com/CompassLexeconCareers/job/Madrid-Spain/Intern---Competition-Practice---Madrid_JR261344",
       "Source": "Official ATS Workday:fticonsulting/CompassLexeconCareers",
-      "PostedAt": "Posted 6 Days Ago",
+      "PostedAt": "Posted 8 Days Ago",
       "Notes": "timing not stated in title",
       "Status": "Confirmed official posting",
       "Region": "Europe"
@@ -6773,19 +6468,6 @@
       "Region": "Europe"
     },
     {
-      "Company": "Cornerstone Research",
-      "Category": "Litigation, Antitrust & Damages",
-      "Track": "Internship",
-      "Title": "Summer Analyst, London",
-      "Location": "UK-London",
-      "URL": "https://uguk-chire.icims.com/jobs/4088/job",
-      "Source": "Career page iCIMS:uguk-chire",
-      "Status": "Confirmed official posting",
-      "PostedAt": "",
-      "Notes": "career_page=https://www.cornerstone.com/careers/analyst/ | timing: Summer",
-      "Region": "Europe"
-    },
-    {
       "Company": "E.CA Economics",
       "Category": "Competition & Regulatory (Europe)",
       "Track": "Internship",
@@ -6812,45 +6494,6 @@
       "Region": "North America"
     },
     {
-      "Company": "Frontier Economics",
-      "Category": "Competition & Regulatory (Europe)",
-      "Track": "Internship",
-      "Title": "2027 Economic Analyst Internship (Long-term) - Paris",
-      "Location": "Paris",
-      "URL": "https://frontiereconomics.wd3.myworkdayjobs.com/Frontier_Economics_Careers/job/Paris/XMLNAME-2027-Economic-Analyst-Internship--Long-term----Paris_JR10257",
-      "Source": "Official ATS Workday:frontiereconomics/Frontier_Economics_Careers",
-      "PostedAt": "Posted 13 Days Ago",
-      "Notes": "timing: 2027",
-      "Status": "Confirmed official posting",
-      "Region": "Europe"
-    },
-    {
-      "Company": "Frontier Economics",
-      "Category": "Competition & Regulatory (Europe)",
-      "Track": "Internship",
-      "Title": "2027 Economic Internship (Short-term) - Berlin",
-      "Location": "Berlin",
-      "URL": "https://frontiereconomics.wd3.myworkdayjobs.com/Frontier_Economics_Careers/job/Berlin/XMLNAME-2027-Economic-Internship--Short-term----Berlin_JR10259",
-      "Source": "Official ATS Workday:frontiereconomics/Frontier_Economics_Careers",
-      "PostedAt": "Posted 13 Days Ago",
-      "Notes": "timing: 2027",
-      "Status": "Confirmed official posting",
-      "Region": "Europe"
-    },
-    {
-      "Company": "Frontier Economics",
-      "Category": "Competition & Regulatory (Europe)",
-      "Track": "Internship",
-      "Title": "2027 Economic Internship (Short-term) - Cologne",
-      "Location": "Cologne",
-      "URL": "https://frontiereconomics.wd3.myworkdayjobs.com/Frontier_Economics_Careers/job/Cologne/XMLNAME-2027-Economic-Internship--Short-term----Cologne_JR10249",
-      "Source": "Official ATS Workday:frontiereconomics/Frontier_Economics_Careers",
-      "PostedAt": "Posted 13 Days Ago",
-      "Notes": "timing: 2027",
-      "Status": "Confirmed official posting",
-      "Region": "Europe"
-    },
-    {
       "Company": "FTI Consulting (Economic Consulting)",
       "Category": "Litigation, Antitrust & Damages",
       "Track": "Internship",
@@ -6871,7 +6514,7 @@
       "Location": "Paris, France",
       "URL": "https://fticonsulting.wd108.myworkdayjobs.com/FTIConsultingCareers/job/Paris-France/ET-2027--Intern--Economic---Financial-Consulting_JR261872",
       "Source": "Official ATS Workday:fticonsulting/FTIConsultingCareers",
-      "PostedAt": "Posted 24 Days Ago",
+      "PostedAt": "Posted 26 Days Ago",
       "Notes": "timing: 2027",
       "Status": "Confirmed official posting",
       "Region": "Europe"
@@ -6884,7 +6527,7 @@
       "Location": "Bogota, Colombia",
       "URL": "https://fticonsulting.wd108.myworkdayjobs.com/FTIConsultingCareers/job/Bogota-Colombia/Intern--Economic-Consulting_JR261985",
       "Source": "Official ATS Workday:fticonsulting/FTIConsultingCareers",
-      "PostedAt": "Posted 10 Days Ago",
+      "PostedAt": "Posted 12 Days Ago",
       "Notes": "timing not stated in title",
       "Status": "Confirmed official posting",
       "Region": "South America"
@@ -6897,7 +6540,7 @@
       "Location": "Singapore, Singapore",
       "URL": "https://fticonsulting.wd108.myworkdayjobs.com/FTIConsultingCareers/job/Singapore-Singapore/Intern--Risk---Investigations_JR261777-1",
       "Source": "Official ATS Workday:fticonsulting/FTIConsultingCareers",
-      "PostedAt": "Posted 2 Days Ago",
+      "PostedAt": "Posted 4 Days Ago",
       "Notes": "timing not stated in title",
       "Status": "Confirmed official posting",
       "Region": "Asia"
@@ -7226,61 +6869,22 @@
       "Notes": "timing: Summer 2027",
       "Status": "Confirmed official posting",
       "Region": "North America"
+    },
+    {
+      "Company": "The Brattle Group",
+      "Category": "Litigation, Antitrust & Damages",
+      "Track": "Internship",
+      "Title": "Summer Associate - 2027",
+      "Location": "Washington, District of Columbia, United States",
+      "URL": "https://job-boards.greenhouse.io/thebrattlegroup/jobs/4764485005",
+      "Source": "Official ATS Greenhouse:thebrattlegroup",
+      "PostedAt": "2026-12-14T17:10:43-05:00",
+      "Notes": "timing: 2027",
+      "Status": "Confirmed official posting",
+      "Region": "North America"
     }
   ],
   "entryLevelRows": [
-    {
-      "Company": "Analysis Group",
-      "Category": "Litigation, Antitrust & Damages",
-      "Track": "Entry-level",
-      "Title": "Analyst - Accounting (2027 Start Date)",
-      "Location": "Boston, MA, US | Chicago, IL, US | Denver, CO, US | Los Angeles, CA, US",
-      "URL": "https://analystcareers-analysisgroup.icims.com/jobs/3020/job",
-      "Source": "Official ATS iCIMS:analystcareers-analysisgroup",
-      "PostedAt": "",
-      "Notes": "timing: 2027",
-      "Status": "Confirmed official posting",
-      "Region": "North America"
-    },
-    {
-      "Company": "Analysis Group",
-      "Category": "Litigation, Antitrust & Damages",
-      "Track": "Entry-level",
-      "Title": "Analyst - Health Care (HEOR, Epidemiology & Market Access) - Beijing (2027 Start Date)",
-      "Location": "Beijing, CN",
-      "URL": "https://analystcareers-analysisgroup.icims.com/jobs/2990/job",
-      "Source": "Official ATS iCIMS:analystcareers-analysisgroup",
-      "PostedAt": "",
-      "Notes": "timing: 2027",
-      "Status": "Confirmed official posting",
-      "Region": "Asia"
-    },
-    {
-      "Company": "Analysis Group",
-      "Category": "Litigation, Antitrust & Damages",
-      "Track": "Entry-level",
-      "Title": "Associate - Generalist - Montreal / Toronto (2027 Start Date) | Responsable de projets - Généraliste - Montréal / Toronto (Date de début 2027)",
-      "Location": "Montreal, QC, CA | Toronto, ON, CA",
-      "URL": "https://associatecareers-analysisgroup.icims.com/jobs/3050/job",
-      "Source": "Official ATS iCIMS:associatecareers-analysisgroup",
-      "PostedAt": "",
-      "Notes": "timing: 2027",
-      "Status": "Confirmed official posting",
-      "Region": "North America"
-    },
-    {
-      "Company": "Analysis Group",
-      "Category": "Litigation, Antitrust & Damages",
-      "Track": "Entry-level",
-      "Title": "Associate - Health Care (HEOR, Epidemiology & Market Access) (2027 Start Date)",
-      "Location": "Boston, MA, US | Los Angeles, CA, US",
-      "URL": "https://associatecareers-analysisgroup.icims.com/jobs/2959/job",
-      "Source": "Official ATS iCIMS:associatecareers-analysisgroup",
-      "PostedAt": "",
-      "Notes": "timing: 2027",
-      "Status": "Confirmed official posting",
-      "Region": "North America"
-    },
     {
       "Company": "Ankura",
       "Category": "Litigation, Antitrust & Damages",
@@ -7302,7 +6906,7 @@
       "Location": "Ann Arbor, MI",
       "URL": "https://ankura.wd5.myworkdayjobs.com/Ankura/job/Ann-Arbor-MI/University-Associate--Disputes---Economics---Intellectual-Property--Ann-Arbor---Jan-2027-_R105201",
       "Source": "Official ATS Workday:ankura/Ankura",
-      "PostedAt": "Posted 6 Days Ago",
+      "PostedAt": "Posted 8 Days Ago",
       "Notes": "timing: 2027",
       "Status": "Confirmed official posting",
       "Region": "North America"
@@ -7373,32 +6977,6 @@
       "Region": "North America"
     },
     {
-      "Company": "Berkeley Research Group",
-      "Category": "Litigation, Antitrust & Damages",
-      "Track": "Entry-level",
-      "Title": "Analyst, Data Analytics",
-      "Location": "Washington, DC",
-      "URL": "https://thinkbrg.wd5.myworkdayjobs.com/BRG_External_Career_Site/job/Washington-DC/Analyst--Data-Analytics_JR101209",
-      "Source": "Official ATS Workday:thinkbrg/BRG_External_Career_Site",
-      "PostedAt": "Posted 30+ Days Ago",
-      "Notes": "timing not stated in title",
-      "Status": "Confirmed official posting",
-      "Region": "North America"
-    },
-    {
-      "Company": "Cornerstone Research",
-      "Category": "Litigation, Antitrust & Damages",
-      "Track": "Entry-level",
-      "Title": "Analyst, Brussels",
-      "Location": "BE-Brussels",
-      "URL": "https://ugbe-chire.icims.com/jobs/4082/job",
-      "Source": "Career page iCIMS:ugbe-chire",
-      "Status": "Confirmed official posting",
-      "PostedAt": "",
-      "Notes": "career_page=https://www.cornerstone.com/careers/analyst/ | timing not stated in title",
-      "Region": "Europe"
-    },
-    {
       "Company": "Eastern Research Group",
       "Category": "Policy & Research Economics",
       "Track": "Entry-level",
@@ -7410,19 +6988,6 @@
       "Notes": "timing not stated in title",
       "Status": "Confirmed official posting",
       "Region": "North America"
-    },
-    {
-      "Company": "Frontier Economics",
-      "Category": "Competition & Regulatory (Europe)",
-      "Track": "Entry-level",
-      "Title": "2027 Graduate Economic Analyst - Cologne",
-      "Location": "Cologne",
-      "URL": "https://frontiereconomics.wd3.myworkdayjobs.com/Frontier_Economics_Careers/job/Cologne/XMLNAME-2027-Graduate-Economic-Analyst---Cologne_JR10251",
-      "Source": "Official ATS Workday:frontiereconomics/Frontier_Economics_Careers",
-      "PostedAt": "Posted 13 Days Ago",
-      "Notes": "timing: 2027",
-      "Status": "Confirmed official posting",
-      "Region": "Europe"
     },
     {
       "Company": "HR&A Advisors",
@@ -7581,6 +7146,7 @@
     "Alvarez & Marsal (Disputes & Investigations)",
     "American Institutes for Research",
     "Analysis & Inference",
+    "Analysis Group",
     "Analysys Mason",
     "Andersen (Transfer Pricing)",
     "Appleseed",
@@ -7598,6 +7164,7 @@
     "Bates Group",
     "Bates White",
     "Beacon Economics",
+    "Berkeley Research Group",
     "BiGGAR Economics",
     "Broadstreet HEOR",
     "CE Delft",
@@ -7616,6 +7183,7 @@
     "Coherent Economics",
     "Concentric Energy Advisors",
     "Copenhagen Economics",
+    "Cornerstone Research",
     "Cornwall Insight",
     "Crowe (Transfer Pricing)",
     "Crowninshield Financial Research",
@@ -7659,6 +7227,7 @@
     "Fideres",
     "Finnerty Economic Consulting",
     "First Economics",
+    "Frontier Economics",
     "Frontier Economics Australia",
     "Genesis Research Group",
     "Georgetown Economic Services",
@@ -7783,7 +7352,6 @@
     "Xcenda (Cencora)"
   ],
   "confirmedNoOpenPostings": [
-    "Andersen (Transfer Pricing)",
     "Capital Economics",
     "Chmura Economics & Analytics",
     "Coherent Economics",
@@ -7800,25 +7368,24 @@
     "Avalere Health",
     "Axiom Economics",
     "Baringa",
+    "Cornerstone Research",
     "Eastern Research Group",
     "Econ One",
     "Fathom Consulting",
     "Fideres",
+    "Frontier Economics",
     "Grant Thornton (Transfer Pricing / Economics)",
     "HKA",
-    "Health Management Associates",
     "J.S. Held",
     "Lightcast",
-    "Lumanity",
     "Nous Group",
+    "S&P Global (Economics)",
     "SEO Amsterdam Economics",
     "Stanford Consulting Group",
     "Stout",
     "Synapse Energy Economics",
-    "The Cadmus Group",
     "Trinity Life Sciences",
-    "Urban Institute",
-    "Wakely Consulting Group"
+    "Urban Institute"
   ],
   "couldNotFullyVerify": [
     "ACIL Allen",
@@ -7830,6 +7397,8 @@
     "Alvarez & Marsal (Disputes & Investigations)",
     "American Institutes for Research",
     "Analysis & Inference",
+    "Analysis Group",
+    "Andersen (Transfer Pricing)",
     "Appleseed",
     "Applied Economics Consulting Group",
     "Ashenfelter & Ashmore",
@@ -7842,6 +7411,7 @@
     "Bates Group",
     "Bates White",
     "Beacon Economics",
+    "Berkeley Research Group",
     "BiGGAR Economics",
     "Broadstreet HEOR",
     "CE Delft",
@@ -7902,6 +7472,7 @@
     "Greylock McKinnon Associates",
     "Guidehouse",
     "Health Advances",
+    "Health Management Associates",
     "Hemming Morse",
     "Houlihan Lokey (Dispute Resolution Consulting)",
     "HoustonKemp",
@@ -7929,6 +7500,7 @@
     "LitiNomics",
     "London Economics",
     "London Economics International",
+    "Lumanity",
     "MDRC",
     "Mandala Partners",
     "Market Platform Dynamics",
@@ -7976,7 +7548,6 @@
     "Resources for the Future",
     "Rhodium Group",
     "Ryan (Transfer Pricing)",
-    "S&P Global (Economics)",
     "SGS Economics & Planning",
     "SQW",
     "Sapere Research Group",
@@ -7986,6 +7557,7 @@
     "Swiss Economics",
     "Synergies Economic Consulting",
     "THEMA Consulting Group",
+    "The Cadmus Group",
     "The Centre for International Economics",
     "The Kenrich Group",
     "TischlerBise",
@@ -7995,6 +7567,7 @@
     "Vocational Economics",
     "Volterra Partners",
     "WIK-Consult",
+    "Wakely Consulting Group",
     "Welch Consulting",
     "Westat",
     "Wood Mackenzie",
