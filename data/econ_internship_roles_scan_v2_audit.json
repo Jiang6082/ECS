@@ -1,5 +1,5 @@
 {
-  "searchedAt": "2026-12-15T10:43:20.188Z",
+  "searchedAt": "2026-12-16T06:26:16.098Z",
   "companies": [
     "Analysis Group",
     "Cornerstone Research",
@@ -292,9 +292,18 @@
         ]
       },
       "unsupportedAts": [],
-      "boards": [],
-      "jobsSeen": 0,
-      "relevantRoles": 0
+      "boards": [
+        {
+          "source": "iCIMS:datasciencecareers-analysisgroup",
+          "jobsSeen": 8
+        },
+        {
+          "source": "iCIMS:professionalcareers-analysisgroup",
+          "jobsSeen": 7
+        }
+      ],
+      "jobsSeen": 15,
+      "relevantRoles": 2
     },
     {
       "company": "Cornerstone Research",
@@ -318,9 +327,54 @@
         ]
       },
       "unsupportedAts": [],
-      "boards": [],
-      "jobsSeen": 0,
-      "relevantRoles": 0
+      "boards": [
+        {
+          "source": "iCIMS:ug-chire",
+          "jobsSeen": 0
+        },
+        {
+          "source": "iCIMS:uguk-chire",
+          "jobsSeen": 1
+        },
+        {
+          "source": "iCIMS:ugbe-chire",
+          "jobsSeen": 1
+        },
+        {
+          "source": "iCIMS:grad-chire",
+          "jobsSeen": 4
+        },
+        {
+          "source": "iCIMS:graduk-chire",
+          "jobsSeen": 3
+        },
+        {
+          "source": "iCIMS:gradbe-chire",
+          "jobsSeen": 3
+        },
+        {
+          "source": "iCIMS:corpadmin-chire",
+          "jobsSeen": 0
+        },
+        {
+          "source": "iCIMS:corpadminuk-chire",
+          "jobsSeen": 0
+        },
+        {
+          "source": "iCIMS:exp-chire",
+          "jobsSeen": 1
+        },
+        {
+          "source": "iCIMS:expuk-chire",
+          "jobsSeen": 1
+        },
+        {
+          "source": "iCIMS:expbe-chire",
+          "jobsSeen": 1
+        }
+      ],
+      "jobsSeen": 15,
+      "relevantRoles": 2
     },
     {
       "company": "Compass Lexecon",
@@ -458,8 +512,8 @@
       "company": "Econ One",
       "pageUrl": "https://econone.com/careers/",
       "resolvedUrl": "https://econone.com/careers/",
-      "pageOk": false,
-      "pageStatus": 403,
+      "pageOk": true,
+      "pageStatus": 200,
       "atsTokens": {},
       "unsupportedAts": [],
       "boards": [],
@@ -613,13 +667,8 @@
         ]
       },
       "unsupportedAts": [],
-      "boards": [
-        {
-          "source": "Workday:stout/Stout-Experienced-Careers",
-          "jobsSeen": 38
-        }
-      ],
-      "jobsSeen": 38,
+      "boards": [],
+      "jobsSeen": 0,
       "relevantRoles": 0
     },
     {
@@ -695,11 +744,11 @@
       ],
       "boards": [
         {
-          "source": "Workday:hl/Corporate",
-          "jobsSeen": 18
+          "source": "Workday:hl/Lateral",
+          "jobsSeen": 40
         }
       ],
-      "jobsSeen": 18,
+      "jobsSeen": 40,
       "relevantRoles": 0
     },
     {
@@ -1069,17 +1118,22 @@
       "pageStatus": 200,
       "atsTokens": {
         "smartrecruiters": [
-          "JSHeldLLC"
+          "JSHeldLLC",
+          "external-referrals"
         ]
       },
       "unsupportedAts": [],
       "boards": [
         {
           "source": "SmartRecruiters:JSHeldLLC",
-          "jobsSeen": 108
+          "jobsSeen": 110
+        },
+        {
+          "source": "SmartRecruiters:external-referrals",
+          "jobsSeen": 0
         }
       ],
-      "jobsSeen": 108,
+      "jobsSeen": 110,
       "relevantRoles": 0
     },
     {
@@ -1158,8 +1212,8 @@
       "company": "Bates Group",
       "pageUrl": "https://my.batestech.edu/",
       "resolvedUrl": "https://my.batestech.edu/",
-      "pageOk": true,
-      "pageStatus": 202,
+      "pageOk": false,
+      "pageStatus": 0,
       "atsTokens": {},
       "unsupportedAts": [],
       "boards": [],
@@ -1170,8 +1224,8 @@
       "company": "Alvarez & Marsal (Disputes & Investigations)",
       "pageUrl": "https://alvarezguitars.com/",
       "resolvedUrl": "https://alvarezguitars.com/",
-      "pageOk": true,
-      "pageStatus": 202,
+      "pageOk": false,
+      "pageStatus": 0,
       "atsTokens": {},
       "unsupportedAts": [],
       "boards": [],
@@ -1327,8 +1381,8 @@
       "company": "London Economics",
       "pageUrl": "https://londoneconomics.co.uk/recruitment/",
       "resolvedUrl": "https://londoneconomics.co.uk/recruitment/",
-      "pageOk": false,
-      "pageStatus": 403,
+      "pageOk": true,
+      "pageStatus": 200,
       "atsTokens": {},
       "unsupportedAts": [],
       "boards": [],
@@ -1362,11 +1416,11 @@
       "boards": [
         {
           "source": "Pinpoint:auroraer.pinpointhq.com",
-          "jobsSeen": 78
+          "jobsSeen": 77
         }
       ],
-      "jobsSeen": 78,
-      "relevantRoles": 6
+      "jobsSeen": 77,
+      "relevantRoles": 5
     },
     {
       "company": "Cornwall Insight",
@@ -1400,8 +1454,8 @@
       "company": "DIW Econ",
       "pageUrl": "https://diw-econ.de/en/career/",
       "resolvedUrl": "https://diw-econ.de/en/career/",
-      "pageOk": false,
-      "pageStatus": 403,
+      "pageOk": true,
+      "pageStatus": 200,
       "atsTokens": {},
       "unsupportedAts": [],
       "boards": [],
@@ -1550,8 +1604,8 @@
       "company": "Cebr",
       "pageUrl": "https://cebr.com/join-the-team/",
       "resolvedUrl": "https://cebr.com/join-the-team/",
-      "pageOk": false,
-      "pageStatus": 403,
+      "pageOk": true,
+      "pageStatus": 200,
       "atsTokens": {},
       "unsupportedAts": [],
       "boards": [],
@@ -1586,8 +1640,8 @@
       "company": "Volterra Partners",
       "pageUrl": "https://volterrakirkland.com/",
       "resolvedUrl": "https://volterrakirkland.com/",
-      "pageOk": true,
-      "pageStatus": 202,
+      "pageOk": false,
+      "pageStatus": 502,
       "atsTokens": {},
       "unsupportedAts": [],
       "boards": [],
@@ -1683,7 +1737,7 @@
       "boards": [
         {
           "source": "SmartRecruiters:AnalysysMason1",
-          "jobsSeen": 45
+          "jobsSeen": 46
         },
         {
           "source": "SmartRecruiters:cdn-cgi",
@@ -1694,7 +1748,7 @@
           "jobsSeen": 0
         }
       ],
-      "jobsSeen": 45,
+      "jobsSeen": 46,
       "relevantRoles": 0
     },
     {
@@ -1743,10 +1797,10 @@
       "boards": [
         {
           "source": "Greenhouse:baringa",
-          "jobsSeen": 95
+          "jobsSeen": 96
         }
       ],
-      "jobsSeen": 95,
+      "jobsSeen": 96,
       "relevantRoles": 0
     },
     {
@@ -1958,8 +2012,8 @@
       "company": "REF-E",
       "pageUrl": "https://asktheref.org/",
       "resolvedUrl": "https://asktheref.org/",
-      "pageOk": true,
-      "pageStatus": 202,
+      "pageOk": false,
+      "pageStatus": 0,
       "atsTokens": {},
       "unsupportedAts": [],
       "boards": [],
@@ -1970,8 +2024,8 @@
       "company": "DKM Economic Consultants",
       "pageUrl": "https://www.dkmedigroup.com/",
       "resolvedUrl": "https://www.dkmedigroup.com/",
-      "pageOk": false,
-      "pageStatus": 403,
+      "pageOk": true,
+      "pageStatus": 200,
       "atsTokens": {},
       "unsupportedAts": [],
       "boards": [],
@@ -1982,8 +2036,8 @@
       "company": "Steer",
       "pageUrl": "https://steer.education/",
       "resolvedUrl": "https://steer.education/",
-      "pageOk": false,
-      "pageStatus": 403,
+      "pageOk": true,
+      "pageStatus": 200,
       "atsTokens": {},
       "unsupportedAts": [],
       "boards": [],
@@ -2164,8 +2218,8 @@
       "company": "Incenta Economic Consulting",
       "pageUrl": "https://incentaplus.com/",
       "resolvedUrl": "https://incentaplus.com/",
-      "pageOk": false,
-      "pageStatus": 403,
+      "pageOk": true,
+      "pageStatus": 200,
       "atsTokens": {},
       "unsupportedAts": [],
       "boards": [],
@@ -2293,7 +2347,16 @@
       "unsupportedAts": [
         "adp"
       ],
-      "boards": [],
+      "boards": [
+        {
+          "source": "iCIMS:globalcareers-rtiinc",
+          "jobsSeen": 0
+        },
+        {
+          "source": "iCIMS:uscareers-rtiinc",
+          "jobsSeen": 0
+        }
+      ],
       "jobsSeen": 0,
       "relevantRoles": 0
     },
@@ -2338,10 +2401,10 @@
       "boards": [
         {
           "source": "Greenhouse:americaninstitutesforresearch",
-          "jobsSeen": 22
+          "jobsSeen": 25
         }
       ],
-      "jobsSeen": 22,
+      "jobsSeen": 25,
       "relevantRoles": 0
     },
     {
@@ -2359,13 +2422,8 @@
         ]
       },
       "unsupportedAts": [],
-      "boards": [
-        {
-          "source": "Workday:urban/Urban-Careers",
-          "jobsSeen": 6
-        }
-      ],
-      "jobsSeen": 6,
+      "boards": [],
+      "jobsSeen": 0,
       "relevantRoles": 0
     },
     {
@@ -2432,8 +2490,8 @@
       "company": "The Cadmus Group",
       "pageUrl": "https://careers-cadmusgroup.icims.com/jobs/intro",
       "resolvedUrl": "https://careers-cadmusgroup.icims.com/jobs/intro",
-      "pageOk": false,
-      "pageStatus": 406,
+      "pageOk": true,
+      "pageStatus": 200,
       "atsTokens": {
         "icims": [
           "careers-cadmusgroup"
@@ -2542,8 +2600,8 @@
       "company": "Keyser Marston Associates",
       "pageUrl": "https://www.keysermarston.com/careers/",
       "resolvedUrl": "https://www.keysermarston.com/careers/",
-      "pageOk": false,
-      "pageStatus": 403,
+      "pageOk": true,
+      "pageStatus": 200,
       "atsTokens": {},
       "unsupportedAts": [],
       "boards": [],
@@ -2628,10 +2686,12 @@
       "company": "ECONorthwest",
       "pageUrl": "https://econw.com/careers/",
       "resolvedUrl": "https://econw.com/careers/",
-      "pageOk": false,
-      "pageStatus": 403,
+      "pageOk": true,
+      "pageStatus": 200,
       "atsTokens": {},
-      "unsupportedAts": [],
+      "unsupportedAts": [
+        "rippling"
+      ],
       "boards": [],
       "jobsSeen": 0,
       "relevantRoles": 0
@@ -2752,10 +2812,12 @@
       "company": "ScottMadden",
       "pageUrl": "https://www.scottmadden.com/careers/",
       "resolvedUrl": "https://www.scottmadden.com/careers/",
-      "pageOk": false,
-      "pageStatus": 403,
+      "pageOk": true,
+      "pageStatus": 200,
       "atsTokens": {},
-      "unsupportedAts": [],
+      "unsupportedAts": [
+        "ultipro"
+      ],
       "boards": [],
       "jobsSeen": 0,
       "relevantRoles": 0
@@ -2963,10 +3025,12 @@
       "company": "KPMG (Economic & Valuation Services)",
       "pageUrl": "https://www.kpmguscareers.com/early-career/",
       "resolvedUrl": "https://www.kpmguscareers.com/early-career/",
-      "pageOk": false,
-      "pageStatus": 403,
+      "pageOk": true,
+      "pageStatus": 200,
       "atsTokens": {},
-      "unsupportedAts": [],
+      "unsupportedAts": [
+        "avature"
+      ],
       "boards": [],
       "jobsSeen": 0,
       "relevantRoles": 0
@@ -3021,15 +3085,22 @@
         }
       ],
       "jobsSeen": 651,
-      "relevantRoles": 4
+      "relevantRoles": 3
     },
     {
       "company": "RSM (Transfer Pricing)",
       "pageUrl": "https://jobs.rsmus.com/",
       "resolvedUrl": "https://jobs.rsmus.com/",
-      "pageOk": false,
-      "pageStatus": 403,
-      "atsTokens": {},
+      "pageOk": true,
+      "pageStatus": 200,
+      "atsTokens": {
+        "workday": [
+          {
+            "host": "rsm.wd1.myworkdayjobs.com",
+            "site": "RSMCareers"
+          }
+        ]
+      },
       "unsupportedAts": [],
       "boards": [],
       "jobsSeen": 0,
@@ -3112,7 +3183,16 @@
         ]
       },
       "unsupportedAts": [],
-      "boards": [],
+      "boards": [
+        {
+          "source": "iCIMS:careersexp-andersentax",
+          "jobsSeen": 0
+        },
+        {
+          "source": "iCIMS:careerscampus-andersentax",
+          "jobsSeen": 0
+        }
+      ],
       "jobsSeen": 0,
       "relevantRoles": 0
     },
@@ -3180,10 +3260,12 @@
       "company": "KPMG Singapore Economics & Regulation",
       "pageUrl": "https://www.kpmguscareers.com/early-career/",
       "resolvedUrl": "https://www.kpmguscareers.com/early-career/",
-      "pageOk": false,
-      "pageStatus": 403,
+      "pageOk": true,
+      "pageStatus": 200,
       "atsTokens": {},
-      "unsupportedAts": [],
+      "unsupportedAts": [
+        "avature"
+      ],
       "boards": [],
       "jobsSeen": 0,
       "relevantRoles": 0
@@ -3192,8 +3274,8 @@
       "company": "KPMG Singapore Economics & Regulation",
       "pageUrl": "https://www.kpmguscareers.com/job-search/",
       "resolvedUrl": "https://www.kpmguscareers.com/job-search/",
-      "pageOk": false,
-      "pageStatus": 403,
+      "pageOk": true,
+      "pageStatus": 200,
       "atsTokens": {},
       "unsupportedAts": [],
       "boards": [],
@@ -3317,8 +3399,13 @@
         ]
       },
       "unsupportedAts": [],
-      "boards": [],
-      "jobsSeen": 0,
+      "boards": [
+        {
+          "source": "iCIMS:careers-healthmanagement",
+          "jobsSeen": 6
+        }
+      ],
+      "jobsSeen": 6,
       "relevantRoles": 0
     },
     {
@@ -3347,32 +3434,33 @@
         ]
       },
       "unsupportedAts": [],
-      "boards": [],
-      "jobsSeen": 0,
+      "boards": [
+        {
+          "source": "iCIMS:uscareers-lumanity",
+          "jobsSeen": 29
+        },
+        {
+          "source": "iCIMS:emeacareers-lumanity",
+          "jobsSeen": 26
+        },
+        {
+          "source": "iCIMS:earlycareer-lumanity",
+          "jobsSeen": 0
+        }
+      ],
+      "jobsSeen": 55,
       "relevantRoles": 0
     },
     {
       "company": "Xcenda (Cencora)",
       "pageUrl": "https://www.xcenda.com/careers-student-programs",
-      "resolvedUrl": "https://www.cencora.com/initiatives/pharma/mahc-student-programs",
-      "pageOk": true,
-      "pageStatus": 200,
-      "atsTokens": {
-        "workday": [
-          {
-            "host": "myhrabc.wd5.myworkdayjobs.com",
-            "site": "Global"
-          }
-        ]
-      },
+      "resolvedUrl": "https://www.xcenda.com/careers-student-programs",
+      "pageOk": false,
+      "pageStatus": 0,
+      "atsTokens": {},
       "unsupportedAts": [],
-      "boards": [
-        {
-          "source": "Workday:myhrabc/Global",
-          "jobsSeen": 20
-        }
-      ],
-      "jobsSeen": 20,
+      "boards": [],
+      "jobsSeen": 0,
       "relevantRoles": 0
     },
     {
@@ -3465,8 +3553,21 @@
       "unsupportedAts": [
         "adp"
       ],
-      "boards": [],
-      "jobsSeen": 0,
+      "boards": [
+        {
+          "source": "iCIMS:globalcareers-rtiinc",
+          "jobsSeen": 0
+        },
+        {
+          "source": "iCIMS:uscareers-rtiinc",
+          "jobsSeen": 0
+        },
+        {
+          "source": "iCIMS:rtihs-rtiinc",
+          "jobsSeen": 8
+        }
+      ],
+      "jobsSeen": 8,
       "relevantRoles": 0
     },
     {
@@ -3529,8 +3630,13 @@
         ]
       },
       "unsupportedAts": [],
-      "boards": [],
-      "jobsSeen": 0,
+      "boards": [
+        {
+          "source": "iCIMS:careers-wakely",
+          "jobsSeen": 13
+        }
+      ],
+      "jobsSeen": 13,
       "relevantRoles": 0
     },
     {

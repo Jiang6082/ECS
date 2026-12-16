@@ -1,26 +1,196 @@
 {
-  "scannedAt": "2026-12-15T10:42:47.130Z",
+  "scannedAt": "2026-12-16T06:25:59.796Z",
   "results": [
     {
       "company": "Analysis Group",
       "category": "Litigation, Antitrust & Damages",
       "boards": [
         {
-          "source": "icims:analystcareers-analysisgroup",
+          "source": "iCIMS:analystcareers-analysisgroup",
           "origin": "seeded",
-          "ok": false,
-          "count": 0
+          "ok": true,
+          "count": 12
         },
         {
-          "source": "icims:associatecareers-analysisgroup",
+          "source": "iCIMS:associatecareers-analysisgroup",
           "origin": "seeded",
-          "ok": false,
-          "count": 0
+          "ok": true,
+          "count": 8
         }
       ],
-      "jobsSeen": 0,
-      "rejected": {},
-      "matches": []
+      "jobsSeen": 20,
+      "rejected": {
+        "non-economics practice": 1,
+        "not an internship or entry-level role": 2,
+        "PhD/MBA/JD-only": 2
+      },
+      "matches": [
+        {
+          "Company": "Analysis Group",
+          "Category": "Litigation, Antitrust & Damages",
+          "Track": "Entry-level",
+          "Title": "Analyst - Accounting (2027 Start Date)",
+          "Location": "US-MA-Boston | US-IL-Chicago | US-CO-Denver | US-CA-Los Angeles",
+          "URL": "https://analystcareers-analysisgroup.icims.com/jobs/3020/job",
+          "Source": "Official ATS iCIMS:analystcareers-analysisgroup",
+          "PostedAt": "",
+          "Notes": "timing: 2027"
+        },
+        {
+          "Company": "Analysis Group",
+          "Category": "Litigation, Antitrust & Damages",
+          "Track": "Internship",
+          "Title": "Summer Analyst Intern - Accounting (2027 Start Date)",
+          "Location": "US-MA-Boston | US-CA-Los Angeles | US-NY-New York",
+          "URL": "https://analystcareers-analysisgroup.icims.com/jobs/3021/job",
+          "Source": "Official ATS iCIMS:analystcareers-analysisgroup",
+          "PostedAt": "",
+          "Notes": "timing: 2027"
+        },
+        {
+          "Company": "Analysis Group",
+          "Category": "Litigation, Antitrust & Damages",
+          "Track": "Internship",
+          "Title": "Summer Analyst Intern - Health Care (HEOR, Epidemiology & Market Access) (2027 Start Date)",
+          "Location": "BE-Brussels",
+          "URL": "https://analystcareers-analysisgroup.icims.com/jobs/3064/job",
+          "Source": "Official ATS iCIMS:analystcareers-analysisgroup",
+          "PostedAt": "",
+          "Notes": "timing: 2027"
+        },
+        {
+          "Company": "Analysis Group",
+          "Category": "Litigation, Antitrust & Damages",
+          "Track": "Internship",
+          "Title": "Analyst Intern - Generalist - Brussels (2027 Start Date)",
+          "Location": "CA-QC-Montreal | CA-ON-Toronto",
+          "URL": "https://analystcareers-analysisgroup.icims.com/jobs/3045/job",
+          "Source": "Official ATS iCIMS:analystcareers-analysisgroup",
+          "PostedAt": "",
+          "Notes": "timing: 2027"
+        },
+        {
+          "Company": "Analysis Group",
+          "Category": "Litigation, Antitrust & Damages",
+          "Track": "Internship",
+          "Title": "Research Professional Intern-Health Care (HEOR, Epidemiology & Market Access) -Montreal/Toronto (2027 Start Date) | Stage - Professionnel de recherche-Économie de la santé, biostatistique, et épidémiologie - Montréal/Toronto (Date de début 2027)",
+          "Location": "CN-Beijing",
+          "URL": "https://analystcareers-analysisgroup.icims.com/jobs/3065/job",
+          "Source": "Official ATS iCIMS:analystcareers-analysisgroup",
+          "PostedAt": "",
+          "Notes": "timing: 2027"
+        },
+        {
+          "Company": "Analysis Group",
+          "Category": "Litigation, Antitrust & Damages",
+          "Track": "Entry-level",
+          "Title": "Analyst - Health Care (HEOR, Epidemiology & Market Access) - Beijing (2027 Start Date)",
+          "Location": "CN-Beijing",
+          "URL": "https://analystcareers-analysisgroup.icims.com/jobs/2990/job",
+          "Source": "Official ATS iCIMS:analystcareers-analysisgroup",
+          "PostedAt": "",
+          "Notes": "timing: 2027"
+        },
+        {
+          "Company": "Analysis Group",
+          "Category": "Litigation, Antitrust & Damages",
+          "Track": "Internship",
+          "Title": "Analyst Intern - Health Care (HEOR, Epidemiology & Market Access) - Beijing (2027 Start Date)",
+          "Location": "FR-Paris",
+          "URL": "https://analystcareers-analysisgroup.icims.com/jobs/3008/job",
+          "Source": "Official ATS iCIMS:analystcareers-analysisgroup",
+          "PostedAt": "",
+          "Notes": "timing: 2027"
+        },
+        {
+          "Company": "Analysis Group",
+          "Category": "Litigation, Antitrust & Damages",
+          "Track": "Internship",
+          "Title": "Analyst Intern - Generalist / Stage - Analyste - Généraliste - Paris (2027 Start Date)",
+          "Location": "FR-Paris",
+          "URL": "https://analystcareers-analysisgroup.icims.com/jobs/3068/job",
+          "Source": "Official ATS iCIMS:analystcareers-analysisgroup",
+          "PostedAt": "",
+          "Notes": "timing: 2027"
+        },
+        {
+          "Company": "Analysis Group",
+          "Category": "Litigation, Antitrust & Damages",
+          "Track": "Internship",
+          "Title": "Analyst Intern - Health Care (HEOR, Epidemiology & Market Access) / Stage - Analyste - Économie de la santé et épidémiologie - Paris (2027 Start Date)",
+          "Location": "UK-London",
+          "URL": "https://analystcareers-analysisgroup.icims.com/jobs/3014/job",
+          "Source": "Official ATS iCIMS:analystcareers-analysisgroup",
+          "PostedAt": "",
+          "Notes": "timing: 2027"
+        },
+        {
+          "Company": "Analysis Group",
+          "Category": "Litigation, Antitrust & Damages",
+          "Track": "Internship",
+          "Title": "Analyst Intern - Health Care (HEOR, Epidemiology & Market Access) - London (2027 Start Date)",
+          "Location": "UK-London",
+          "URL": "https://analystcareers-analysisgroup.icims.com/jobs/3079/job",
+          "Source": "Official ATS iCIMS:analystcareers-analysisgroup",
+          "PostedAt": "",
+          "Notes": "timing: 2027"
+        },
+        {
+          "Company": "Analysis Group",
+          "Category": "Litigation, Antitrust & Damages",
+          "Track": "Entry-level",
+          "Title": "Associate - Health Care (HEOR, Epidemiology & Market Access) (2027 Start Date)",
+          "Location": "US-MA-Boston | US-CA-Los Angeles",
+          "URL": "https://associatecareers-analysisgroup.icims.com/jobs/2959/job",
+          "Source": "Official ATS iCIMS:associatecareers-analysisgroup",
+          "PostedAt": "",
+          "Notes": "timing: 2027"
+        },
+        {
+          "Company": "Analysis Group",
+          "Category": "Litigation, Antitrust & Damages",
+          "Track": "Internship",
+          "Title": "Summer Associate Intern - Health Care (HEOR, Epidemiology & Market Access) (2027 Start Date)",
+          "Location": "CA-QC-Montreal | CA-ON-Toronto",
+          "URL": "https://associatecareers-analysisgroup.icims.com/jobs/3067/job",
+          "Source": "Official ATS iCIMS:associatecareers-analysisgroup",
+          "PostedAt": "",
+          "Notes": "timing: 2027"
+        },
+        {
+          "Company": "Analysis Group",
+          "Category": "Litigation, Antitrust & Damages",
+          "Track": "Entry-level",
+          "Title": "Associate - Generalist - Montreal / Toronto (2027 Start Date) | Responsable de projets - Généraliste - Montréal / Toronto (Date de début 2027)",
+          "Location": "CA-QC-Montreal",
+          "URL": "https://associatecareers-analysisgroup.icims.com/jobs/3050/job",
+          "Source": "Official ATS iCIMS:associatecareers-analysisgroup",
+          "PostedAt": "",
+          "Notes": "timing: 2027"
+        },
+        {
+          "Company": "Analysis Group",
+          "Category": "Litigation, Antitrust & Damages",
+          "Track": "Internship",
+          "Title": "Associate Intern - Health Care (HEOR, Epidemiology & Market Access) - Montreal / Toronto (2027 Start Date) | Stage - Responsable de projets - Économie de la santé, biostatistique, et épidémiologie - Montréal / Toronto (Date de début 2027)",
+          "Location": "UK-London",
+          "URL": "https://associatecareers-analysisgroup.icims.com/jobs/3066/job",
+          "Source": "Official ATS iCIMS:associatecareers-analysisgroup",
+          "PostedAt": "",
+          "Notes": "timing: 2027"
+        },
+        {
+          "Company": "Analysis Group",
+          "Category": "Litigation, Antitrust & Damages",
+          "Track": "Internship",
+          "Title": "Associate Intern - Health Care (HEOR, Epidemiology & Market Access) - London (2027 Start Date)",
+          "Location": "UK-London",
+          "URL": "https://associatecareers-analysisgroup.icims.com/jobs/3029/job",
+          "Source": "Official ATS iCIMS:associatecareers-analysisgroup",
+          "PostedAt": "",
+          "Notes": "timing: 2027"
+        }
+      ]
     },
     {
       "company": "Cornerstone Research",
@@ -209,10 +379,10 @@
           "Category": "Litigation, Antitrust & Damages",
           "Track": "Internship",
           "Title": "(2028 Bachelor's/Master's graduates) Economics Consulting Analyst/Associate Intern (Summer 2027)",
-          "Location": "Toronto, ON, Canada",
-          "URL": "https://job-boards.greenhouse.io/charlesriverassociates/jobs/8413002",
+          "Location": "Boston, MA, United States; Chicago, IL, United States; New York, NY, United States; Oakland, CA, United States; Salt Lake City, UT, United States; Washington, DC, United States",
+          "URL": "https://job-boards.greenhouse.io/charlesriverassociates/jobs/8120300",
           "Source": "Official ATS Greenhouse:charlesriverassociates",
-          "PostedAt": "2026-11-23T20:29:40-05:00",
+          "PostedAt": "2026-08-28T11:15:25-04:00",
           "Notes": "timing: Summer 2027; graduation years mentioned: 2027, 2028"
         },
         {
@@ -220,10 +390,10 @@
           "Category": "Litigation, Antitrust & Damages",
           "Track": "Internship",
           "Title": "(2028 Bachelor's/Master's graduates) Economics Consulting Analyst/Associate Intern (Summer 2027)",
-          "Location": "Boston, MA, United States; Chicago, IL, United States; New York, NY, United States; Oakland, CA, United States; Salt Lake City, UT, United States; Washington, DC, United States",
-          "URL": "https://job-boards.greenhouse.io/charlesriverassociates/jobs/8120300",
+          "Location": "Toronto, ON, Canada",
+          "URL": "https://job-boards.greenhouse.io/charlesriverassociates/jobs/8413002",
           "Source": "Official ATS Greenhouse:charlesriverassociates",
-          "PostedAt": "2026-08-28T11:15:25-04:00",
+          "PostedAt": "2026-11-23T20:29:40-05:00",
           "Notes": "timing: Summer 2027; graduation years mentioned: 2027, 2028"
         },
         {
@@ -242,10 +412,10 @@
           "Category": "Litigation, Antitrust & Damages",
           "Track": "Internship",
           "Title": "Intern (European Competition practice)",
-          "Location": "Paris, France",
-          "URL": "https://job-boards.greenhouse.io/charlesriverassociates/jobs/8420886",
+          "Location": "Brussels, Belgium",
+          "URL": "https://job-boards.greenhouse.io/charlesriverassociates/jobs/4467334",
           "Source": "Official ATS Greenhouse:charlesriverassociates",
-          "PostedAt": "2026-11-27T10:56:04-05:00",
+          "PostedAt": "2022-08-30T09:23:45-04:00",
           "Notes": "timing not stated in title"
         },
         {
@@ -253,10 +423,10 @@
           "Category": "Litigation, Antitrust & Damages",
           "Track": "Internship",
           "Title": "Intern (European Competition practice)",
-          "Location": "Brussels, Belgium",
-          "URL": "https://job-boards.greenhouse.io/charlesriverassociates/jobs/4467334",
+          "Location": "Paris, France",
+          "URL": "https://job-boards.greenhouse.io/charlesriverassociates/jobs/8420886",
           "Source": "Official ATS Greenhouse:charlesriverassociates",
-          "PostedAt": "2022-08-30T09:23:45-04:00",
+          "PostedAt": "2026-11-27T10:56:04-05:00",
           "Notes": "timing not stated in title"
         },
         {
@@ -366,17 +536,6 @@
           "Category": "Litigation, Antitrust & Damages",
           "Track": "Internship",
           "Title": "Research Analyst Intern (Economics & Finance) - Summer 2027",
-          "Location": "New York, New York, United States",
-          "URL": "https://job-boards.greenhouse.io/thebrattlegroup/jobs/4735791005",
-          "Source": "Official ATS Greenhouse:thebrattlegroup",
-          "PostedAt": "2026-09-18T16:58:40-04:00",
-          "Notes": "timing: Summer 2027"
-        },
-        {
-          "Company": "The Brattle Group",
-          "Category": "Litigation, Antitrust & Damages",
-          "Track": "Internship",
-          "Title": "Research Analyst Intern (Economics & Finance) - Summer 2027",
           "Location": "Chicago, Illinois, United States",
           "URL": "https://job-boards.greenhouse.io/thebrattlegroup/jobs/4757511005",
           "Source": "Official ATS Greenhouse:thebrattlegroup",
@@ -403,6 +562,17 @@
           "URL": "https://job-boards.greenhouse.io/thebrattlegroup/jobs/4735792005",
           "Source": "Official ATS Greenhouse:thebrattlegroup",
           "PostedAt": "2026-09-18T16:58:42-04:00",
+          "Notes": "timing: Summer 2027"
+        },
+        {
+          "Company": "The Brattle Group",
+          "Category": "Litigation, Antitrust & Damages",
+          "Track": "Internship",
+          "Title": "Research Analyst Intern (Economics & Finance) - Summer 2027",
+          "Location": "New York, New York, United States",
+          "URL": "https://job-boards.greenhouse.io/thebrattlegroup/jobs/4735791005",
+          "Source": "Official ATS Greenhouse:thebrattlegroup",
+          "PostedAt": "2026-09-18T16:58:40-04:00",
           "Notes": "timing: Summer 2027"
         },
         {
@@ -496,15 +666,15 @@
           "source": "Workday:fticonsulting/FTIConsultingCareers",
           "origin": "seeded",
           "ok": true,
-          "count": 223
+          "count": 227
         }
       ],
-      "jobsSeen": 223,
+      "jobsSeen": 227,
       "rejected": {
-        "non-economics practice": 81,
-        "outside firm scope (econ)": 73,
-        "not an internship or entry-level role": 21,
-        "non-economics function": 44
+        "outside firm scope (econ)": 74,
+        "non-economics practice": 82,
+        "non-economics function": 46,
+        "not an internship or entry-level role": 21
       },
       "matches": [
         {
@@ -578,7 +748,7 @@
           "source": "Greenhouse:secretariatadvisorsllc",
           "origin": "seeded",
           "ok": true,
-          "count": 81
+          "count": 82
         },
         {
           "source": "workday:secretariat.wd5.myworkdayjobs.com/Secretariat_careers",
@@ -587,9 +757,9 @@
           "count": 0
         }
       ],
-      "jobsSeen": 81,
+      "jobsSeen": 82,
       "rejected": {
-        "non-economics practice": 47,
+        "non-economics practice": 48,
         "not an internship or entry-level role": 28,
         "non-economics function": 2
       },
@@ -610,10 +780,10 @@
           "Category": "Litigation, Antitrust & Damages",
           "Track": "Internship",
           "Title": "Intern, Damages & Valuations (Summer 2027)",
-          "Location": "Washington, District of Columbia, United States",
-          "URL": "https://job-boards.greenhouse.io/secretariatadvisorsllc/jobs/4401585009",
+          "Location": "Los Angeles, California, United States",
+          "URL": "https://job-boards.greenhouse.io/secretariatadvisorsllc/jobs/4401579009",
           "Source": "Official ATS Greenhouse:secretariatadvisorsllc",
-          "PostedAt": "2026-09-10T12:06:59-04:00",
+          "PostedAt": "2026-09-10T12:06:38-04:00",
           "Notes": "timing: Summer 2027"
         },
         {
@@ -621,10 +791,10 @@
           "Category": "Litigation, Antitrust & Damages",
           "Track": "Internship",
           "Title": "Intern, Damages & Valuations (Summer 2027)",
-          "Location": "Los Angeles, California, United States",
-          "URL": "https://job-boards.greenhouse.io/secretariatadvisorsllc/jobs/4401579009",
+          "Location": "Washington, District of Columbia, United States",
+          "URL": "https://job-boards.greenhouse.io/secretariatadvisorsllc/jobs/4401585009",
           "Source": "Official ATS Greenhouse:secretariatadvisorsllc",
-          "PostedAt": "2026-09-10T12:06:38-04:00",
+          "PostedAt": "2026-09-10T12:06:59-04:00",
           "Notes": "timing: Summer 2027"
         },
         {
@@ -656,15 +826,15 @@
           "source": "Workday:ankura/Ankura",
           "origin": "seeded",
           "ok": true,
-          "count": 60
+          "count": 20
         }
       ],
-      "jobsSeen": 60,
+      "jobsSeen": 20,
       "rejected": {
-        "outside firm scope (econ)": 32,
-        "non-economics function": 7,
-        "non-economics practice": 14,
-        "not an internship or entry-level role": 2
+        "non-economics function": 5,
+        "non-economics practice": 4,
+        "outside firm scope (econ)": 9,
+        "not an internship or entry-level role": 1
       },
       "matches": [
         {
@@ -677,50 +847,6 @@
           "Source": "Official ATS Workday:ankura/Ankura",
           "PostedAt": "Posted 8 Days Ago",
           "Notes": "timing: 2027"
-        },
-        {
-          "Company": "Ankura",
-          "Category": "Litigation, Antitrust & Damages",
-          "Track": "Internship",
-          "Title": "University Intern, Disputes & Economics - Financial Services Disputes",
-          "Location": "Washington D.C.",
-          "URL": "https://ankura.wd5.myworkdayjobs.com/Ankura/job/Washington-DC/University-Intern--Disputes---Economics---Financial-Services-Disputes_R104993",
-          "Source": "Official ATS Workday:ankura/Ankura",
-          "PostedAt": "Posted 30+ Days Ago",
-          "Notes": "timing not stated in title"
-        },
-        {
-          "Company": "Ankura",
-          "Category": "Litigation, Antitrust & Damages",
-          "Track": "Internship",
-          "Title": "University Intern, Disputes & Economics - Financial Services Disputes",
-          "Location": "New York, NY",
-          "URL": "https://ankura.wd5.myworkdayjobs.com/Ankura/job/New-York-NY/University-Intern--Disputes---Economics---Financial-Services-Disputes_R104995",
-          "Source": "Official ATS Workday:ankura/Ankura",
-          "PostedAt": "Posted 30+ Days Ago",
-          "Notes": "timing not stated in title"
-        },
-        {
-          "Company": "Ankura",
-          "Category": "Litigation, Antitrust & Damages",
-          "Track": "Entry-level",
-          "Title": "University Associate, Disputes & Economics - Financial Services Advisory (NYC)",
-          "Location": "New York, NY",
-          "URL": "https://ankura.wd5.myworkdayjobs.com/Ankura/job/New-York-NY/University-Associate--Disputes---Economics---Financial-Services-Advisory--NYC-_R104989",
-          "Source": "Official ATS Workday:ankura/Ankura",
-          "PostedAt": "Posted 30+ Days Ago",
-          "Notes": "timing not stated in title"
-        },
-        {
-          "Company": "Ankura",
-          "Category": "Litigation, Antitrust & Damages",
-          "Track": "Entry-level",
-          "Title": "University Associate, Disputes & Economics - Valuation & Transaction Advisory",
-          "Location": "Chicago, IL",
-          "URL": "https://ankura.wd5.myworkdayjobs.com/Ankura/job/Chicago-IL/University-Associate--Disputes---Economics---Valuation---Transaction-Advisory_R104983",
-          "Source": "Official ATS Workday:ankura/Ankura",
-          "PostedAt": "Posted 30+ Days Ago",
-          "Notes": "timing not stated in title"
         }
       ]
     },
@@ -738,9 +864,9 @@
       "jobsSeen": 150,
       "rejected": {
         "non-economics function": 16,
-        "outside firm scope (econ)": 99,
+        "outside firm scope (econ)": 98,
         "not an internship or entry-level role": 21,
-        "non-economics practice": 14
+        "non-economics practice": 15
       },
       "matches": []
     },
@@ -772,10 +898,10 @@
       "category": "Transfer Pricing & Valuation",
       "boards": [
         {
-          "source": "workday:stout.wd5.myworkdayjobs.com/Stout-Student-Careers",
+          "source": "Workday:stout/Stout-Student-Careers",
           "origin": "seeded",
-          "ok": false,
-          "count": 0
+          "ok": true,
+          "count": 1
         },
         {
           "source": "Workday:stout/Stout-Careers",
@@ -784,9 +910,9 @@
           "count": 20
         }
       ],
-      "jobsSeen": 20,
+      "jobsSeen": 21,
       "rejected": {
-        "outside firm scope (econ)": 10,
+        "outside firm scope (econ)": 11,
         "not an internship or entry-level role": 9,
         "non-economics function": 1
       },
@@ -976,12 +1102,13 @@
           "source": "Ashby:resolution",
           "origin": "guessed",
           "ok": true,
-          "count": 2
+          "count": 3
         }
       ],
-      "jobsSeen": 2,
+      "jobsSeen": 3,
       "rejected": {
-        "not an internship or entry-level role": 2
+        "not an internship or entry-level role": 2,
+        "recruiting event / talent pool": 1
       },
       "matches": []
     },
@@ -1462,14 +1589,13 @@
           "source": "Pinpoint:careers.auroraer.com",
           "origin": "seeded",
           "ok": true,
-          "count": 78
+          "count": 77
         }
       ],
-      "jobsSeen": 78,
+      "jobsSeen": 77,
       "rejected": {
-        "not an internship or entry-level role": 65,
-        "non-economics function": 6,
-        "non-economics practice": 1
+        "not an internship or entry-level role": 66,
+        "non-economics function": 6
       },
       "matches": [
         {
@@ -1479,17 +1605,6 @@
           "Title": "Research Intern (長期インターン)",
           "Location": "Tokyo, Japan",
           "URL": "https://careers.auroraer.com/en/postings/a0fa0ca9-5ff2-459f-95c6-2912c80e6afe",
-          "Source": "Official ATS Pinpoint:careers.auroraer.com",
-          "PostedAt": "",
-          "Notes": "timing not stated in title"
-        },
-        {
-          "Company": "Aurora Energy Research",
-          "Category": "Energy & Environmental Economics",
-          "Track": "Internship",
-          "Title": "Energy Modelling Intern (with preference for women)",
-          "Location": "São Paulo, Brazil",
-          "URL": "https://careers.auroraer.com/en/postings/0cee7a3a-b797-4169-af07-4b78630a6c32",
           "Source": "Official ATS Pinpoint:careers.auroraer.com",
           "PostedAt": "",
           "Notes": "timing not stated in title"
@@ -1781,13 +1896,13 @@
           "source": "Greenhouse:baringa",
           "origin": "guessed",
           "ok": true,
-          "count": 95
+          "count": 96
         }
       ],
-      "jobsSeen": 95,
+      "jobsSeen": 96,
       "rejected": {
         "non-economics function": 5,
-        "outside firm scope (econ)": 75,
+        "outside firm scope (econ)": 76,
         "not an internship or entry-level role": 5,
         "non-economics practice": 7,
         "recruiting event / talent pool": 3
@@ -2190,12 +2305,12 @@
           "source": "Oracle:egpy/JoinAbt",
           "origin": "seeded",
           "ok": true,
-          "count": 27
+          "count": 25
         }
       ],
-      "jobsSeen": 27,
+      "jobsSeen": 25,
       "rejected": {
-        "outside firm scope (econ)": 26,
+        "outside firm scope (econ)": 24,
         "non-economics function": 1
       },
       "matches": []
@@ -2205,18 +2320,14 @@
       "category": "Policy & Research Economics",
       "boards": [
         {
-          "source": "Workday:icf/ICFExternal_Career_Site",
+          "source": "workday:icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site",
           "origin": "seeded",
-          "ok": true,
-          "count": 20
+          "ok": false,
+          "count": 0
         }
       ],
-      "jobsSeen": 20,
-      "rejected": {
-        "outside firm scope (econ)": 18,
-        "non-economics function": 1,
-        "not an internship or entry-level role": 1
-      },
+      "jobsSeen": 0,
+      "rejected": {},
       "matches": []
     },
     {
@@ -2244,13 +2355,13 @@
           "source": "Lever:erg",
           "origin": "seeded",
           "ok": true,
-          "count": 55
+          "count": 53
         }
       ],
-      "jobsSeen": 55,
+      "jobsSeen": 53,
       "rejected": {
-        "not an internship or entry-level role": 40,
-        "non-economics function": 13,
+        "not an internship or entry-level role": 39,
+        "non-economics function": 12,
         "non-economics practice": 1
       },
       "matches": [
@@ -2299,13 +2410,13 @@
           "source": "Greenhouse:americaninstitutesforresearch",
           "origin": "guessed",
           "ok": true,
-          "count": 22
+          "count": 25
         }
       ],
-      "jobsSeen": 22,
+      "jobsSeen": 25,
       "rejected": {
-        "not an internship or entry-level role": 16,
-        "outside firm scope (econ)": 6
+        "outside firm scope (econ)": 9,
+        "not an internship or entry-level role": 16
       },
       "matches": []
     },
@@ -2329,14 +2440,18 @@
       "category": "Energy & Environmental Economics",
       "boards": [
         {
-          "source": "icims:careers-cadmusgroup",
+          "source": "iCIMS:careers-cadmusgroup",
           "origin": "seeded",
-          "ok": false,
-          "count": 0
+          "ok": true,
+          "count": 35
         }
       ],
-      "jobsSeen": 0,
-      "rejected": {},
+      "jobsSeen": 35,
+      "rejected": {
+        "non-economics practice": 1,
+        "outside firm scope (econ)": 32,
+        "non-economics function": 2
+      },
       "matches": []
     },
     {
@@ -2565,12 +2680,12 @@
           "source": "Lever:economicmodeling",
           "origin": "seeded",
           "ok": true,
-          "count": 22
+          "count": 21
         }
       ],
-      "jobsSeen": 22,
+      "jobsSeen": 21,
       "rejected": {
-        "outside firm scope (econ)": 14,
+        "outside firm scope (econ)": 13,
         "non-economics function": 4,
         "not an internship or entry-level role": 1,
         "recruiting event / talent pool": 2
@@ -2908,20 +3023,20 @@
           "source": "Oracle:ehzq/CX_1",
           "origin": "seeded",
           "ok": true,
-          "count": 160
+          "count": 158
         },
         {
           "source": "Oracle:ehzq/CX_4",
           "origin": "seeded",
           "ok": true,
-          "count": 159
+          "count": 157
         }
       ],
-      "jobsSeen": 319,
+      "jobsSeen": 315,
       "rejected": {
-        "outside firm scope (econ)": 252,
+        "non-economics function": 26,
         "non-economics practice": 39,
-        "non-economics function": 24,
+        "outside firm scope (econ)": 246,
         "not an internship or entry-level role": 4
       },
       "matches": []
@@ -2934,7 +3049,7 @@
           "source": "Oracle:ebqb/CX_1001",
           "origin": "seeded",
           "ok": true,
-          "count": 48
+          "count": 47
         },
         {
           "source": "Oracle:ebqb/BDOEntryLevelCareers",
@@ -2943,25 +3058,14 @@
           "count": 651
         }
       ],
-      "jobsSeen": 699,
+      "jobsSeen": 698,
       "rejected": {
-        "outside firm scope (econ)": 618,
+        "outside firm scope (econ)": 619,
         "non-economics practice": 13,
         "not an internship or entry-level role": 20,
         "non-economics function": 40
       },
       "matches": [
-        {
-          "Company": "BDO (Transfer Pricing)",
-          "Category": "Transfer Pricing & Valuation",
-          "Track": "Internship",
-          "Title": "Tax Intern, Transfer Pricing - Summer 2027 (Boston)",
-          "Location": "Boston, MA, United States",
-          "URL": "https://ebqb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11921",
-          "Source": "Official ATS Oracle:ebqb/CX_1001",
-          "PostedAt": "2026-12-02",
-          "Notes": "timing: Summer 2027"
-        },
         {
           "Company": "BDO (Transfer Pricing)",
           "Category": "Transfer Pricing & Valuation",
@@ -2993,17 +3097,6 @@
           "URL": "https://ebqb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/14014",
           "Source": "Official ATS Oracle:ebqb/CX_1001",
           "PostedAt": "2026-09-14",
-          "Notes": "timing: Summer 2027"
-        },
-        {
-          "Company": "BDO (Transfer Pricing)",
-          "Category": "Transfer Pricing & Valuation",
-          "Track": "Internship",
-          "Title": "Tax Intern, Transfer Pricing - Summer 2027 (Boston)",
-          "Location": "Boston, MA, United States",
-          "URL": "https://ebqb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BDOEntryLevelCareers/job/11921",
-          "Source": "Official ATS Oracle:ebqb/BDOEntryLevelCareers",
-          "PostedAt": "2026-12-02",
           "Notes": "timing: Summer 2027"
         },
         {
@@ -3137,13 +3230,13 @@
           "source": "Greenhouse:precisionaq",
           "origin": "seeded",
           "ok": true,
-          "count": 41
+          "count": 40
         }
       ],
-      "jobsSeen": 41,
+      "jobsSeen": 40,
       "rejected": {
         "outside firm scope (econ)": 14,
-        "not an internship or entry-level role": 12,
+        "not an internship or entry-level role": 11,
         "non-economics function": 14
       },
       "matches": [
@@ -3165,14 +3258,16 @@
       "category": "Health Economics & HEOR",
       "boards": [
         {
-          "source": "workday:iqvia.wd1.myworkdayjobs.com/IQVIA",
+          "source": "Workday:iqvia/IQVIA",
           "origin": "seeded",
-          "ok": false,
-          "count": 0
+          "ok": true,
+          "count": 20
         }
       ],
-      "jobsSeen": 0,
-      "rejected": {},
+      "jobsSeen": 20,
+      "rejected": {
+        "outside firm scope (heor|health economics|outcomes research|market access|real world)": 20
+      },
       "matches": []
     },
     {
@@ -3191,12 +3286,12 @@
           "source": "Lever:avalerehealth",
           "origin": "seeded",
           "ok": true,
-          "count": 62
+          "count": 60
         }
       ],
-      "jobsSeen": 62,
+      "jobsSeen": 60,
       "rejected": {
-        "not an internship or entry-level role": 52,
+        "not an internship or entry-level role": 50,
         "non-economics function": 10
       },
       "matches": []
@@ -3257,12 +3352,12 @@
           "source": "Workday:trinitylifesciences/Trinity",
           "origin": "seeded",
           "ok": true,
-          "count": 58
+          "count": 60
         }
       ],
-      "jobsSeen": 58,
+      "jobsSeen": 60,
       "rejected": {
-        "outside firm scope (\\bvap\\b|value|access|pricing|heor|outcomes|evidence|health economics)": 28,
+        "outside firm scope (\\bvap\\b|value|access|pricing|heor|outcomes|evidence|health economics)": 30,
         "non-economics function": 4,
         "not an internship or entry-level role": 15,
         "non-economics practice": 11
@@ -3446,19 +3541,14 @@
       "category": "Macro & Economic Research",
       "boards": [
         {
-          "source": "Workday:spgi/SPGI_Careers",
+          "source": "workday:spgi.wd5.myworkdayjobs.com/SPGI_Careers",
           "origin": "seeded",
-          "ok": true,
-          "count": 20
+          "ok": false,
+          "count": 0
         }
       ],
-      "jobsSeen": 20,
-      "rejected": {
-        "outside firm scope (econom)": 14,
-        "not an internship or entry-level role": 1,
-        "non-economics function": 2,
-        "non-economics practice": 3
-      },
+      "jobsSeen": 0,
+      "rejected": {},
       "matches": []
     }
   ]

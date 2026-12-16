@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-12-15T10:42:47.130Z",
+  "scannedAt": "2026-12-16T06:25:59.796Z",
   "companies": [
     "Analysis Group",
     "Cornerstone Research",
@@ -238,15 +238,29 @@
     {
       "company": "Analysis Group",
       "category": "Litigation, Antitrust & Damages",
-      "resolvedBoards": [],
-      "failedSeededBoards": [
-        "icims:analystcareers-analysisgroup",
-        "icims:associatecareers-analysisgroup"
+      "resolvedBoards": [
+        {
+          "source": "iCIMS:analystcareers-analysisgroup",
+          "origin": "seeded",
+          "ok": true,
+          "count": 12
+        },
+        {
+          "source": "iCIMS:associatecareers-analysisgroup",
+          "origin": "seeded",
+          "ok": true,
+          "count": 8
+        }
       ],
-      "jobsSeen": 0,
-      "relevantInternships": 0,
-      "entryLevelRoles": 0,
-      "rejectedByReason": {}
+      "failedSeededBoards": [],
+      "jobsSeen": 20,
+      "relevantInternships": 11,
+      "entryLevelRoles": 4,
+      "rejectedByReason": {
+        "non-economics practice": 1,
+        "not an internship or entry-level role": 2,
+        "PhD/MBA/JD-only": 2
+      }
     },
     {
       "company": "Cornerstone Research",
@@ -415,18 +429,18 @@
           "source": "Workday:fticonsulting/FTIConsultingCareers",
           "origin": "seeded",
           "ok": true,
-          "count": 223
+          "count": 227
         }
       ],
       "failedSeededBoards": [],
-      "jobsSeen": 223,
+      "jobsSeen": 227,
       "relevantInternships": 4,
       "entryLevelRoles": 0,
       "rejectedByReason": {
-        "non-economics practice": 81,
-        "outside firm scope (econ)": 73,
-        "not an internship or entry-level role": 21,
-        "non-economics function": 44
+        "outside firm scope (econ)": 74,
+        "non-economics practice": 82,
+        "non-economics function": 46,
+        "not an internship or entry-level role": 21
       }
     },
     {
@@ -456,17 +470,17 @@
           "source": "Greenhouse:secretariatadvisorsllc",
           "origin": "seeded",
           "ok": true,
-          "count": 81
+          "count": 82
         }
       ],
       "failedSeededBoards": [
         "workday:secretariat.wd5.myworkdayjobs.com/Secretariat_careers"
       ],
-      "jobsSeen": 81,
+      "jobsSeen": 82,
       "relevantInternships": 4,
       "entryLevelRoles": 0,
       "rejectedByReason": {
-        "non-economics practice": 47,
+        "non-economics practice": 48,
         "not an internship or entry-level role": 28,
         "non-economics function": 2
       }
@@ -489,18 +503,18 @@
           "source": "Workday:ankura/Ankura",
           "origin": "seeded",
           "ok": true,
-          "count": 60
+          "count": 20
         }
       ],
       "failedSeededBoards": [],
-      "jobsSeen": 60,
-      "relevantInternships": 2,
-      "entryLevelRoles": 3,
+      "jobsSeen": 20,
+      "relevantInternships": 0,
+      "entryLevelRoles": 1,
       "rejectedByReason": {
-        "outside firm scope (econ)": 32,
-        "non-economics function": 7,
-        "non-economics practice": 14,
-        "not an internship or entry-level role": 2
+        "non-economics function": 5,
+        "non-economics practice": 4,
+        "outside firm scope (econ)": 9,
+        "not an internship or entry-level role": 1
       }
     },
     {
@@ -520,9 +534,9 @@
       "entryLevelRoles": 0,
       "rejectedByReason": {
         "non-economics function": 16,
-        "outside firm scope (econ)": 99,
+        "outside firm scope (econ)": 98,
         "not an internship or entry-level role": 21,
-        "non-economics practice": 14
+        "non-economics practice": 15
       }
     },
     {
@@ -552,20 +566,24 @@
       "category": "Transfer Pricing & Valuation",
       "resolvedBoards": [
         {
+          "source": "Workday:stout/Stout-Student-Careers",
+          "origin": "seeded",
+          "ok": true,
+          "count": 1
+        },
+        {
           "source": "Workday:stout/Stout-Careers",
           "origin": "seeded",
           "ok": true,
           "count": 20
         }
       ],
-      "failedSeededBoards": [
-        "workday:stout.wd5.myworkdayjobs.com/Stout-Student-Careers"
-      ],
-      "jobsSeen": 20,
+      "failedSeededBoards": [],
+      "jobsSeen": 21,
       "relevantInternships": 0,
       "entryLevelRoles": 0,
       "rejectedByReason": {
-        "outside firm scope (econ)": 10,
+        "outside firm scope (econ)": 11,
         "not an internship or entry-level role": 9,
         "non-economics function": 1
       }
@@ -674,15 +692,16 @@
           "source": "Ashby:resolution",
           "origin": "guessed",
           "ok": true,
-          "count": 2
+          "count": 3
         }
       ],
       "failedSeededBoards": [],
-      "jobsSeen": 2,
+      "jobsSeen": 3,
       "relevantInternships": 0,
       "entryLevelRoles": 0,
       "rejectedByReason": {
-        "not an internship or entry-level role": 2
+        "not an internship or entry-level role": 2,
+        "recruiting event / talent pool": 1
       }
     },
     {
@@ -1242,17 +1261,16 @@
           "source": "Pinpoint:careers.auroraer.com",
           "origin": "seeded",
           "ok": true,
-          "count": 78
+          "count": 77
         }
       ],
       "failedSeededBoards": [],
-      "jobsSeen": 78,
-      "relevantInternships": 3,
+      "jobsSeen": 77,
+      "relevantInternships": 2,
       "entryLevelRoles": 3,
       "rejectedByReason": {
-        "not an internship or entry-level role": 65,
-        "non-economics function": 6,
-        "non-economics practice": 1
+        "not an internship or entry-level role": 66,
+        "non-economics function": 6
       }
     },
     {
@@ -1519,16 +1537,16 @@
           "source": "Greenhouse:baringa",
           "origin": "guessed",
           "ok": true,
-          "count": 95
+          "count": 96
         }
       ],
       "failedSeededBoards": [],
-      "jobsSeen": 95,
+      "jobsSeen": 96,
       "relevantInternships": 0,
       "entryLevelRoles": 0,
       "rejectedByReason": {
         "non-economics function": 5,
-        "outside firm scope (econ)": 75,
+        "outside firm scope (econ)": 76,
         "not an internship or entry-level role": 5,
         "non-economics practice": 7,
         "recruiting event / talent pool": 3
@@ -2022,38 +2040,29 @@
           "source": "Oracle:egpy/JoinAbt",
           "origin": "seeded",
           "ok": true,
-          "count": 27
+          "count": 25
         }
       ],
       "failedSeededBoards": [],
-      "jobsSeen": 27,
+      "jobsSeen": 25,
       "relevantInternships": 0,
       "entryLevelRoles": 0,
       "rejectedByReason": {
-        "outside firm scope (econ)": 26,
+        "outside firm scope (econ)": 24,
         "non-economics function": 1
       }
     },
     {
       "company": "ICF",
       "category": "Policy & Research Economics",
-      "resolvedBoards": [
-        {
-          "source": "Workday:icf/ICFExternal_Career_Site",
-          "origin": "seeded",
-          "ok": true,
-          "count": 20
-        }
+      "resolvedBoards": [],
+      "failedSeededBoards": [
+        "workday:icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site"
       ],
-      "failedSeededBoards": [],
-      "jobsSeen": 20,
+      "jobsSeen": 0,
       "relevantInternships": 0,
       "entryLevelRoles": 0,
-      "rejectedByReason": {
-        "outside firm scope (econ)": 18,
-        "non-economics function": 1,
-        "not an internship or entry-level role": 1
-      }
+      "rejectedByReason": {}
     },
     {
       "company": "Industrial Economics (IEc)",
@@ -2082,16 +2091,16 @@
           "source": "Lever:erg",
           "origin": "seeded",
           "ok": true,
-          "count": 55
+          "count": 53
         }
       ],
       "failedSeededBoards": [],
-      "jobsSeen": 55,
+      "jobsSeen": 53,
       "relevantInternships": 0,
       "entryLevelRoles": 1,
       "rejectedByReason": {
-        "not an internship or entry-level role": 40,
-        "non-economics function": 13,
+        "not an internship or entry-level role": 39,
+        "non-economics function": 12,
         "non-economics practice": 1
       }
     },
@@ -2133,16 +2142,16 @@
           "source": "Greenhouse:americaninstitutesforresearch",
           "origin": "guessed",
           "ok": true,
-          "count": 22
+          "count": 25
         }
       ],
       "failedSeededBoards": [],
-      "jobsSeen": 22,
+      "jobsSeen": 25,
       "relevantInternships": 0,
       "entryLevelRoles": 0,
       "rejectedByReason": {
-        "not an internship or entry-level role": 16,
-        "outside firm scope (econ)": 6
+        "outside firm scope (econ)": 9,
+        "not an internship or entry-level role": 16
       }
     },
     {
@@ -2160,14 +2169,23 @@
     {
       "company": "The Cadmus Group",
       "category": "Energy & Environmental Economics",
-      "resolvedBoards": [],
-      "failedSeededBoards": [
-        "icims:careers-cadmusgroup"
+      "resolvedBoards": [
+        {
+          "source": "iCIMS:careers-cadmusgroup",
+          "origin": "seeded",
+          "ok": true,
+          "count": 35
+        }
       ],
-      "jobsSeen": 0,
+      "failedSeededBoards": [],
+      "jobsSeen": 35,
       "relevantInternships": 0,
       "entryLevelRoles": 0,
-      "rejectedByReason": {}
+      "rejectedByReason": {
+        "non-economics practice": 1,
+        "outside firm scope (econ)": 32,
+        "non-economics function": 2
+      }
     },
     {
       "company": "Chemonics International",
@@ -2303,15 +2321,15 @@
           "source": "Lever:economicmodeling",
           "origin": "seeded",
           "ok": true,
-          "count": 22
+          "count": 21
         }
       ],
       "failedSeededBoards": [],
-      "jobsSeen": 22,
+      "jobsSeen": 21,
       "relevantInternships": 0,
       "entryLevelRoles": 1,
       "rejectedByReason": {
-        "outside firm scope (econ)": 14,
+        "outside firm scope (econ)": 13,
         "non-economics function": 4,
         "not an internship or entry-level role": 1,
         "recruiting event / talent pool": 2
@@ -2665,23 +2683,23 @@
           "source": "Oracle:ehzq/CX_1",
           "origin": "seeded",
           "ok": true,
-          "count": 160
+          "count": 158
         },
         {
           "source": "Oracle:ehzq/CX_4",
           "origin": "seeded",
           "ok": true,
-          "count": 159
+          "count": 157
         }
       ],
       "failedSeededBoards": [],
-      "jobsSeen": 319,
+      "jobsSeen": 315,
       "relevantInternships": 0,
       "entryLevelRoles": 0,
       "rejectedByReason": {
-        "outside firm scope (econ)": 252,
+        "non-economics function": 26,
         "non-economics practice": 39,
-        "non-economics function": 24,
+        "outside firm scope (econ)": 246,
         "not an internship or entry-level role": 4
       }
     },
@@ -2693,7 +2711,7 @@
           "source": "Oracle:ebqb/CX_1001",
           "origin": "seeded",
           "ok": true,
-          "count": 48
+          "count": 47
         },
         {
           "source": "Oracle:ebqb/BDOEntryLevelCareers",
@@ -2703,11 +2721,11 @@
         }
       ],
       "failedSeededBoards": [],
-      "jobsSeen": 699,
-      "relevantInternships": 6,
+      "jobsSeen": 698,
+      "relevantInternships": 4,
       "entryLevelRoles": 2,
       "rejectedByReason": {
-        "outside firm scope (econ)": 618,
+        "outside firm scope (econ)": 619,
         "non-economics practice": 13,
         "not an internship or entry-level role": 20,
         "non-economics function": 40
@@ -2831,30 +2849,37 @@
           "source": "Greenhouse:precisionaq",
           "origin": "seeded",
           "ok": true,
-          "count": 41
+          "count": 40
         }
       ],
       "failedSeededBoards": [],
-      "jobsSeen": 41,
+      "jobsSeen": 40,
       "relevantInternships": 1,
       "entryLevelRoles": 0,
       "rejectedByReason": {
         "outside firm scope (econ)": 14,
-        "not an internship or entry-level role": 12,
+        "not an internship or entry-level role": 11,
         "non-economics function": 14
       }
     },
     {
       "company": "IQVIA (HEOR)",
       "category": "Health Economics & HEOR",
-      "resolvedBoards": [],
-      "failedSeededBoards": [
-        "workday:iqvia.wd1.myworkdayjobs.com/IQVIA"
+      "resolvedBoards": [
+        {
+          "source": "Workday:iqvia/IQVIA",
+          "origin": "seeded",
+          "ok": true,
+          "count": 20
+        }
       ],
-      "jobsSeen": 0,
+      "failedSeededBoards": [],
+      "jobsSeen": 20,
       "relevantInternships": 0,
       "entryLevelRoles": 0,
-      "rejectedByReason": {}
+      "rejectedByReason": {
+        "outside firm scope (heor|health economics|outcomes research|market access|real world)": 20
+      }
     },
     {
       "company": "Evidera (Thermo Fisher)",
@@ -2874,15 +2899,15 @@
           "source": "Lever:avalerehealth",
           "origin": "seeded",
           "ok": true,
-          "count": 62
+          "count": 60
         }
       ],
       "failedSeededBoards": [],
-      "jobsSeen": 62,
+      "jobsSeen": 60,
       "relevantInternships": 0,
       "entryLevelRoles": 0,
       "rejectedByReason": {
-        "not an internship or entry-level role": 52,
+        "not an internship or entry-level role": 50,
         "non-economics function": 10
       }
     },
@@ -2954,15 +2979,15 @@
           "source": "Workday:trinitylifesciences/Trinity",
           "origin": "seeded",
           "ok": true,
-          "count": 58
+          "count": 60
         }
       ],
       "failedSeededBoards": [],
-      "jobsSeen": 58,
+      "jobsSeen": 60,
       "relevantInternships": 0,
       "entryLevelRoles": 0,
       "rejectedByReason": {
-        "outside firm scope (\\bvap\\b|value|access|pricing|heor|outcomes|evidence|health economics)": 28,
+        "outside firm scope (\\bvap\\b|value|access|pricing|heor|outcomes|evidence|health economics)": 30,
         "non-economics function": 4,
         "not an internship or entry-level role": 15,
         "non-economics practice": 11
@@ -3092,24 +3117,14 @@
     {
       "company": "S&P Global (Economics)",
       "category": "Macro & Economic Research",
-      "resolvedBoards": [
-        {
-          "source": "Workday:spgi/SPGI_Careers",
-          "origin": "seeded",
-          "ok": true,
-          "count": 20
-        }
+      "resolvedBoards": [],
+      "failedSeededBoards": [
+        "workday:spgi.wd5.myworkdayjobs.com/SPGI_Careers"
       ],
-      "failedSeededBoards": [],
-      "jobsSeen": 20,
+      "jobsSeen": 0,
       "relevantInternships": 0,
       "entryLevelRoles": 0,
-      "rejectedByReason": {
-        "outside firm scope (econom)": 14,
-        "not an internship or entry-level role": 1,
-        "non-economics function": 2,
-        "non-economics practice": 3
-      }
+      "rejectedByReason": {}
     }
   ]
 }

@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-15T10:44:31.473Z",
-  "scanStartedAt": "2026-12-15T10:43:20.188Z",
+  "generatedAt": "2026-12-16T06:27:38.645Z",
+  "scanStartedAt": "2026-12-16T06:26:16.098Z",
   "sourceRosterEntries": 232,
   "canonicalCompanies": 232,
   "counts": {
-    "matching-role-found": 16,
-    "confirmed-no-open-postings": 7,
-    "confirmed-openings-no-matching-role": 25,
-    "could-not-fully-verify": 184
+    "matching-role-found": 17,
+    "confirmed-no-open-postings": 8,
+    "confirmed-openings-no-matching-role": 29,
+    "could-not-fully-verify": 178
   },
   "companies": [
     {
@@ -16,14 +16,14 @@
         "Analysis Group"
       ],
       "category": "Litigation, Antitrust & Damages",
-      "status": "could-not-fully-verify",
+      "status": "matching-role-found",
       "careerPages": [
         "https://www.analysisgroup.com/careers/"
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 0,
-      "relevantRoles": 0
+      "jobsSeen": 15,
+      "relevantRoles": 2
     },
     {
       "company": "Cornerstone Research",
@@ -31,14 +31,14 @@
         "Cornerstone Research"
       ],
       "category": "Litigation, Antitrust & Damages",
-      "status": "confirmed-openings-no-matching-role",
+      "status": "matching-role-found",
       "careerPages": [
         "https://www.cornerstone.com/careers/analyst/"
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 0,
-      "relevantRoles": 0
+      "jobsSeen": 15,
+      "relevantRoles": 2
     },
     {
       "company": "Compass Lexecon",
@@ -185,7 +185,7 @@
       "careerPages": [
         "https://econone.com/careers/"
       ],
-      "livePages": 0,
+      "livePages": 1,
       "attemptedPages": 1,
       "jobsSeen": 0,
       "relevantRoles": 0
@@ -228,7 +228,7 @@
         "Ankura"
       ],
       "category": "Litigation, Antitrust & Damages",
-      "status": "matching-role-found",
+      "status": "confirmed-openings-no-matching-role",
       "careerPages": [
         "https://ankura.com/job-openings"
       ],
@@ -296,7 +296,7 @@
       ],
       "livePages": 2,
       "attemptedPages": 3,
-      "jobsSeen": 38,
+      "jobsSeen": 0,
       "relevantRoles": 0
     },
     {
@@ -311,7 +311,7 @@
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 18,
+      "jobsSeen": 40,
       "relevantRoles": 0
     },
     {
@@ -820,7 +820,7 @@
       ],
       "livePages": 1,
       "attemptedPages": 3,
-      "jobsSeen": 108,
+      "jobsSeen": 110,
       "relevantRoles": 0
     },
     {
@@ -959,7 +959,7 @@
       "careerPages": [
         "https://my.batestech.edu/"
       ],
-      "livePages": 1,
+      "livePages": 0,
       "attemptedPages": 1,
       "jobsSeen": 0,
       "relevantRoles": 0
@@ -974,7 +974,7 @@
       "careerPages": [
         "https://alvarezguitars.com/"
       ],
-      "livePages": 1,
+      "livePages": 0,
       "attemptedPages": 1,
       "jobsSeen": 0,
       "relevantRoles": 0
@@ -1123,7 +1123,7 @@
       "careerPages": [
         "https://londoneconomics.co.uk/recruitment/"
       ],
-      "livePages": 0,
+      "livePages": 1,
       "attemptedPages": 1,
       "jobsSeen": 0,
       "relevantRoles": 0
@@ -1155,8 +1155,8 @@
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 78,
-      "relevantRoles": 6
+      "jobsSeen": 77,
+      "relevantRoles": 5
     },
     {
       "company": "Cornwall Insight",
@@ -1211,7 +1211,7 @@
       "careerPages": [
         "https://diw-econ.de/en/career/"
       ],
-      "livePages": 0,
+      "livePages": 1,
       "attemptedPages": 1,
       "jobsSeen": 0,
       "relevantRoles": 0
@@ -1377,7 +1377,7 @@
       "careerPages": [
         "https://cebr.com/join-the-team/"
       ],
-      "livePages": 0,
+      "livePages": 1,
       "attemptedPages": 1,
       "jobsSeen": 0,
       "relevantRoles": 0
@@ -1422,7 +1422,7 @@
       "careerPages": [
         "https://volterrakirkland.com/"
       ],
-      "livePages": 1,
+      "livePages": 0,
       "attemptedPages": 1,
       "jobsSeen": 0,
       "relevantRoles": 0
@@ -1501,7 +1501,7 @@
       ],
       "livePages": 1,
       "attemptedPages": 3,
-      "jobsSeen": 45,
+      "jobsSeen": 46,
       "relevantRoles": 0
     },
     {
@@ -1518,7 +1518,7 @@
       ],
       "livePages": 3,
       "attemptedPages": 3,
-      "jobsSeen": 95,
+      "jobsSeen": 96,
       "relevantRoles": 0
     },
     {
@@ -1779,7 +1779,7 @@
       "careerPages": [
         "https://asktheref.org/"
       ],
-      "livePages": 1,
+      "livePages": 0,
       "attemptedPages": 1,
       "jobsSeen": 0,
       "relevantRoles": 0
@@ -1820,7 +1820,7 @@
       "careerPages": [
         "https://www.dkmedigroup.com/"
       ],
-      "livePages": 0,
+      "livePages": 1,
       "attemptedPages": 1,
       "jobsSeen": 0,
       "relevantRoles": 0
@@ -1848,7 +1848,7 @@
       "careerPages": [
         "https://steer.education/"
       ],
-      "livePages": 0,
+      "livePages": 1,
       "attemptedPages": 1,
       "jobsSeen": 0,
       "relevantRoles": 0
@@ -2072,7 +2072,7 @@
       "careerPages": [
         "https://incentaplus.com/"
       ],
-      "livePages": 0,
+      "livePages": 1,
       "attemptedPages": 1,
       "jobsSeen": 0,
       "relevantRoles": 0
@@ -2304,7 +2304,7 @@
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 22,
+      "jobsSeen": 25,
       "relevantRoles": 0
     },
     {
@@ -2330,13 +2330,13 @@
         "The Cadmus Group"
       ],
       "category": "Energy & Environmental Economics",
-      "status": "could-not-fully-verify",
+      "status": "confirmed-openings-no-matching-role",
       "careerPages": [
         "https://cadmusgroup.com/careers/",
         "https://cadmusgroup.com/search-careers/",
         "https://careers-cadmusgroup.icims.com/jobs/intro"
       ],
-      "livePages": 2,
+      "livePages": 3,
       "attemptedPages": 3,
       "jobsSeen": 0,
       "relevantRoles": 0
@@ -2456,7 +2456,7 @@
       "careerPages": [
         "https://www.keysermarston.com/careers/"
       ],
-      "livePages": 0,
+      "livePages": 1,
       "attemptedPages": 1,
       "jobsSeen": 0,
       "relevantRoles": 0
@@ -2585,7 +2585,7 @@
       "careerPages": [
         "https://econw.com/careers/"
       ],
-      "livePages": 0,
+      "livePages": 1,
       "attemptedPages": 1,
       "jobsSeen": 0,
       "relevantRoles": 0
@@ -2735,7 +2735,7 @@
       "careerPages": [
         "https://www.scottmadden.com/careers/"
       ],
-      "livePages": 0,
+      "livePages": 1,
       "attemptedPages": 1,
       "jobsSeen": 0,
       "relevantRoles": 0
@@ -2917,7 +2917,7 @@
       "careerPages": [
         "https://www.kpmguscareers.com/early-career/"
       ],
-      "livePages": 0,
+      "livePages": 1,
       "attemptedPages": 1,
       "jobsSeen": 0,
       "relevantRoles": 0
@@ -2951,7 +2951,7 @@
       "livePages": 1,
       "attemptedPages": 1,
       "jobsSeen": 651,
-      "relevantRoles": 4
+      "relevantRoles": 3
     },
     {
       "company": "RSM (Transfer Pricing)",
@@ -2963,7 +2963,7 @@
       "careerPages": [
         "https://jobs.rsmus.com/"
       ],
-      "livePages": 0,
+      "livePages": 1,
       "attemptedPages": 1,
       "jobsSeen": 0,
       "relevantRoles": 0
@@ -3021,7 +3021,7 @@
         "Andersen (Transfer Pricing)"
       ],
       "category": "Transfer Pricing & Valuation",
-      "status": "could-not-fully-verify",
+      "status": "confirmed-no-open-postings",
       "careerPages": [
         "https://careers.andersen.com/jobs/7462?lang=en-us"
       ],
@@ -3115,7 +3115,7 @@
         "https://www.kpmguscareers.com/early-career/",
         "https://www.kpmguscareers.com/job-search/"
       ],
-      "livePages": 1,
+      "livePages": 3,
       "attemptedPages": 3,
       "jobsSeen": 0,
       "relevantRoles": 0
@@ -3141,7 +3141,7 @@
         "IQVIA (HEOR)"
       ],
       "category": "Health Economics & HEOR",
-      "status": "could-not-fully-verify",
+      "status": "confirmed-openings-no-matching-role",
       "careerPages": [
         "https://jobs.iqvia.com/en",
         "https://iqvia.wd1.myworkdayjobs.com/IQVIA/"
@@ -3217,13 +3217,13 @@
         "Health Management Associates"
       ],
       "category": "Health Economics & HEOR",
-      "status": "could-not-fully-verify",
+      "status": "confirmed-openings-no-matching-role",
       "careerPages": [
         "https://www.healthmanagement.com/career-opportunities/"
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 0,
+      "jobsSeen": 6,
       "relevantRoles": 0
     },
     {
@@ -3247,13 +3247,13 @@
         "Lumanity"
       ],
       "category": "Health Economics & HEOR",
-      "status": "could-not-fully-verify",
+      "status": "confirmed-openings-no-matching-role",
       "careerPages": [
         "https://lumanity.com/careers/current-openings/"
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 0,
+      "jobsSeen": 55,
       "relevantRoles": 0
     },
     {
@@ -3266,9 +3266,9 @@
       "careerPages": [
         "https://www.xcenda.com/careers-student-programs"
       ],
-      "livePages": 1,
+      "livePages": 0,
       "attemptedPages": 1,
-      "jobsSeen": 20,
+      "jobsSeen": 0,
       "relevantRoles": 0
     },
     {
@@ -3344,7 +3344,7 @@
       ],
       "livePages": 2,
       "attemptedPages": 2,
-      "jobsSeen": 0,
+      "jobsSeen": 8,
       "relevantRoles": 0
     },
     {
@@ -3385,13 +3385,13 @@
         "Wakely Consulting Group"
       ],
       "category": "Health Economics & HEOR",
-      "status": "could-not-fully-verify",
+      "status": "confirmed-openings-no-matching-role",
       "careerPages": [
         "https://www.wakely.com/join-our-team/"
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 0,
+      "jobsSeen": 13,
       "relevantRoles": 0
     },
     {
@@ -3445,7 +3445,7 @@
         "S&P Global (Economics)"
       ],
       "category": "Macro & Economic Research",
-      "status": "confirmed-openings-no-matching-role",
+      "status": "could-not-fully-verify",
       "careerPages": [],
       "livePages": 0,
       "attemptedPages": 0,

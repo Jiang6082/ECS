@@ -1,35 +1,35 @@
 # ECS Latest Econ Consulting Scan
 
-Last updated: 2026-12-15T10:43:20.188Z
+Last updated: 2026-12-16T06:26:16.098Z
 
 ## Summary
 
 - Firms searched: 232
 - Career pages checked: 234
-- Current internship roles: 58
-- Entry-level analyst roles: 19 ([list](econ_entry_level_roles.md))
-- New stable job URLs since previous scan: 0
-- No longer present since previous scan: 0
-- Firms with matching roles: 16
-- Confirmed no open postings: 7
-- Openings but no matching role: 25
-- Could not fully verify: 184
+- Current internship roles: 68
+- Entry-level analyst roles: 22 ([list](econ_entry_level_roles.md))
+- New stable job URLs since previous scan: 1
+- No longer present since previous scan: 1
+- Firms with matching roles: 17
+- Confirmed no open postings: 8
+- Openings but no matching role: 29
+- Could not fully verify: 178
 
 ## Internships By Practice Area
 
-- Litigation, Antitrust & Damages: 40
+- Litigation, Antitrust & Damages: 52
 - Policy & Research Economics: 5
-- Energy & Environmental Economics: 4
-- Transfer Pricing & Valuation: 3
+- Energy & Environmental Economics: 3
 - Competition & Regulatory (Europe): 3
+- Transfer Pricing & Valuation: 2
 - Macro & Economic Research: 2
 - Health Economics & HEOR: 1
 
 ## New Roles Since Previous Scan
 
-### North America (0)
+### North America (1)
 
-_None._
+- **The Brattle Group** - [Summer Associate - 2027](https://job-boards.greenhouse.io/thebrattlegroup/jobs/4764485005) - Washington, District of Columbia, United States
 
 ### Europe (0)
 
@@ -65,7 +65,7 @@ _None._
 
 ## No Longer Present
 
-_None._
+- **Berkeley Research Group** - [Summer Economist- 2027](https://thinkbrg.wd5.myworkdayjobs.com/BRG_External_Career_Site/job/Washington-DC/Economist-Intern--2027_JR101164) - 2 Locations
 
 ## Full Reports
 
