@@ -1,17 +1,17 @@
 # New Econ Consulting Roles Since Last Run
 
-Previous scan: 2026-12-15T10:43:20.188Z
-Current scan: 2026-12-16T06:26:16.098Z
-Previous rows: 58
-Current rows: 68
-New stable job URLs: 1
-No longer present: 1
+Previous scan: 2026-12-16T06:26:16.098Z
+Current scan: 2026-12-16T21:38:01.212Z
+Previous rows: 68
+Current rows: 82
+New stable job URLs: 0
+No longer present: 2
 
 ## New Roles By Region
 
-### North America (1)
+### North America (0)
 
-- **The Brattle Group** - [Summer Associate - 2027](https://job-boards.greenhouse.io/thebrattlegroup/jobs/4764485005) - Washington, District of Columbia, United States - Confirmed official posting (Official ATS Greenhouse:thebrattlegroup)
+_None._
 
 ### Europe (0)
 
@@ -47,4 +47,5 @@ _None._
 
 ## No Longer Present
 
-- **Berkeley Research Group** - [Summer Economist- 2027](https://thinkbrg.wd5.myworkdayjobs.com/BRG_External_Career_Site/job/Washington-DC/Economist-Intern--2027_JR101164)
+- **Aurora Energy Research** - [Energy Modelling Intern (with preference for women)](https://careers.auroraer.com/en/postings/0cee7a3a-b797-4169-af07-4b78630a6c32)
+- **BDO (Transfer Pricing)** - [Tax Intern, Transfer Pricing - Summer 2027 (Boston)](https://ebqb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BDOEntryLevelCareers/job/11921)

@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-16T06:27:38.645Z",
-  "scanStartedAt": "2026-12-16T06:26:16.098Z",
+  "generatedAt": "2026-12-16T21:39:16.749Z",
+  "scanStartedAt": "2026-12-16T21:38:01.212Z",
   "sourceRosterEntries": 232,
   "canonicalCompanies": 232,
   "counts": {
-    "matching-role-found": 17,
+    "matching-role-found": 21,
     "confirmed-no-open-postings": 8,
-    "confirmed-openings-no-matching-role": 29,
-    "could-not-fully-verify": 178
+    "confirmed-openings-no-matching-role": 28,
+    "could-not-fully-verify": 175
   },
   "companies": [
     {
@@ -31,14 +31,14 @@
         "Cornerstone Research"
       ],
       "category": "Litigation, Antitrust & Damages",
-      "status": "matching-role-found",
+      "status": "confirmed-openings-no-matching-role",
       "careerPages": [
         "https://www.cornerstone.com/careers/analyst/"
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 15,
-      "relevantRoles": 2
+      "jobsSeen": 14,
+      "relevantRoles": 1
     },
     {
       "company": "Compass Lexecon",
@@ -76,7 +76,7 @@
         "NERA Economic Consulting"
       ],
       "category": "Litigation, Antitrust & Damages",
-      "status": "could-not-fully-verify",
+      "status": "matching-role-found",
       "careerPages": [
         "https://www.nera.com/open-roles.html"
       ],
@@ -151,7 +151,7 @@
         "Berkeley Research Group"
       ],
       "category": "Litigation, Antitrust & Damages",
-      "status": "could-not-fully-verify",
+      "status": "matching-role-found",
       "careerPages": [
         "https://www.thinkbrg.com/careers/early-careers/"
       ],
@@ -228,7 +228,7 @@
         "Ankura"
       ],
       "category": "Litigation, Antitrust & Damages",
-      "status": "confirmed-openings-no-matching-role",
+      "status": "matching-role-found",
       "careerPages": [
         "https://ankura.com/job-openings"
       ],
@@ -258,7 +258,7 @@
         "Guidehouse"
       ],
       "category": "Litigation, Antitrust & Damages",
-      "status": "could-not-fully-verify",
+      "status": "confirmed-openings-no-matching-role",
       "careerPages": [
         "https://guidehouse.com/careers/internship"
       ],
@@ -296,7 +296,7 @@
       ],
       "livePages": 2,
       "attemptedPages": 3,
-      "jobsSeen": 0,
+      "jobsSeen": 38,
       "relevantRoles": 0
     },
     {
@@ -305,13 +305,13 @@
         "Houlihan Lokey (Dispute Resolution Consulting)"
       ],
       "category": "Litigation, Antitrust & Damages",
-      "status": "could-not-fully-verify",
+      "status": "matching-role-found",
       "careerPages": [
         "https://hl.com/careers/"
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 40,
+      "jobsSeen": 78,
       "relevantRoles": 0
     },
     {
@@ -820,7 +820,7 @@
       ],
       "livePages": 1,
       "attemptedPages": 3,
-      "jobsSeen": 110,
+      "jobsSeen": 108,
       "relevantRoles": 0
     },
     {
@@ -1016,7 +1016,7 @@
         "Frontier Economics"
       ],
       "category": "Competition & Regulatory (Europe)",
-      "status": "confirmed-openings-no-matching-role",
+      "status": "matching-role-found",
       "careerPages": [
         "https://frontier.edu/"
       ],
@@ -1155,7 +1155,7 @@
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 77,
+      "jobsSeen": 73,
       "relevantRoles": 5
     },
     {
@@ -1518,7 +1518,7 @@
       ],
       "livePages": 3,
       "attemptedPages": 3,
-      "jobsSeen": 96,
+      "jobsSeen": 97,
       "relevantRoles": 0
     },
     {
@@ -2950,7 +2950,7 @@
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 651,
+      "jobsSeen": 652,
       "relevantRoles": 3
     },
     {
@@ -2965,7 +2965,7 @@
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 0,
+      "jobsSeen": 180,
       "relevantRoles": 0
     },
     {
@@ -3141,12 +3141,12 @@
         "IQVIA (HEOR)"
       ],
       "category": "Health Economics & HEOR",
-      "status": "confirmed-openings-no-matching-role",
+      "status": "could-not-fully-verify",
       "careerPages": [
         "https://jobs.iqvia.com/en",
         "https://iqvia.wd1.myworkdayjobs.com/IQVIA/"
       ],
-      "livePages": 0,
+      "livePages": 1,
       "attemptedPages": 2,
       "jobsSeen": 0,
       "relevantRoles": 0
@@ -3223,7 +3223,7 @@
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 6,
+      "jobsSeen": 7,
       "relevantRoles": 0
     },
     {
@@ -3253,7 +3253,7 @@
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 55,
+      "jobsSeen": 53,
       "relevantRoles": 0
     },
     {
@@ -3266,9 +3266,9 @@
       "careerPages": [
         "https://www.xcenda.com/careers-student-programs"
       ],
-      "livePages": 0,
+      "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 0,
+      "jobsSeen": 220,
       "relevantRoles": 0
     },
     {

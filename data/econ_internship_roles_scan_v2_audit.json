@@ -1,5 +1,5 @@
 {
-  "searchedAt": "2026-12-16T06:26:16.098Z",
+  "searchedAt": "2026-12-16T21:38:01.212Z",
   "companies": [
     "Analysis Group",
     "Cornerstone Research",
@@ -295,11 +295,11 @@
       "boards": [
         {
           "source": "iCIMS:datasciencecareers-analysisgroup",
-          "jobsSeen": 8
+          "jobsSeen": 7
         },
         {
           "source": "iCIMS:professionalcareers-analysisgroup",
-          "jobsSeen": 7
+          "jobsSeen": 8
         }
       ],
       "jobsSeen": 15,
@@ -334,7 +334,7 @@
         },
         {
           "source": "iCIMS:uguk-chire",
-          "jobsSeen": 1
+          "jobsSeen": 0
         },
         {
           "source": "iCIMS:ugbe-chire",
@@ -373,8 +373,8 @@
           "jobsSeen": 1
         }
       ],
-      "jobsSeen": 15,
-      "relevantRoles": 2
+      "jobsSeen": 14,
+      "relevantRoles": 1
     },
     {
       "company": "Compass Lexecon",
@@ -667,8 +667,13 @@
         ]
       },
       "unsupportedAts": [],
-      "boards": [],
-      "jobsSeen": 0,
+      "boards": [
+        {
+          "source": "Workday:stout/Stout-Experienced-Careers",
+          "jobsSeen": 38
+        }
+      ],
+      "jobsSeen": 38,
       "relevantRoles": 0
     },
     {
@@ -694,8 +699,13 @@
         ]
       },
       "unsupportedAts": [],
-      "boards": [],
-      "jobsSeen": 0,
+      "boards": [
+        {
+          "source": "Workday:stout/Stout-Experienced-Careers",
+          "jobsSeen": 38
+        }
+      ],
+      "jobsSeen": 38,
       "relevantRoles": 0
     },
     {
@@ -745,10 +755,14 @@
       "boards": [
         {
           "source": "Workday:hl/Lateral",
-          "jobsSeen": 40
+          "jobsSeen": 60
+        },
+        {
+          "source": "Workday:hl/Corporate",
+          "jobsSeen": 18
         }
       ],
-      "jobsSeen": 40,
+      "jobsSeen": 78,
       "relevantRoles": 0
     },
     {
@@ -1126,14 +1140,14 @@
       "boards": [
         {
           "source": "SmartRecruiters:JSHeldLLC",
-          "jobsSeen": 110
+          "jobsSeen": 108
         },
         {
           "source": "SmartRecruiters:external-referrals",
           "jobsSeen": 0
         }
       ],
-      "jobsSeen": 110,
+      "jobsSeen": 108,
       "relevantRoles": 0
     },
     {
@@ -1416,10 +1430,10 @@
       "boards": [
         {
           "source": "Pinpoint:auroraer.pinpointhq.com",
-          "jobsSeen": 77
+          "jobsSeen": 73
         }
       ],
-      "jobsSeen": 77,
+      "jobsSeen": 73,
       "relevantRoles": 5
     },
     {
@@ -1797,10 +1811,10 @@
       "boards": [
         {
           "source": "Greenhouse:baringa",
-          "jobsSeen": 96
+          "jobsSeen": 97
         }
       ],
-      "jobsSeen": 96,
+      "jobsSeen": 97,
       "relevantRoles": 0
     },
     {
@@ -2422,8 +2436,13 @@
         ]
       },
       "unsupportedAts": [],
-      "boards": [],
-      "jobsSeen": 0,
+      "boards": [
+        {
+          "source": "Workday:urban/Urban-Careers",
+          "jobsSeen": 6
+        }
+      ],
+      "jobsSeen": 6,
       "relevantRoles": 0
     },
     {
@@ -3081,10 +3100,10 @@
       "boards": [
         {
           "source": "Oracle:ebqb/BDOExperiencedCareers",
-          "jobsSeen": 651
+          "jobsSeen": 652
         }
       ],
-      "jobsSeen": 651,
+      "jobsSeen": 652,
       "relevantRoles": 3
     },
     {
@@ -3102,8 +3121,13 @@
         ]
       },
       "unsupportedAts": [],
-      "boards": [],
-      "jobsSeen": 0,
+      "boards": [
+        {
+          "source": "Workday:rsm/RSMCareers",
+          "jobsSeen": 180
+        }
+      ],
+      "jobsSeen": 180,
       "relevantRoles": 0
     },
     {
@@ -3314,8 +3338,8 @@
       "company": "IQVIA (HEOR)",
       "pageUrl": "https://iqvia.wd1.myworkdayjobs.com/IQVIA/",
       "resolvedUrl": "https://iqvia.wd1.myworkdayjobs.com/IQVIA/",
-      "pageOk": false,
-      "pageStatus": 429,
+      "pageOk": true,
+      "pageStatus": 200,
       "atsTokens": {
         "workday": [
           {
@@ -3402,10 +3426,10 @@
       "boards": [
         {
           "source": "iCIMS:careers-healthmanagement",
-          "jobsSeen": 6
+          "jobsSeen": 7
         }
       ],
-      "jobsSeen": 6,
+      "jobsSeen": 7,
       "relevantRoles": 0
     },
     {
@@ -3437,30 +3461,42 @@
       "boards": [
         {
           "source": "iCIMS:uscareers-lumanity",
-          "jobsSeen": 29
+          "jobsSeen": 28
         },
         {
           "source": "iCIMS:emeacareers-lumanity",
-          "jobsSeen": 26
+          "jobsSeen": 25
         },
         {
           "source": "iCIMS:earlycareer-lumanity",
           "jobsSeen": 0
         }
       ],
-      "jobsSeen": 55,
+      "jobsSeen": 53,
       "relevantRoles": 0
     },
     {
       "company": "Xcenda (Cencora)",
       "pageUrl": "https://www.xcenda.com/careers-student-programs",
-      "resolvedUrl": "https://www.xcenda.com/careers-student-programs",
-      "pageOk": false,
-      "pageStatus": 0,
-      "atsTokens": {},
+      "resolvedUrl": "https://www.cencora.com/initiatives/pharma/mahc-student-programs",
+      "pageOk": true,
+      "pageStatus": 200,
+      "atsTokens": {
+        "workday": [
+          {
+            "host": "myhrabc.wd5.myworkdayjobs.com",
+            "site": "Global"
+          }
+        ]
+      },
       "unsupportedAts": [],
-      "boards": [],
-      "jobsSeen": 0,
+      "boards": [
+        {
+          "source": "Workday:myhrabc/Global",
+          "jobsSeen": 220
+        }
+      ],
+      "jobsSeen": 220,
       "relevantRoles": 0
     },
     {

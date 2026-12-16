@@ -1,11 +1,15 @@
 # Closed / Removed Roles History
 
-Total closures recorded: 132
-Last updated: 2026-12-16T06:26:16.098Z
+Total closures recorded: 133
+Last updated: 2026-12-16T21:38:01.212Z
 
 Each role below was present in an earlier scan and absent in a later one. "Detected closed" is the first scan that no longer saw the posting; it actually came down sometime between the previous scan and that one. Roles later seen open again are annotated as reopened.
 
 ## Closures By Date Detected
+
+### 2026-12-16 (1)
+
+- **Aurora Energy Research** - [Energy Modelling Intern (with preference for women)](https://careers.auroraer.com/en/postings/0cee7a3a-b797-4169-af07-4b78630a6c32) - São Paulo, Brazil
 
 ### 2026-12-11 (1)
 
