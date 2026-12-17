@@ -1,11 +1,11 @@
 # New Econ Consulting Roles Since Last Run
 
-Previous scan: 2026-12-16T06:26:16.098Z
-Current scan: 2026-12-16T21:38:01.212Z
-Previous rows: 68
-Current rows: 82
-New stable job URLs: 0
-No longer present: 2
+Previous scan: 2026-12-16T21:38:01.212Z
+Current scan: 2026-12-17T18:18:12.719Z
+Previous rows: 82
+Current rows: 53
+New stable job URLs: 1
+No longer present: 3
 
 ## New Roles By Region
 
@@ -41,11 +41,12 @@ _None._
 
 _None._
 
-### Remote / Unspecified (0)
+### Remote / Unspecified (1)
 
-_None._
+- **Berkeley Research Group** - [Summer Economist- 2027](https://thinkbrg.wd5.myworkdayjobs.com/BRG_External_Career_Site/job/Washington-DC/Economist-Intern--2027_JR101164) - 2 Locations - Confirmed official posting (Official ATS Workday:thinkbrg/BRG_External_Career_Site)
 
 ## No Longer Present
 
-- **Aurora Energy Research** - [Energy Modelling Intern (with preference for women)](https://careers.auroraer.com/en/postings/0cee7a3a-b797-4169-af07-4b78630a6c32)
-- **BDO (Transfer Pricing)** - [Tax Intern, Transfer Pricing - Summer 2027 (Boston)](https://ebqb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BDOEntryLevelCareers/job/11921)
+- **Compass Lexecon** - [Intern | Competition Practice | Milan](https://fticonsulting.wd108.myworkdayjobs.com/CompassLexeconCareers/job/Milan-Italy/Intern---Competition-Practice---Milan_JR261355)
+- **Cornerstone Research** - [Summer Analyst, London](https://uguk-chire.icims.com/jobs/4088/job)
+- **Charles River Associates** - [[2028 graduates] Intern (Antitrust & Competition Economics Practice) - Summer 2027](https://job-boards.greenhouse.io/charlesriverassociates/jobs/8186451)

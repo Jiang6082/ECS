@@ -1,26 +1,26 @@
 # ECS Latest Econ Consulting Scan
 
-Last updated: 2026-12-16T21:38:01.212Z
+Last updated: 2026-12-17T18:18:12.719Z
 
 ## Summary
 
 - Firms searched: 232
 - Career pages checked: 234
-- Current internship roles: 82
-- Entry-level analyst roles: 30 ([list](econ_entry_level_roles.md))
-- New stable job URLs since previous scan: 0
-- No longer present since previous scan: 2
-- Firms with matching roles: 21
-- Confirmed no open postings: 8
-- Openings but no matching role: 28
-- Could not fully verify: 175
+- Current internship roles: 53
+- Entry-level analyst roles: 17 ([list](econ_entry_level_roles.md))
+- New stable job URLs since previous scan: 1
+- No longer present since previous scan: 3
+- Firms with matching roles: 16
+- Confirmed no open postings: 7
+- Openings but no matching role: 27
+- Could not fully verify: 182
 
 ## Internships By Practice Area
 
-- Litigation, Antitrust & Damages: 63
-- Competition & Regulatory (Europe): 6
+- Litigation, Antitrust & Damages: 37
 - Policy & Research Economics: 5
 - Energy & Environmental Economics: 3
+- Competition & Regulatory (Europe): 3
 - Transfer Pricing & Valuation: 2
 - Macro & Economic Research: 2
 - Health Economics & HEOR: 1
@@ -59,14 +59,15 @@ _None._
 
 _None._
 
-### Remote / Unspecified (0)
+### Remote / Unspecified (1)
 
-_None._
+- **Berkeley Research Group** - [Summer Economist- 2027](https://thinkbrg.wd5.myworkdayjobs.com/BRG_External_Career_Site/job/Washington-DC/Economist-Intern--2027_JR101164) - 2 Locations
 
 ## No Longer Present
 
-- **Aurora Energy Research** - [Energy Modelling Intern (with preference for women)](https://careers.auroraer.com/en/postings/0cee7a3a-b797-4169-af07-4b78630a6c32) - São Paulo, Brazil
-- **BDO (Transfer Pricing)** - [Tax Intern, Transfer Pricing - Summer 2027 (Boston)](https://ebqb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BDOEntryLevelCareers/job/11921) - Boston, MA, United States
+- **Compass Lexecon** - [Intern | Competition Practice | Milan](https://fticonsulting.wd108.myworkdayjobs.com/CompassLexeconCareers/job/Milan-Italy/Intern---Competition-Practice---Milan_JR261355) - Milan, Italy
+- **Cornerstone Research** - [Summer Analyst, London](https://uguk-chire.icims.com/jobs/4088/job) - UK-London
+- **Charles River Associates** - [[2028 graduates] Intern (Antitrust & Competition Economics Practice) - Summer 2027](https://job-boards.greenhouse.io/charlesriverassociates/jobs/8186451) - London, United Kingdom
 
 ## Full Reports
 

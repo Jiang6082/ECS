@@ -1,11 +1,17 @@
 # Closed / Removed Roles History
 
-Total closures recorded: 133
-Last updated: 2026-12-16T21:38:01.212Z
+Total closures recorded: 136
+Last updated: 2026-12-17T18:18:12.719Z
 
 Each role below was present in an earlier scan and absent in a later one. "Detected closed" is the first scan that no longer saw the posting; it actually came down sometime between the previous scan and that one. Roles later seen open again are annotated as reopened.
 
 ## Closures By Date Detected
+
+### 2026-12-17 (3)
+
+- **Compass Lexecon** - [Intern | Competition Practice | Milan](https://fticonsulting.wd108.myworkdayjobs.com/CompassLexeconCareers/job/Milan-Italy/Intern---Competition-Practice---Milan_JR261355) - Milan, Italy
+- **Cornerstone Research** - [Summer Analyst, London](https://uguk-chire.icims.com/jobs/4088/job) - UK-London
+- **Charles River Associates** - [[2028 graduates] Intern (Antitrust & Competition Economics Practice) - Summer 2027](https://job-boards.greenhouse.io/charlesriverassociates/jobs/8186451) - London, United Kingdom
 
 ### 2026-12-16 (1)
 

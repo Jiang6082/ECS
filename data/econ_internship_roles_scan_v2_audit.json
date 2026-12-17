@@ -1,5 +1,5 @@
 {
-  "searchedAt": "2026-12-16T21:38:01.212Z",
+  "searchedAt": "2026-12-17T18:18:12.719Z",
   "companies": [
     "Analysis Group",
     "Cornerstone Research",
@@ -292,18 +292,9 @@
         ]
       },
       "unsupportedAts": [],
-      "boards": [
-        {
-          "source": "iCIMS:datasciencecareers-analysisgroup",
-          "jobsSeen": 7
-        },
-        {
-          "source": "iCIMS:professionalcareers-analysisgroup",
-          "jobsSeen": 8
-        }
-      ],
-      "jobsSeen": 15,
-      "relevantRoles": 2
+      "boards": [],
+      "jobsSeen": 0,
+      "relevantRoles": 0
     },
     {
       "company": "Cornerstone Research",
@@ -327,54 +318,9 @@
         ]
       },
       "unsupportedAts": [],
-      "boards": [
-        {
-          "source": "iCIMS:ug-chire",
-          "jobsSeen": 0
-        },
-        {
-          "source": "iCIMS:uguk-chire",
-          "jobsSeen": 0
-        },
-        {
-          "source": "iCIMS:ugbe-chire",
-          "jobsSeen": 1
-        },
-        {
-          "source": "iCIMS:grad-chire",
-          "jobsSeen": 4
-        },
-        {
-          "source": "iCIMS:graduk-chire",
-          "jobsSeen": 3
-        },
-        {
-          "source": "iCIMS:gradbe-chire",
-          "jobsSeen": 3
-        },
-        {
-          "source": "iCIMS:corpadmin-chire",
-          "jobsSeen": 0
-        },
-        {
-          "source": "iCIMS:corpadminuk-chire",
-          "jobsSeen": 0
-        },
-        {
-          "source": "iCIMS:exp-chire",
-          "jobsSeen": 1
-        },
-        {
-          "source": "iCIMS:expuk-chire",
-          "jobsSeen": 1
-        },
-        {
-          "source": "iCIMS:expbe-chire",
-          "jobsSeen": 1
-        }
-      ],
-      "jobsSeen": 14,
-      "relevantRoles": 1
+      "boards": [],
+      "jobsSeen": 0,
+      "relevantRoles": 0
     },
     {
       "company": "Compass Lexecon",
@@ -667,13 +613,8 @@
         ]
       },
       "unsupportedAts": [],
-      "boards": [
-        {
-          "source": "Workday:stout/Stout-Experienced-Careers",
-          "jobsSeen": 38
-        }
-      ],
-      "jobsSeen": 38,
+      "boards": [],
+      "jobsSeen": 0,
       "relevantRoles": 0
     },
     {
@@ -699,13 +640,8 @@
         ]
       },
       "unsupportedAts": [],
-      "boards": [
-        {
-          "source": "Workday:stout/Stout-Experienced-Careers",
-          "jobsSeen": 38
-        }
-      ],
-      "jobsSeen": 38,
+      "boards": [],
+      "jobsSeen": 0,
       "relevantRoles": 0
     },
     {
@@ -733,36 +669,10 @@
       "resolvedUrl": "https://hl.com/careers/",
       "pageOk": true,
       "pageStatus": 200,
-      "atsTokens": {
-        "workday": [
-          {
-            "host": "hl.wd1.myworkdayjobs.com",
-            "site": "Campus"
-          },
-          {
-            "host": "hl.wd1.myworkdayjobs.com",
-            "site": "Lateral"
-          },
-          {
-            "host": "hl.wd1.myworkdayjobs.com",
-            "site": "Corporate"
-          }
-        ]
-      },
-      "unsupportedAts": [
-        "taleo"
-      ],
-      "boards": [
-        {
-          "source": "Workday:hl/Lateral",
-          "jobsSeen": 60
-        },
-        {
-          "source": "Workday:hl/Corporate",
-          "jobsSeen": 18
-        }
-      ],
-      "jobsSeen": 78,
+      "atsTokens": {},
+      "unsupportedAts": [],
+      "boards": [],
+      "jobsSeen": 0,
       "relevantRoles": 0
     },
     {
@@ -1140,14 +1050,14 @@
       "boards": [
         {
           "source": "SmartRecruiters:JSHeldLLC",
-          "jobsSeen": 108
+          "jobsSeen": 100
         },
         {
           "source": "SmartRecruiters:external-referrals",
           "jobsSeen": 0
         }
       ],
-      "jobsSeen": 108,
+      "jobsSeen": 100,
       "relevantRoles": 0
     },
     {
@@ -1214,8 +1124,8 @@
       "company": "ARPC",
       "pageUrl": "https://www.arpc.afrc.af.mil/Services/Assignments/",
       "resolvedUrl": "https://www.arpc.afrc.af.mil/Services/Assignments/",
-      "pageOk": false,
-      "pageStatus": 403,
+      "pageOk": true,
+      "pageStatus": 200,
       "atsTokens": {},
       "unsupportedAts": [],
       "boards": [],
@@ -1226,8 +1136,8 @@
       "company": "Bates Group",
       "pageUrl": "https://my.batestech.edu/",
       "resolvedUrl": "https://my.batestech.edu/",
-      "pageOk": false,
-      "pageStatus": 0,
+      "pageOk": true,
+      "pageStatus": 202,
       "atsTokens": {},
       "unsupportedAts": [],
       "boards": [],
@@ -1238,8 +1148,8 @@
       "company": "Alvarez & Marsal (Disputes & Investigations)",
       "pageUrl": "https://alvarezguitars.com/",
       "resolvedUrl": "https://alvarezguitars.com/",
-      "pageOk": false,
-      "pageStatus": 0,
+      "pageOk": true,
+      "pageStatus": 202,
       "atsTokens": {},
       "unsupportedAts": [],
       "boards": [],
@@ -1430,11 +1340,11 @@
       "boards": [
         {
           "source": "Pinpoint:auroraer.pinpointhq.com",
-          "jobsSeen": 73
+          "jobsSeen": 69
         }
       ],
-      "jobsSeen": 73,
-      "relevantRoles": 5
+      "jobsSeen": 69,
+      "relevantRoles": 6
     },
     {
       "company": "Cornwall Insight",
@@ -1455,9 +1365,9 @@
     {
       "company": "Swiss Economics",
       "pageUrl": "https://www.swiss-economics.ch/career.html",
-      "resolvedUrl": "https://www.swiss-economics.ch/career",
-      "pageOk": true,
-      "pageStatus": 200,
+      "resolvedUrl": "https://www.swiss-economics.ch/career.html",
+      "pageOk": false,
+      "pageStatus": 0,
       "atsTokens": {},
       "unsupportedAts": [],
       "boards": [],
@@ -1594,8 +1504,8 @@
       "company": "Perspective Economics",
       "pageUrl": "https://economicsperspective.com/",
       "resolvedUrl": "https://economicsperspective.com/",
-      "pageOk": true,
-      "pageStatus": 200,
+      "pageOk": false,
+      "pageStatus": 0,
       "atsTokens": {},
       "unsupportedAts": [],
       "boards": [],
@@ -1654,8 +1564,8 @@
       "company": "Volterra Partners",
       "pageUrl": "https://volterrakirkland.com/",
       "resolvedUrl": "https://volterrakirkland.com/",
-      "pageOk": false,
-      "pageStatus": 502,
+      "pageOk": true,
+      "pageStatus": 202,
       "atsTokens": {},
       "unsupportedAts": [],
       "boards": [],
@@ -1714,24 +1624,42 @@
       "company": "Analysys Mason",
       "pageUrl": "https://www.analysysmason.com/careers/",
       "resolvedUrl": "https://www.analysysmason.com/careers/",
-      "pageOk": false,
-      "pageStatus": 403,
-      "atsTokens": {},
+      "pageOk": true,
+      "pageStatus": 200,
+      "atsTokens": {
+        "smartrecruiters": [
+          "AnalysysMason1"
+        ]
+      },
       "unsupportedAts": [],
-      "boards": [],
-      "jobsSeen": 0,
+      "boards": [
+        {
+          "source": "SmartRecruiters:AnalysysMason1",
+          "jobsSeen": 46
+        }
+      ],
+      "jobsSeen": 46,
       "relevantRoles": 0
     },
     {
       "company": "Analysys Mason",
       "pageUrl": "https://www.analysysmason.com/careers/your-career-journey/",
       "resolvedUrl": "https://www.analysysmason.com/careers/your-career-journey/",
-      "pageOk": false,
-      "pageStatus": 403,
-      "atsTokens": {},
+      "pageOk": true,
+      "pageStatus": 200,
+      "atsTokens": {
+        "smartrecruiters": [
+          "AnalysysMason1"
+        ]
+      },
       "unsupportedAts": [],
-      "boards": [],
-      "jobsSeen": 0,
+      "boards": [
+        {
+          "source": "SmartRecruiters:AnalysysMason1",
+          "jobsSeen": 46
+        }
+      ],
+      "jobsSeen": 46,
       "relevantRoles": 0
     },
     {
@@ -1811,10 +1739,10 @@
       "boards": [
         {
           "source": "Greenhouse:baringa",
-          "jobsSeen": 97
+          "jobsSeen": 96
         }
       ],
-      "jobsSeen": 97,
+      "jobsSeen": 96,
       "relevantRoles": 0
     },
     {
@@ -1966,8 +1894,8 @@
       "company": "Oslo Economics",
       "pageUrl": "https://osloeconomics.no/category/jobb-i-oslo-economics/",
       "resolvedUrl": "https://osloeconomics.no/category/jobb-i-oslo-economics/",
-      "pageOk": true,
-      "pageStatus": 200,
+      "pageOk": false,
+      "pageStatus": 0,
       "atsTokens": {},
       "unsupportedAts": [],
       "boards": [],
@@ -1978,8 +1906,8 @@
       "company": "Oslo Economics",
       "pageUrl": "https://osloeconomics.no/en/about-us/jobs-in-oslo-economics/",
       "resolvedUrl": "https://osloeconomics.no/en/about-us/jobs-in-oslo-economics/",
-      "pageOk": true,
-      "pageStatus": 200,
+      "pageOk": false,
+      "pageStatus": 0,
       "atsTokens": {},
       "unsupportedAts": [],
       "boards": [],
@@ -2026,8 +1954,8 @@
       "company": "REF-E",
       "pageUrl": "https://asktheref.org/",
       "resolvedUrl": "https://asktheref.org/",
-      "pageOk": false,
-      "pageStatus": 0,
+      "pageOk": true,
+      "pageStatus": 202,
       "atsTokens": {},
       "unsupportedAts": [],
       "boards": [],
@@ -2350,27 +2278,11 @@
       "company": "RTI International",
       "pageUrl": "https://careers.rti.org/jobs",
       "resolvedUrl": "https://careers.rti.org/jobs",
-      "pageOk": true,
-      "pageStatus": 200,
-      "atsTokens": {
-        "icims": [
-          "globalcareers-rtiinc",
-          "uscareers-rtiinc"
-        ]
-      },
-      "unsupportedAts": [
-        "adp"
-      ],
-      "boards": [
-        {
-          "source": "iCIMS:globalcareers-rtiinc",
-          "jobsSeen": 0
-        },
-        {
-          "source": "iCIMS:uscareers-rtiinc",
-          "jobsSeen": 0
-        }
-      ],
+      "pageOk": false,
+      "pageStatus": 0,
+      "atsTokens": {},
+      "unsupportedAts": [],
+      "boards": [],
       "jobsSeen": 0,
       "relevantRoles": 0
     },
@@ -2415,10 +2327,10 @@
       "boards": [
         {
           "source": "Greenhouse:americaninstitutesforresearch",
-          "jobsSeen": 25
+          "jobsSeen": 27
         }
       ],
-      "jobsSeen": 25,
+      "jobsSeen": 27,
       "relevantRoles": 0
     },
     {
@@ -2509,8 +2421,8 @@
       "company": "The Cadmus Group",
       "pageUrl": "https://careers-cadmusgroup.icims.com/jobs/intro",
       "resolvedUrl": "https://careers-cadmusgroup.icims.com/jobs/intro",
-      "pageOk": true,
-      "pageStatus": 200,
+      "pageOk": false,
+      "pageStatus": 504,
       "atsTokens": {
         "icims": [
           "careers-cadmusgroup"
@@ -3100,10 +3012,10 @@
       "boards": [
         {
           "source": "Oracle:ebqb/BDOExperiencedCareers",
-          "jobsSeen": 652
+          "jobsSeen": 658
         }
       ],
-      "jobsSeen": 652,
+      "jobsSeen": 658,
       "relevantRoles": 3
     },
     {
@@ -3121,21 +3033,16 @@
         ]
       },
       "unsupportedAts": [],
-      "boards": [
-        {
-          "source": "Workday:rsm/RSMCareers",
-          "jobsSeen": 180
-        }
-      ],
-      "jobsSeen": 180,
+      "boards": [],
+      "jobsSeen": 0,
       "relevantRoles": 0
     },
     {
       "company": "Crowe (Transfer Pricing)",
       "pageUrl": "https://www.crowe.com/careers",
       "resolvedUrl": "https://www.crowe.com/careers",
-      "pageOk": false,
-      "pageStatus": 403,
+      "pageOk": true,
+      "pageStatus": 200,
       "atsTokens": {},
       "unsupportedAts": [],
       "boards": [],
@@ -3198,25 +3105,11 @@
       "company": "Andersen (Transfer Pricing)",
       "pageUrl": "https://careers.andersen.com/jobs/7462?lang=en-us",
       "resolvedUrl": "https://careers.andersen.com/jobs/7462?lang=en-us",
-      "pageOk": true,
-      "pageStatus": 200,
-      "atsTokens": {
-        "icims": [
-          "careersexp-andersentax",
-          "careerscampus-andersentax"
-        ]
-      },
+      "pageOk": false,
+      "pageStatus": 0,
+      "atsTokens": {},
       "unsupportedAts": [],
-      "boards": [
-        {
-          "source": "iCIMS:careersexp-andersentax",
-          "jobsSeen": 0
-        },
-        {
-          "source": "iCIMS:careerscampus-andersentax",
-          "jobsSeen": 0
-        }
-      ],
+      "boards": [],
       "jobsSeen": 0,
       "relevantRoles": 0
     },
@@ -3338,8 +3231,8 @@
       "company": "IQVIA (HEOR)",
       "pageUrl": "https://iqvia.wd1.myworkdayjobs.com/IQVIA/",
       "resolvedUrl": "https://iqvia.wd1.myworkdayjobs.com/IQVIA/",
-      "pageOk": true,
-      "pageStatus": 200,
+      "pageOk": false,
+      "pageStatus": 429,
       "atsTokens": {
         "workday": [
           {
@@ -3423,13 +3316,8 @@
         ]
       },
       "unsupportedAts": [],
-      "boards": [
-        {
-          "source": "iCIMS:careers-healthmanagement",
-          "jobsSeen": 7
-        }
-      ],
-      "jobsSeen": 7,
+      "boards": [],
+      "jobsSeen": 0,
       "relevantRoles": 0
     },
     {
@@ -3458,21 +3346,8 @@
         ]
       },
       "unsupportedAts": [],
-      "boards": [
-        {
-          "source": "iCIMS:uscareers-lumanity",
-          "jobsSeen": 28
-        },
-        {
-          "source": "iCIMS:emeacareers-lumanity",
-          "jobsSeen": 25
-        },
-        {
-          "source": "iCIMS:earlycareer-lumanity",
-          "jobsSeen": 0
-        }
-      ],
-      "jobsSeen": 53,
+      "boards": [],
+      "jobsSeen": 0,
       "relevantRoles": 0
     },
     {
@@ -3493,10 +3368,10 @@
       "boards": [
         {
           "source": "Workday:myhrabc/Global",
-          "jobsSeen": 220
+          "jobsSeen": 80
         }
       ],
-      "jobsSeen": 220,
+      "jobsSeen": 80,
       "relevantRoles": 0
     },
     {
@@ -3576,34 +3451,13 @@
     {
       "company": "RTI Health Solutions",
       "pageUrl": "https://careers.rti.org/",
-      "resolvedUrl": "https://careers.rti.org/careers-home",
-      "pageOk": true,
-      "pageStatus": 200,
-      "atsTokens": {
-        "icims": [
-          "globalcareers-rtiinc",
-          "uscareers-rtiinc",
-          "rtihs-rtiinc"
-        ]
-      },
-      "unsupportedAts": [
-        "adp"
-      ],
-      "boards": [
-        {
-          "source": "iCIMS:globalcareers-rtiinc",
-          "jobsSeen": 0
-        },
-        {
-          "source": "iCIMS:uscareers-rtiinc",
-          "jobsSeen": 0
-        },
-        {
-          "source": "iCIMS:rtihs-rtiinc",
-          "jobsSeen": 8
-        }
-      ],
-      "jobsSeen": 8,
+      "resolvedUrl": "https://careers.rti.org/",
+      "pageOk": false,
+      "pageStatus": 0,
+      "atsTokens": {},
+      "unsupportedAts": [],
+      "boards": [],
+      "jobsSeen": 0,
       "relevantRoles": 0
     },
     {
@@ -3666,13 +3520,8 @@
         ]
       },
       "unsupportedAts": [],
-      "boards": [
-        {
-          "source": "iCIMS:careers-wakely",
-          "jobsSeen": 13
-        }
-      ],
-      "jobsSeen": 13,
+      "boards": [],
+      "jobsSeen": 0,
       "relevantRoles": 0
     },
     {
