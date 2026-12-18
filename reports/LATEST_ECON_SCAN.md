@@ -1,23 +1,23 @@
 # ECS Latest Econ Consulting Scan
 
-Last updated: 2026-12-17T18:18:12.719Z
+Last updated: 2026-12-18T18:02:23.074Z
 
 ## Summary
 
 - Firms searched: 232
 - Career pages checked: 234
-- Current internship roles: 53
-- Entry-level analyst roles: 17 ([list](econ_entry_level_roles.md))
-- New stable job URLs since previous scan: 1
-- No longer present since previous scan: 3
+- Current internship roles: 57
+- Entry-level analyst roles: 24 ([list](econ_entry_level_roles.md))
+- New stable job URLs since previous scan: 0
+- No longer present since previous scan: 13
 - Firms with matching roles: 16
 - Confirmed no open postings: 7
-- Openings but no matching role: 27
-- Could not fully verify: 182
+- Openings but no matching role: 22
+- Could not fully verify: 187
 
 ## Internships By Practice Area
 
-- Litigation, Antitrust & Damages: 37
+- Litigation, Antitrust & Damages: 41
 - Policy & Research Economics: 5
 - Energy & Environmental Economics: 3
 - Competition & Regulatory (Europe): 3
@@ -59,15 +59,25 @@ _None._
 
 _None._
 
-### Remote / Unspecified (1)
+### Remote / Unspecified (0)
 
-- **Berkeley Research Group** - [Summer Economist- 2027](https://thinkbrg.wd5.myworkdayjobs.com/BRG_External_Career_Site/job/Washington-DC/Economist-Intern--2027_JR101164) - 2 Locations
+_None._
 
 ## No Longer Present
 
-- **Compass Lexecon** - [Intern | Competition Practice | Milan](https://fticonsulting.wd108.myworkdayjobs.com/CompassLexeconCareers/job/Milan-Italy/Intern---Competition-Practice---Milan_JR261355) - Milan, Italy
-- **Cornerstone Research** - [Summer Analyst, London](https://uguk-chire.icims.com/jobs/4088/job) - UK-London
-- **Charles River Associates** - [[2028 graduates] Intern (Antitrust & Competition Economics Practice) - Summer 2027](https://job-boards.greenhouse.io/charlesriverassociates/jobs/8186451) - London, United Kingdom
+- **Analysis Group** - [Analyst Intern - Health Care (HEOR, Epidemiology & Market Access) - Beijing (2027 Start Date)](https://analystcareers-analysisgroup.icims.com/jobs/3008/job) - FR-Paris
+- **Analysis Group** - [Analyst Intern - Health Care (HEOR, Epidemiology & Market Access) - Paris (2027 Start Date) / Stage - Analyste - Économie de la santé et épidémiologie - Paris (Date de début 2027)](https://analystcareers-analysisgroup.icims.com/jobs/3014/job) - UK-London
+- **Analysis Group** - [Associate Intern - Health Care (HEOR, Epidemiology & Market Access) - Montreal / Toronto (2027 Start Date) | Stage - Responsable de projets - Économie de la santé, biostatistique, et épidémiologie - Montréal / Toronto (Date de début 2027)](https://associatecareers-analysisgroup.icims.com/jobs/3066/job) - UK-London
+- **Analysis Group** - [Summer Analyst Intern - Accounting (2027 Start Date)](https://analystcareers-analysisgroup.icims.com/jobs/3021/job) - US-MA-Boston | US-CA-Los Angeles | US-CA-San Francisco | US-NY-New York
+- **Analysis Group** - [Summer Research Professional Intern-Health Care (HEOR, Epidemiology & Market Access) -Montreal/Toronto (2027 Start Date) | Stage d'été-Professionnel de recherche-Économie de la santé, biostatistique, et épidémiologie - Montréal/Toronto (Date de début 2027)](https://analystcareers-analysisgroup.icims.com/jobs/3065/job) - CN-Beijing
+- **Analysis Group** - [Analyst Intern - Generalist / Stage - Analyste - Généraliste - Paris (2027 Start Date)](https://analystcareers-analysisgroup.icims.com/jobs/3068/job) - FR-Paris
+- **Analysis Group** - [Analyst Intern - Generalist - Brussels (2027 Start Date)](https://analystcareers-analysisgroup.icims.com/jobs/3045/job) - CA-QC-Montreal | CA-ON-Toronto
+- **Analysis Group** - [Analyst Intern - Health Care (HEOR, Epidemiology & Market Access) - London (2027 Start Date)](https://analystcareers-analysisgroup.icims.com/jobs/3079/job) - UK-London
+- **Analysis Group** - [Associate Intern - Health Care (HEOR, Epidemiology & Market Access) - London (2027 Start Date)](https://associatecareers-analysisgroup.icims.com/jobs/3029/job) - London, UK
+- **Analysis Group** - [Summer Associate Intern - Health Care (HEOR, Epidemiology & Market Access) (2027 Start Date)](https://associatecareers-analysisgroup.icims.com/jobs/3067/job) - Boston, MA, US | Los Angeles, CA, US | New York, NY, US
+- **Analysis Group** - [Summer Analyst Intern - Health Care (HEOR, Epidemiology & Market Access) (2027 Start Date)](https://analystcareers-analysisgroup.icims.com/jobs/3064/job) - Boston, MA, US | Los Angeles, CA, US | New York, NY, US
+- **Analysis Group** - [Data Science Intern (Master's) - Boston (2027 Start Date)](https://datasciencecareers-analysisgroup.icims.com/jobs/3287/job) - US-MA-Boston
+- **Analysis Group** - [Data Science Intern (Master's) - Montreal (2027 Start Date) | Stage - Scientifique des données (diplôme de maîtrise) - Montréal (Date de début 2027)](https://datasciencecareers-analysisgroup.icims.com/jobs/3288/job) - CA-QC-Montreal
 
 ## Full Reports
 

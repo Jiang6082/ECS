@@ -1,10 +1,10 @@
 # Econ Consulting Internship Scan v2
 
-Scanned: 2026-12-17T18:18:12.719Z
+Scanned: 2026-12-18T18:02:23.074Z
 Firms searched: 232
 Career pages checked: 234
-Internship roles/leads retained: 53
-Entry-level analyst roles (separate report): 17
+Internship roles/leads retained: 57
+Entry-level analyst roles (separate report): 24
 
 Scope: litigation/antitrust economics, competition & regulatory economics, policy & research economics, energy economics, transfer pricing & valuation, Big-4 economics practices, health economics / HEOR, and macro research consultancies. Target: internships, summer analyst/associate/consultant programs, placements and vacation schemes for the 2027 cycle (undated postings kept).
 
@@ -15,8 +15,14 @@ Status guide:
 
 ## Roles And Leads By Region
 
-### North America (26)
+### North America (32)
 
+- **Ankura** - [University Intern, Disputes & Economics](https://ankura.wd5.myworkdayjobs.com/Ankura/job/Los-Angeles-CA/University-Intern--Disputes---Economics_R104987) - Los Angeles, CA - Confirmed official posting (Official ATS Workday:ankura/Ankura): timing not stated in title
+- **Ankura** - [University Intern, Disputes & Economics - Financial Services Disputes](https://ankura.wd5.myworkdayjobs.com/Ankura/job/New-York-NY/University-Intern--Disputes---Economics---Financial-Services-Disputes_R104995) - New York, NY - Confirmed official posting (Official ATS Workday:ankura/Ankura): timing not stated in title
+- **Ankura** - [University Intern, Disputes & Economics - Financial Services Disputes](https://ankura.wd5.myworkdayjobs.com/Ankura/job/Washington-DC/University-Intern--Disputes---Economics---Financial-Services-Disputes_R104993) - Washington D.C. - Confirmed official posting (Official ATS Workday:ankura/Ankura): timing not stated in title
+- **Ankura** - [University Intern, Disputes & Economics - Healthcare and Life Sciences](https://ankura.wd5.myworkdayjobs.com/Ankura/job/Chicago-IL/University-Intern--Disputes---Economics---Healthcare-and-Life-Sciences_R104974) - Chicago, IL - Confirmed official posting (Official ATS Workday:ankura/Ankura): timing not stated in title
+- **Ankura** - [University Intern, Disputes & Economics - Healthcare and Life Sciences](https://ankura.wd5.myworkdayjobs.com/Ankura/job/Washington-DC/University-Intern--Disputes---Economics---Healthcare-and-Life-Sciences_R104981) - Washington D.C. - Confirmed official posting (Official ATS Workday:ankura/Ankura): timing not stated in title
+- **Ankura** - [University Intern, Disputes & Economics - Valuation & Transaction Advisory](https://ankura.wd5.myworkdayjobs.com/Ankura/job/Chicago-IL/University-Intern--Disputes---Economics---Valuation---Transaction-Advisory_R104985) - Chicago, IL - Confirmed official posting (Official ATS Workday:ankura/Ankura): timing not stated in title
 - **BDO (Transfer Pricing)** - [Advisory Intern, Forensics, Claims Recovery - Summer 2027 (Chicago, Dallas, Grand Rapids)](https://ebqb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BDOEntryLevelCareers/job/13676) - Chicago, IL, United States; Dallas, TX, United States; Grand Rapids, MI, United States; Houston, TX, United States - Confirmed official posting (Official ATS Oracle:ebqb/BDOEntryLevelCareers): timing: Summer 2027
 - **BDO (Transfer Pricing)** - [Tax Intern, Transfer Pricing - Summer 2027 (Dallas)](https://ebqb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BDOEntryLevelCareers/job/13832) - Dallas, TX, United States - Confirmed official posting (Official ATS Oracle:ebqb/BDOEntryLevelCareers): timing: Summer 2027
 - **Charles River Associates** - [(2028 Bachelor's/Master's graduates) Accounting/Business/Finance Consulting Analyst/Associate Intern (Summer 2027)](https://job-boards.greenhouse.io/charlesriverassociates/jobs/8160288) - Boston, MA, United States - Confirmed official posting (Official ATS Greenhouse:charlesriverassociates): timing: Summer 2027; graduation years mentioned: 2027, 2028
@@ -81,10 +87,9 @@ _None._
 
 _None._
 
-### South America (2)
+### South America (1)
 
 - **Aurora Energy Research** - [Energy Research Intern (with preference for women)](https://careers.auroraer.com/en/postings/4a7d9277-c38e-4a4f-b652-47f7705d0136) - São Paulo, Brazil - Confirmed official posting (Official ATS Pinpoint:careers.auroraer.com): timing not stated in title
-- **FTI Consulting (Economic Consulting)** - [Intern, Economic Consulting](https://fticonsulting.wd108.myworkdayjobs.com/FTIConsultingCareers/job/Bogota-Colombia/Intern--Economic-Consulting_JR261985) - Bogota, Colombia - Confirmed official posting (Official ATS Workday:fticonsulting/FTIConsultingCareers): timing not stated in title
 
 ### Africa (0)
 
@@ -94,9 +99,8 @@ _None._
 
 _None._
 
-### Remote / Unspecified (2)
+### Remote / Unspecified (1)
 
-- **Berkeley Research Group** - [Summer Economist- 2027](https://thinkbrg.wd5.myworkdayjobs.com/BRG_External_Career_Site/job/Washington-DC/Economist-Intern--2027_JR101164) - 2 Locations - Confirmed official posting (Official ATS Workday:thinkbrg/BRG_External_Career_Site): timing: 2027
 - **Oxford Economics** - [Junior Analyst, APAC Healthcare Strategic Insights (Internship)](https://careers.oxfordeconomics.com/en/postings/99b7d294-5300-4554-b954-86682a0ba927) - Remote - Confirmed official posting (Official ATS Pinpoint:careers.oxfordeconomics.com): timing not stated in title
 
 ## Confirmed: Enumerated Source Reports No Open Postings
@@ -115,8 +119,6 @@ _None._
 - Acumen
 - AlixPartners
 - Analysys Mason
-- Ankura
-- Avalere Health
 - Axiom Economics
 - Baringa
 - Cornerstone Research
@@ -130,14 +132,11 @@ _None._
 - J.S. Held
 - Lightcast
 - Nous Group
-- PwC (Economics / Transfer Pricing / Forensics)
 - SEO Amsterdam Economics
 - Stanford Consulting Group
 - Stout
 - Synapse Energy Economics
 - Trinity Life Sciences
-- Urban Institute
-- Wood Mackenzie
 
 ## Unverified: Could Not Fully Enumerate
 
@@ -158,6 +157,7 @@ No official source was enumerated (email-only applications, unsupported ATS, or 
 - Applied Economics Consulting Group
 - Ashenfelter & Ashmore
 - Asia Competition Associates
+- Avalere Health
 - BAE Urban Economics
 - BAK Economics
 - BERL
@@ -166,6 +166,7 @@ No official source was enumerated (email-only applications, unsupported ATS, or 
 - Bates Group
 - Bates White
 - Beacon Economics
+- Berkeley Research Group
 - BiGGAR Economics
 - Broadstreet HEOR
 - CE Delft
@@ -288,6 +289,7 @@ No official source was enumerated (email-only applications, unsupported ATS, or 
 - Precision Economics
 - Prognos
 - Prometeia
+- PwC (Economics / Transfer Pricing / Forensics)
 - Quadrant Economics
 - Quantitative Economic Solutions
 - RBB Economics
@@ -315,6 +317,7 @@ No official source was enumerated (email-only applications, unsupported ATS, or 
 - The Centre for International Economics
 - The Kenrich Group
 - TischlerBise
+- Urban Institute
 - Vega Economics
 - Vista Analyse
 - Vivid Economics (McKinsey)
@@ -324,4 +327,5 @@ No official source was enumerated (email-only applications, unsupported ATS, or 
 - Wakely Consulting Group
 - Welch Consulting
 - Westat
+- Wood Mackenzie
 - Xcenda (Cencora)

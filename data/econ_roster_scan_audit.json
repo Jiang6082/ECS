@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-17T18:20:10.126Z",
-  "scanStartedAt": "2026-12-17T18:18:12.719Z",
+  "generatedAt": "2026-12-18T18:04:18.560Z",
+  "scanStartedAt": "2026-12-18T18:02:23.074Z",
   "sourceRosterEntries": 232,
   "canonicalCompanies": 232,
   "counts": {
     "matching-role-found": 16,
     "confirmed-no-open-postings": 7,
-    "confirmed-openings-no-matching-role": 27,
-    "could-not-fully-verify": 182
+    "confirmed-openings-no-matching-role": 22,
+    "could-not-fully-verify": 187
   },
   "companies": [
     {
@@ -151,7 +151,7 @@
         "Berkeley Research Group"
       ],
       "category": "Litigation, Antitrust & Damages",
-      "status": "matching-role-found",
+      "status": "could-not-fully-verify",
       "careerPages": [
         "https://www.thinkbrg.com/careers/early-careers/"
       ],
@@ -228,7 +228,7 @@
         "Ankura"
       ],
       "category": "Litigation, Antitrust & Damages",
-      "status": "confirmed-openings-no-matching-role",
+      "status": "matching-role-found",
       "careerPages": [
         "https://ankura.com/job-openings"
       ],
@@ -820,7 +820,7 @@
       ],
       "livePages": 1,
       "attemptedPages": 3,
-      "jobsSeen": 100,
+      "jobsSeen": 101,
       "relevantRoles": 0
     },
     {
@@ -859,7 +859,7 @@
       "careerPages": [
         "https://www.summitsalonacademyportland.com/"
       ],
-      "livePages": 1,
+      "livePages": 0,
       "attemptedPages": 1,
       "jobsSeen": 0,
       "relevantRoles": 0
@@ -944,7 +944,7 @@
       "careerPages": [
         "https://www.arpc.afrc.af.mil/Services/Assignments/"
       ],
-      "livePages": 1,
+      "livePages": 0,
       "attemptedPages": 1,
       "jobsSeen": 0,
       "relevantRoles": 0
@@ -959,7 +959,7 @@
       "careerPages": [
         "https://my.batestech.edu/"
       ],
-      "livePages": 1,
+      "livePages": 0,
       "attemptedPages": 1,
       "jobsSeen": 0,
       "relevantRoles": 0
@@ -974,7 +974,7 @@
       "careerPages": [
         "https://alvarezguitars.com/"
       ],
-      "livePages": 1,
+      "livePages": 0,
       "attemptedPages": 1,
       "jobsSeen": 0,
       "relevantRoles": 0
@@ -1155,7 +1155,7 @@
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 69,
+      "jobsSeen": 75,
       "relevantRoles": 6
     },
     {
@@ -1183,7 +1183,7 @@
       "careerPages": [
         "https://www.swiss-economics.ch/career.html"
       ],
-      "livePages": 0,
+      "livePages": 1,
       "attemptedPages": 1,
       "jobsSeen": 0,
       "relevantRoles": 0
@@ -1347,7 +1347,7 @@
       "careerPages": [
         "https://economicsperspective.com/"
       ],
-      "livePages": 0,
+      "livePages": 1,
       "attemptedPages": 1,
       "jobsSeen": 0,
       "relevantRoles": 0
@@ -1422,7 +1422,7 @@
       "careerPages": [
         "https://volterrakirkland.com/"
       ],
-      "livePages": 1,
+      "livePages": 0,
       "attemptedPages": 1,
       "jobsSeen": 0,
       "relevantRoles": 0
@@ -1499,7 +1499,7 @@
         "https://www.analysysmason.com/careers/your-career-journey/",
         "https://careers.smartrecruiters.com/AnalysysMason1"
       ],
-      "livePages": 3,
+      "livePages": 1,
       "attemptedPages": 3,
       "jobsSeen": 46,
       "relevantRoles": 0
@@ -1518,7 +1518,7 @@
       ],
       "livePages": 3,
       "attemptedPages": 3,
-      "jobsSeen": 96,
+      "jobsSeen": 97,
       "relevantRoles": 0
     },
     {
@@ -1706,7 +1706,7 @@
         "https://osloeconomics.no/category/jobb-i-oslo-economics/",
         "https://osloeconomics.no/en/about-us/jobs-in-oslo-economics/"
       ],
-      "livePages": 0,
+      "livePages": 2,
       "attemptedPages": 2,
       "jobsSeen": 0,
       "relevantRoles": 0
@@ -1779,7 +1779,7 @@
       "careerPages": [
         "https://asktheref.org/"
       ],
-      "livePages": 1,
+      "livePages": 0,
       "attemptedPages": 1,
       "jobsSeen": 0,
       "relevantRoles": 0
@@ -2304,7 +2304,7 @@
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 27,
+      "jobsSeen": 28,
       "relevantRoles": 0
     },
     {
@@ -2313,15 +2313,15 @@
         "Urban Institute"
       ],
       "category": "Policy & Research Economics",
-      "status": "confirmed-openings-no-matching-role",
+      "status": "could-not-fully-verify",
       "careerPages": [
         "https://www.urban.org/about/careers",
         "https://urban.wd115.myworkdayjobs.com/Urban-Careers/",
         "https://www.urban.org/tags/job-opportunities"
       ],
-      "livePages": 3,
+      "livePages": 1,
       "attemptedPages": 3,
-      "jobsSeen": 6,
+      "jobsSeen": 0,
       "relevantRoles": 0
     },
     {
@@ -2381,7 +2381,7 @@
       "careerPages": [
         "https://econsultsolutions.com/careers/"
       ],
-      "livePages": 1,
+      "livePages": 0,
       "attemptedPages": 1,
       "jobsSeen": 0,
       "relevantRoles": 0
@@ -2776,7 +2776,7 @@
         "Wood Mackenzie"
       ],
       "category": "Energy & Environmental Economics",
-      "status": "confirmed-openings-no-matching-role",
+      "status": "could-not-fully-verify",
       "careerPages": [
         "https://www.woodmac.com/careers/overview/",
         "https://woodmac.wd3.myworkdayjobs.com/woodmaccareers",
@@ -2883,7 +2883,7 @@
         "PwC (Economics / Transfer Pricing / Forensics)"
       ],
       "category": "Big 4 & Advisory Economics",
-      "status": "confirmed-openings-no-matching-role",
+      "status": "could-not-fully-verify",
       "careerPages": [
         "https://jobs.us.pwc.com/entry-level-transfer-pricing"
       ],
@@ -2950,8 +2950,8 @@
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 658,
-      "relevantRoles": 3
+      "jobsSeen": 655,
+      "relevantRoles": 4
     },
     {
       "company": "RSM (Transfer Pricing)",
@@ -2980,7 +2980,7 @@
         "https://careers.crowe.com/",
         "https://careers.crowe.com/student-careers"
       ],
-      "livePages": 3,
+      "livePages": 2,
       "attemptedPages": 3,
       "jobsSeen": 0,
       "relevantRoles": 0
@@ -3172,7 +3172,7 @@
         "Avalere Health"
       ],
       "category": "Health Economics & HEOR",
-      "status": "confirmed-openings-no-matching-role",
+      "status": "could-not-fully-verify",
       "careerPages": [
         "https://jobs.lever.co/avalerehealth"
       ],
@@ -3268,7 +3268,7 @@
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 80,
+      "jobsSeen": 0,
       "relevantRoles": 0
     },
     {
