@@ -1,19 +1,22 @@
 # Econ Consulting Roster Scan Audit
 
-Scan started: 2026-12-18T18:02:23.074Z
+Scan started: 2026-12-19T17:31:16.608Z
 Source roster entries: 232
 Canonical companies after aliases: 232
 
-## Matching Roles Found (16)
+## Matching Roles Found (19)
 
 | Company | Category | Source health | Saved pages |
 | --- | --- | --- | --- |
 | Compass Lexecon | Litigation, Antitrust & Damages | 1/1 pages live | [link](https://www.compasslexecon.com/careers/students-graduates) |
 | Charles River Associates | Litigation, Antitrust & Damages | 1/1 pages live | [link](https://www.crai.com/cra-careers/jobs/) |
+| NERA Economic Consulting | Litigation, Antitrust & Damages | 1/1 pages live | [link](https://www.nera.com/open-roles.html) |
 | The Brattle Group | Litigation, Antitrust & Damages | 1/1 pages live | [link](https://www.brattle.com/careers/current-openings/) |
+| Berkeley Research Group | Litigation, Antitrust & Damages | 1/1 pages live | [link](https://www.thinkbrg.com/careers/early-careers/) |
 | FTI Consulting (Economic Consulting) | Litigation, Antitrust & Damages | 1/1 pages live | [link](https://www.fticonsulting.com/careers) |
 | Secretariat | Litigation, Antitrust & Damages | 3/3 pages live | [link](https://secretariat-intl.com/careers/current-openings/) [link](https://secretariat-intl.com/careers/) [link](https://job-boards.greenhouse.io/secretariatadvisorsllc/) |
 | Ankura | Litigation, Antitrust & Damages | 1/1 pages live | [link](https://ankura.com/job-openings) |
+| Houlihan Lokey (Dispute Resolution Consulting) | Litigation, Antitrust & Damages | 1/1 pages live | [link](https://hl.com/careers/) |
 | Integra FEC | Litigation, Antitrust & Damages | 3/3 pages live | [link](https://www.integrafec.com/careers) [link](https://job-boards.greenhouse.io/integra) [link](https://job-boards.greenhouse.io/integra?gh_src=web3.career) |
 | E.CA Economics | Competition & Regulatory (Europe) | 1/1 pages live | [link](https://e-ca.jobs.personio.de/) |
 | Aurora Energy Research | Energy & Environmental Economics | 1/1 pages live | [link](https://careers.auroraer.com/) |
@@ -37,13 +40,14 @@ Canonical companies after aliases: 232
 | Chmura Economics & Analytics | Policy & Research Economics | 1/1 pages live | [link](https://www.chmura.com/events) |
 | Capital Economics | Macro & Economic Research | 1/1 pages live | [link](https://apply.workable.com/capital-economics/) |
 
-## Confirmed Openings, No Matching Role (22)
+## Confirmed Openings, No Matching Role (25)
 
 | Company | Category | Source health | Saved pages |
 | --- | --- | --- | --- |
 | Cornerstone Research | Litigation, Antitrust & Damages | 1/1 pages live | [link](https://www.cornerstone.com/careers/analyst/) |
 | Econ One | Litigation, Antitrust & Damages | 1/1 pages live | [link](https://econone.com/careers/) |
 | AlixPartners | Litigation, Antitrust & Damages | 1/1 pages live | [link](https://www.alixpartners.com/careers/job-search/) |
+| Guidehouse | Litigation, Antitrust & Damages | 1/1 pages live | [link](https://guidehouse.com/careers/internship) |
 | Stout | Transfer Pricing & Valuation | 2/3 pages live | [link](https://www.stout.com/en/careers) [link](https://www.stout.com/en/careers/search) [link](https://stout.wd5.myworkdayjobs.com/Stout-Careers) |
 | Fideres | Litigation, Antitrust & Damages | 1/1 pages live | [link](https://job-boards.eu.greenhouse.io/fideres) |
 | Stanford Consulting Group | Litigation, Antitrust & Damages | 2/2 pages live | [link](https://www.stanford.edu/about) [link](https://careersearch.stanford.edu/hcmUI/CandidateExperience/en/sites/stanford/) |
@@ -58,25 +62,23 @@ Canonical companies after aliases: 232
 | Nous Group | Economic Consulting (APAC) | no saved page attempted | none |
 | Abt Global | Policy & Research Economics | 1/1 pages live | [link](https://egpy.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/JoinAbt/requisitions) |
 | Eastern Research Group | Policy & Research Economics | 1/1 pages live | [link](https://www.erg.com/jobs) |
+| Urban Institute | Policy & Research Economics | 3/3 pages live | [link](https://www.urban.org/about/careers) [link](https://urban.wd115.myworkdayjobs.com/Urban-Careers/) [link](https://www.urban.org/tags/job-opportunities) |
 | Lightcast | Policy & Research Economics | 1/1 pages live | [link](https://jobs.lever.co/economicmodeling/) |
 | Acumen | Policy & Research Economics | 1/1 pages live | [link](https://acumen.org/jobs/) |
 | Synapse Energy Economics | Energy & Environmental Economics | 1/1 pages live | [link](https://synapse.hire.trakstar.com/) |
 | Grant Thornton (Transfer Pricing / Economics) | Transfer Pricing & Valuation | 2/2 pages live | [link](https://www.grants.gov/) [link](https://grantable.co/grants) |
+| Avalere Health | Health Economics & HEOR | 1/1 pages live | [link](https://jobs.lever.co/avalerehealth) |
 | Trinity Life Sciences | Health Economics & HEOR | 1/1 pages live | [link](https://www.trinitychurch.com/) |
 
-## Could Not Fully Verify (187)
+## Could Not Fully Verify (181)
 
 | Company | Category | Source health | Saved pages |
 | --- | --- | --- | --- |
 | Analysis Group | Litigation, Antitrust & Damages | 1/1 pages live | [link](https://www.analysisgroup.com/careers/) |
-| NERA Economic Consulting | Litigation, Antitrust & Damages | 1/1 pages live | [link](https://www.nera.com/open-roles.html) |
 | Bates White | Litigation, Antitrust & Damages | 1/1 pages live | [link](https://www.bateswhite.com/careers/current-openings) |
 | Keystone Strategy | Litigation, Antitrust & Damages | 1/1 pages live | [link](https://www.keystone.com/careers) |
-| Berkeley Research Group | Litigation, Antitrust & Damages | 1/1 pages live | [link](https://www.thinkbrg.com/careers/early-careers/) |
 | Intensity | Litigation, Antitrust & Damages | 0/1 pages live | [link](https://intensity.com/opening/analyst) |
-| Guidehouse | Litigation, Antitrust & Damages | 1/1 pages live | [link](https://guidehouse.com/careers/internship) |
 | Kroll | Transfer Pricing & Valuation | 1/1 pages live | [link](https://careers.kroll.com/en/students) |
-| Houlihan Lokey (Dispute Resolution Consulting) | Litigation, Antitrust & Damages | 1/1 pages live | [link](https://hl.com/careers/) |
 | Global Economics Group | Litigation, Antitrust & Damages | no saved page attempted | none |
 | Greylock McKinnon Associates | Litigation, Antitrust & Damages | 1/1 pages live | [link](https://www.gma-us.com/openings/) |
 | Economists Incorporated | Litigation, Antitrust & Damages | no saved page attempted | none |
@@ -109,7 +111,7 @@ Canonical companies after aliases: 232
 | The Kenrich Group | Litigation, Antitrust & Damages | no saved page attempted | none |
 | Gnarus Advisors | Litigation, Antitrust & Damages | no saved page attempted | none |
 | Analysis & Inference | Litigation, Antitrust & Damages | no saved page attempted | none |
-| Summit Consulting | Litigation, Antitrust & Damages | 0/1 pages live | [link](https://www.summitsalonacademyportland.com/) |
+| Summit Consulting | Litigation, Antitrust & Damages | 1/1 pages live | [link](https://www.summitsalonacademyportland.com/) |
 | Hemming Morse | Litigation, Antitrust & Damages | no saved page attempted | none |
 | Pinnacle Economics | Litigation, Antitrust & Damages | 1/2 pages live | [link](https://www.pinnaclesys.com/en/) [link](https://pinnacle.pvschools.net/enroll) |
 | LitiNomics | Litigation, Antitrust & Damages | no saved page attempted | none |
@@ -120,7 +122,7 @@ Canonical companies after aliases: 232
 | Alvarez & Marsal (Disputes & Investigations) | Big 4 & Advisory Economics | 0/1 pages live | [link](https://alvarezguitars.com/) |
 | Oxera | Competition & Regulatory (Europe) | 1/1 pages live | [link](https://careers.oxera.com/jobs) |
 | RBB Economics | Competition & Regulatory (Europe) | 1/1 pages live | [link](https://www.rbbecon.com/careers/) |
-| Copenhagen Economics | Competition & Regulatory (Europe) | 1/1 pages live | [link](https://copenhageneconomics.com/careers/vacancies/) |
+| Copenhagen Economics | Competition & Regulatory (Europe) | 0/1 pages live | [link](https://copenhageneconomics.com/careers/vacancies/) |
 | Economic Insight | Competition & Regulatory (Europe) | 1/1 pages live | [link](https://www.economic-insight.com/careers/) |
 | Europe Economics | Competition & Regulatory (Europe) | no saved page attempted | none |
 | CEPA | Competition & Regulatory (Europe) | 1/1 pages live | [link](https://www.cepa.co.uk/careers/working-at-cepa) |
@@ -129,7 +131,7 @@ Canonical companies after aliases: 232
 | Swiss Economics | Competition & Regulatory (Europe) | 1/1 pages live | [link](https://www.swiss-economics.ch/career.html) |
 | Polynomics | Competition & Regulatory (Europe) | no saved page attempted | none |
 | DIW Econ | Competition & Regulatory (Europe) | 1/1 pages live | [link](https://diw-econ.de/en/career/) |
-| WIK-Consult | Competition & Regulatory (Europe) | 1/1 pages live | [link](https://www.wik.org/ueber-uns/karriere) |
+| WIK-Consult | Competition & Regulatory (Europe) | 0/1 pages live | [link](https://www.wik.org/ueber-uns/karriere) |
 | Ecorys | Competition & Regulatory (Europe) | 1/1 pages live | [link](https://careers.ecorys.com/en/vacancies) |
 | Vivid Economics (McKinsey) | Competition & Regulatory (Europe) | 2/2 pages live | [link](https://www.vividseats.com/login?msockid=00f5230c6f6d64482ce834e86ee265c9) [link](https://www.vividseats.com/login?msockid=102cf583207b67a034ebe26721f4666d) |
 | Accuracy | Competition & Regulatory (Europe) | 0/1 pages live | [link](https://careers.accuracy.com/) |
@@ -194,11 +196,10 @@ Canonical companies after aliases: 232
 | Westat | Policy & Research Economics | 1/1 pages live | [link](https://www.westat.com/careers/) |
 | NORC at the University of Chicago | Policy & Research Economics | 1/1 pages live | [link](https://www.norc.org/about/careers/job-openings.html) |
 | American Institutes for Research | Policy & Research Economics | 1/1 pages live | [link](https://www.air.org/build-career-air) |
-| Urban Institute | Policy & Research Economics | 1/3 pages live | [link](https://www.urban.org/about/careers) [link](https://urban.wd115.myworkdayjobs.com/Urban-Careers/) [link](https://www.urban.org/tags/job-opportunities) |
 | The Cadmus Group | Energy & Environmental Economics | 2/3 pages live | [link](https://cadmusgroup.com/careers/) [link](https://cadmusgroup.com/search-careers/) [link](https://careers-cadmusgroup.icims.com/jobs/intro) |
 | Chemonics International | Policy & Research Economics | 1/1 pages live | [link](https://www.chemonics.com/careers/) |
 | DAI Global | Policy & Research Economics | 1/1 pages live | [link](https://careers.daicompanies.com/) |
-| Econsult Solutions | Policy & Research Economics | 0/1 pages live | [link](https://econsultsolutions.com/careers/) |
+| Econsult Solutions | Policy & Research Economics | 1/1 pages live | [link](https://econsultsolutions.com/careers/) |
 | BAE Urban Economics | Policy & Research Economics | 1/1 pages live | [link](https://www.bae1.com/careers) |
 | Keyser Marston Associates | Policy & Research Economics | 1/1 pages live | [link](https://www.keysermarston.com/careers/) |
 | TischlerBise | Policy & Research Economics | no saved page attempted | none |
@@ -239,7 +240,6 @@ Canonical companies after aliases: 232
 | KPMG Singapore Economics & Regulation | Big 4 & Advisory Economics | 3/3 pages live | [link](https://kpmg.com/us/en.html) [link](https://www.kpmguscareers.com/early-career/) [link](https://www.kpmguscareers.com/job-search/) |
 | IQVIA (HEOR) | Health Economics & HEOR | 0/2 pages live | [link](https://jobs.iqvia.com/en) [link](https://iqvia.wd1.myworkdayjobs.com/IQVIA/) |
 | Evidera (Thermo Fisher) | Health Economics & HEOR | 1/1 pages live | [link](https://jobs.thermofisher.com/global/en/) |
-| Avalere Health | Health Economics & HEOR | 1/1 pages live | [link](https://jobs.lever.co/avalerehealth) |
 | Dobson DaVanzo & Associates | Health Economics & HEOR | 1/1 pages live | [link](https://www.dobsondavanzo.com/careers/) |
 | Milliman | Health Economics & HEOR | 1/1 pages live | [link](https://careers.milliman.com/en/Search) |
 | Health Management Associates | Health Economics & HEOR | 1/1 pages live | [link](https://www.healthmanagement.com/career-opportunities/) |

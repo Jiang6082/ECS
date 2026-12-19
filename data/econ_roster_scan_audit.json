@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-18T18:04:18.560Z",
-  "scanStartedAt": "2026-12-18T18:02:23.074Z",
+  "generatedAt": "2026-12-19T17:33:09.393Z",
+  "scanStartedAt": "2026-12-19T17:31:16.608Z",
   "sourceRosterEntries": 232,
   "canonicalCompanies": 232,
   "counts": {
-    "matching-role-found": 16,
+    "matching-role-found": 19,
     "confirmed-no-open-postings": 7,
-    "confirmed-openings-no-matching-role": 22,
-    "could-not-fully-verify": 187
+    "confirmed-openings-no-matching-role": 25,
+    "could-not-fully-verify": 181
   },
   "companies": [
     {
@@ -76,7 +76,7 @@
         "NERA Economic Consulting"
       ],
       "category": "Litigation, Antitrust & Damages",
-      "status": "could-not-fully-verify",
+      "status": "matching-role-found",
       "careerPages": [
         "https://www.nera.com/open-roles.html"
       ],
@@ -151,7 +151,7 @@
         "Berkeley Research Group"
       ],
       "category": "Litigation, Antitrust & Damages",
-      "status": "could-not-fully-verify",
+      "status": "matching-role-found",
       "careerPages": [
         "https://www.thinkbrg.com/careers/early-careers/"
       ],
@@ -258,7 +258,7 @@
         "Guidehouse"
       ],
       "category": "Litigation, Antitrust & Damages",
-      "status": "could-not-fully-verify",
+      "status": "confirmed-openings-no-matching-role",
       "careerPages": [
         "https://guidehouse.com/careers/internship"
       ],
@@ -296,7 +296,7 @@
       ],
       "livePages": 2,
       "attemptedPages": 3,
-      "jobsSeen": 0,
+      "jobsSeen": 37,
       "relevantRoles": 0
     },
     {
@@ -305,13 +305,13 @@
         "Houlihan Lokey (Dispute Resolution Consulting)"
       ],
       "category": "Litigation, Antitrust & Damages",
-      "status": "could-not-fully-verify",
+      "status": "matching-role-found",
       "careerPages": [
         "https://hl.com/careers/"
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 0,
+      "jobsSeen": 20,
       "relevantRoles": 0
     },
     {
@@ -859,7 +859,7 @@
       "careerPages": [
         "https://www.summitsalonacademyportland.com/"
       ],
-      "livePages": 0,
+      "livePages": 1,
       "attemptedPages": 1,
       "jobsSeen": 0,
       "relevantRoles": 0
@@ -1050,9 +1050,9 @@
       "careerPages": [
         "https://copenhageneconomics.com/careers/vacancies/"
       ],
-      "livePages": 1,
+      "livePages": 0,
       "attemptedPages": 1,
-      "jobsSeen": 1,
+      "jobsSeen": 0,
       "relevantRoles": 0
     },
     {
@@ -1226,7 +1226,7 @@
       "careerPages": [
         "https://www.wik.org/ueber-uns/karriere"
       ],
-      "livePages": 1,
+      "livePages": 0,
       "attemptedPages": 1,
       "jobsSeen": 0,
       "relevantRoles": 0
@@ -2313,15 +2313,15 @@
         "Urban Institute"
       ],
       "category": "Policy & Research Economics",
-      "status": "could-not-fully-verify",
+      "status": "confirmed-openings-no-matching-role",
       "careerPages": [
         "https://www.urban.org/about/careers",
         "https://urban.wd115.myworkdayjobs.com/Urban-Careers/",
         "https://www.urban.org/tags/job-opportunities"
       ],
-      "livePages": 1,
+      "livePages": 3,
       "attemptedPages": 3,
-      "jobsSeen": 0,
+      "jobsSeen": 6,
       "relevantRoles": 0
     },
     {
@@ -2381,7 +2381,7 @@
       "careerPages": [
         "https://econsultsolutions.com/careers/"
       ],
-      "livePages": 0,
+      "livePages": 1,
       "attemptedPages": 1,
       "jobsSeen": 0,
       "relevantRoles": 0
@@ -2950,8 +2950,8 @@
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 655,
-      "relevantRoles": 4
+      "jobsSeen": 657,
+      "relevantRoles": 3
     },
     {
       "company": "RSM (Transfer Pricing)",
@@ -2965,7 +2965,7 @@
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 0,
+      "jobsSeen": 200,
       "relevantRoles": 0
     },
     {
@@ -3172,7 +3172,7 @@
         "Avalere Health"
       ],
       "category": "Health Economics & HEOR",
-      "status": "could-not-fully-verify",
+      "status": "confirmed-openings-no-matching-role",
       "careerPages": [
         "https://jobs.lever.co/avalerehealth"
       ],

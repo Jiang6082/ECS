@@ -1,5 +1,5 @@
 {
-  "searchedAt": "2026-12-18T18:02:23.074Z",
+  "searchedAt": "2026-12-19T17:31:16.608Z",
   "companies": [
     "Analysis Group",
     "Cornerstone Research",
@@ -640,8 +640,13 @@
         ]
       },
       "unsupportedAts": [],
-      "boards": [],
-      "jobsSeen": 0,
+      "boards": [
+        {
+          "source": "Workday:stout/Stout-Experienced-Careers",
+          "jobsSeen": 37
+        }
+      ],
+      "jobsSeen": 37,
       "relevantRoles": 0
     },
     {
@@ -688,8 +693,13 @@
       "unsupportedAts": [
         "taleo"
       ],
-      "boards": [],
-      "jobsSeen": 0,
+      "boards": [
+        {
+          "source": "Workday:hl/Lateral",
+          "jobsSeen": 20
+        }
+      ],
+      "jobsSeen": 20,
       "relevantRoles": 0
     },
     {
@@ -868,7 +878,7 @@
     {
       "company": "Applied Economics Consulting Group",
       "pageUrl": "https://jobs.applied.com/",
-      "resolvedUrl": "https://jobs.applied.com/ca/en",
+      "resolvedUrl": "https://jobs.applied.com/us/en",
       "pageOk": true,
       "pageStatus": 200,
       "atsTokens": {},
@@ -1093,8 +1103,8 @@
       "company": "Summit Consulting",
       "pageUrl": "https://www.summitsalonacademyportland.com/",
       "resolvedUrl": "https://www.summitsalonacademyportland.com/",
-      "pageOk": false,
-      "pageStatus": 403,
+      "pageOk": true,
+      "pageStatus": 200,
       "atsTokens": {},
       "unsupportedAts": [],
       "boards": [],
@@ -1261,21 +1271,12 @@
       "company": "Copenhagen Economics",
       "pageUrl": "https://copenhageneconomics.com/careers/vacancies/",
       "resolvedUrl": "https://copenhageneconomics.com/careers/vacancies/",
-      "pageOk": true,
-      "pageStatus": 200,
-      "atsTokens": {
-        "personio": [
-          "copenhagen-economics"
-        ]
-      },
+      "pageOk": false,
+      "pageStatus": 0,
+      "atsTokens": {},
       "unsupportedAts": [],
-      "boards": [
-        {
-          "source": "Personio:copenhagen-economics",
-          "jobsSeen": 1
-        }
-      ],
-      "jobsSeen": 1,
+      "boards": [],
+      "jobsSeen": 0,
       "relevantRoles": 0
     },
     {
@@ -1407,8 +1408,8 @@
       "company": "WIK-Consult",
       "pageUrl": "https://www.wik.org/ueber-uns/karriere",
       "resolvedUrl": "https://www.wik.org/ueber-uns/karriere",
-      "pageOk": true,
-      "pageStatus": 200,
+      "pageOk": false,
+      "pageStatus": 0,
       "atsTokens": {},
       "unsupportedAts": [],
       "boards": [],
@@ -2336,12 +2337,24 @@
       "company": "Urban Institute",
       "pageUrl": "https://www.urban.org/about/careers",
       "resolvedUrl": "https://www.urban.org/about/careers",
-      "pageOk": false,
-      "pageStatus": 403,
-      "atsTokens": {},
+      "pageOk": true,
+      "pageStatus": 200,
+      "atsTokens": {
+        "workday": [
+          {
+            "host": "urban.wd115.myworkdayjobs.com",
+            "site": "Urban-Careers"
+          }
+        ]
+      },
       "unsupportedAts": [],
-      "boards": [],
-      "jobsSeen": 0,
+      "boards": [
+        {
+          "source": "Workday:urban/Urban-Careers",
+          "jobsSeen": 6
+        }
+      ],
+      "jobsSeen": 6,
       "relevantRoles": 0
     },
     {
@@ -2359,16 +2372,21 @@
         ]
       },
       "unsupportedAts": [],
-      "boards": [],
-      "jobsSeen": 0,
+      "boards": [
+        {
+          "source": "Workday:urban/Urban-Careers",
+          "jobsSeen": 6
+        }
+      ],
+      "jobsSeen": 6,
       "relevantRoles": 0
     },
     {
       "company": "Urban Institute",
       "pageUrl": "https://www.urban.org/tags/job-opportunities",
       "resolvedUrl": "https://www.urban.org/tags/job-opportunities",
-      "pageOk": false,
-      "pageStatus": 403,
+      "pageOk": true,
+      "pageStatus": 200,
       "atsTokens": {},
       "unsupportedAts": [],
       "boards": [],
@@ -2445,8 +2463,8 @@
       "company": "Econsult Solutions",
       "pageUrl": "https://econsultsolutions.com/careers/",
       "resolvedUrl": "https://econsultsolutions.com/careers/",
-      "pageOk": false,
-      "pageStatus": 403,
+      "pageOk": true,
+      "pageStatus": 200,
       "atsTokens": {},
       "unsupportedAts": [],
       "boards": [],
@@ -2994,11 +3012,11 @@
       "boards": [
         {
           "source": "Oracle:ebqb/BDOExperiencedCareers",
-          "jobsSeen": 655
+          "jobsSeen": 657
         }
       ],
-      "jobsSeen": 655,
-      "relevantRoles": 4
+      "jobsSeen": 657,
+      "relevantRoles": 3
     },
     {
       "company": "RSM (Transfer Pricing)",
@@ -3015,8 +3033,13 @@
         ]
       },
       "unsupportedAts": [],
-      "boards": [],
-      "jobsSeen": 0,
+      "boards": [
+        {
+          "source": "Workday:rsm/RSMCareers",
+          "jobsSeen": 200
+        }
+      ],
+      "jobsSeen": 200,
       "relevantRoles": 0
     },
     {
@@ -3292,11 +3315,7 @@
       "resolvedUrl": "https://www.healthmanagement.com/career-opportunities/",
       "pageOk": true,
       "pageStatus": 200,
-      "atsTokens": {
-        "icims": [
-          "careers-healthmanagement"
-        ]
-      },
+      "atsTokens": {},
       "unsupportedAts": [],
       "boards": [],
       "jobsSeen": 0,

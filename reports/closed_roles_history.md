@@ -1,11 +1,15 @@
 # Closed / Removed Roles History
 
-Total closures recorded: 146
-Last updated: 2026-12-18T18:02:23.074Z
+Total closures recorded: 147
+Last updated: 2026-12-19T17:31:16.608Z
 
 Each role below was present in an earlier scan and absent in a later one. "Detected closed" is the first scan that no longer saw the posting; it actually came down sometime between the previous scan and that one. Roles later seen open again are annotated as reopened.
 
 ## Closures By Date Detected
+
+### 2026-12-19 (1)
+
+- **FTI Consulting (Economic Consulting)** - [Intern, Economic Consulting](https://fticonsulting.wd108.myworkdayjobs.com/FTIConsultingCareers/job/Bogota-Colombia/Intern--Economic-Consulting_JR261985) - Bogota, Colombia
 
 ### 2026-12-18 (10)
 
