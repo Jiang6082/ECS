@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-19T17:33:09.393Z",
-  "scanStartedAt": "2026-12-19T17:31:16.608Z",
+  "generatedAt": "2026-12-20T17:41:49.657Z",
+  "scanStartedAt": "2026-12-20T17:40:09.570Z",
   "sourceRosterEntries": 232,
   "canonicalCompanies": 232,
   "counts": {
-    "matching-role-found": 19,
+    "matching-role-found": 15,
     "confirmed-no-open-postings": 7,
-    "confirmed-openings-no-matching-role": 25,
-    "could-not-fully-verify": 181
+    "confirmed-openings-no-matching-role": 26,
+    "could-not-fully-verify": 184
   },
   "companies": [
     {
@@ -76,11 +76,11 @@
         "NERA Economic Consulting"
       ],
       "category": "Litigation, Antitrust & Damages",
-      "status": "matching-role-found",
+      "status": "could-not-fully-verify",
       "careerPages": [
         "https://www.nera.com/open-roles.html"
       ],
-      "livePages": 1,
+      "livePages": 0,
       "attemptedPages": 1,
       "jobsSeen": 0,
       "relevantRoles": 0
@@ -151,7 +151,7 @@
         "Berkeley Research Group"
       ],
       "category": "Litigation, Antitrust & Damages",
-      "status": "matching-role-found",
+      "status": "could-not-fully-verify",
       "careerPages": [
         "https://www.thinkbrg.com/careers/early-careers/"
       ],
@@ -185,7 +185,7 @@
       "careerPages": [
         "https://econone.com/careers/"
       ],
-      "livePages": 1,
+      "livePages": 0,
       "attemptedPages": 1,
       "jobsSeen": 0,
       "relevantRoles": 0
@@ -228,7 +228,7 @@
         "Ankura"
       ],
       "category": "Litigation, Antitrust & Damages",
-      "status": "matching-role-found",
+      "status": "could-not-fully-verify",
       "careerPages": [
         "https://ankura.com/job-openings"
       ],
@@ -288,7 +288,7 @@
         "Stout"
       ],
       "category": "Transfer Pricing & Valuation",
-      "status": "confirmed-openings-no-matching-role",
+      "status": "could-not-fully-verify",
       "careerPages": [
         "https://www.stout.com/en/careers",
         "https://www.stout.com/en/careers/search",
@@ -296,7 +296,7 @@
       ],
       "livePages": 2,
       "attemptedPages": 3,
-      "jobsSeen": 37,
+      "jobsSeen": 0,
       "relevantRoles": 0
     },
     {
@@ -305,13 +305,13 @@
         "Houlihan Lokey (Dispute Resolution Consulting)"
       ],
       "category": "Litigation, Antitrust & Damages",
-      "status": "matching-role-found",
+      "status": "could-not-fully-verify",
       "careerPages": [
         "https://hl.com/careers/"
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 20,
+      "jobsSeen": 0,
       "relevantRoles": 0
     },
     {
@@ -959,7 +959,7 @@
       "careerPages": [
         "https://my.batestech.edu/"
       ],
-      "livePages": 0,
+      "livePages": 1,
       "attemptedPages": 1,
       "jobsSeen": 0,
       "relevantRoles": 0
@@ -974,7 +974,7 @@
       "careerPages": [
         "https://alvarezguitars.com/"
       ],
-      "livePages": 0,
+      "livePages": 1,
       "attemptedPages": 1,
       "jobsSeen": 0,
       "relevantRoles": 0
@@ -1123,7 +1123,7 @@
       "careerPages": [
         "https://londoneconomics.co.uk/recruitment/"
       ],
-      "livePages": 1,
+      "livePages": 0,
       "attemptedPages": 1,
       "jobsSeen": 0,
       "relevantRoles": 0
@@ -1155,7 +1155,7 @@
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 75,
+      "jobsSeen": 73,
       "relevantRoles": 6
     },
     {
@@ -1211,7 +1211,7 @@
       "careerPages": [
         "https://diw-econ.de/en/career/"
       ],
-      "livePages": 1,
+      "livePages": 0,
       "attemptedPages": 1,
       "jobsSeen": 0,
       "relevantRoles": 0
@@ -1226,7 +1226,7 @@
       "careerPages": [
         "https://www.wik.org/ueber-uns/karriere"
       ],
-      "livePages": 0,
+      "livePages": 1,
       "attemptedPages": 1,
       "jobsSeen": 0,
       "relevantRoles": 0
@@ -1347,7 +1347,7 @@
       "careerPages": [
         "https://economicsperspective.com/"
       ],
-      "livePages": 1,
+      "livePages": 0,
       "attemptedPages": 1,
       "jobsSeen": 0,
       "relevantRoles": 0
@@ -1377,7 +1377,7 @@
       "careerPages": [
         "https://cebr.com/join-the-team/"
       ],
-      "livePages": 1,
+      "livePages": 0,
       "attemptedPages": 1,
       "jobsSeen": 0,
       "relevantRoles": 0
@@ -1422,7 +1422,7 @@
       "careerPages": [
         "https://volterrakirkland.com/"
       ],
-      "livePages": 0,
+      "livePages": 1,
       "attemptedPages": 1,
       "jobsSeen": 0,
       "relevantRoles": 0
@@ -1779,7 +1779,7 @@
       "careerPages": [
         "https://asktheref.org/"
       ],
-      "livePages": 0,
+      "livePages": 1,
       "attemptedPages": 1,
       "jobsSeen": 0,
       "relevantRoles": 0
@@ -1820,7 +1820,7 @@
       "careerPages": [
         "https://www.dkmedigroup.com/"
       ],
-      "livePages": 1,
+      "livePages": 0,
       "attemptedPages": 1,
       "jobsSeen": 0,
       "relevantRoles": 0
@@ -1848,7 +1848,7 @@
       "careerPages": [
         "https://steer.education/"
       ],
-      "livePages": 1,
+      "livePages": 0,
       "attemptedPages": 1,
       "jobsSeen": 0,
       "relevantRoles": 0
@@ -2072,7 +2072,7 @@
       "careerPages": [
         "https://incentaplus.com/"
       ],
-      "livePages": 1,
+      "livePages": 0,
       "attemptedPages": 1,
       "jobsSeen": 0,
       "relevantRoles": 0
@@ -2456,7 +2456,7 @@
       "careerPages": [
         "https://www.keysermarston.com/careers/"
       ],
-      "livePages": 1,
+      "livePages": 0,
       "attemptedPages": 1,
       "jobsSeen": 0,
       "relevantRoles": 0
@@ -2585,7 +2585,7 @@
       "careerPages": [
         "https://econw.com/careers/"
       ],
-      "livePages": 1,
+      "livePages": 0,
       "attemptedPages": 1,
       "jobsSeen": 0,
       "relevantRoles": 0
@@ -2735,7 +2735,7 @@
       "careerPages": [
         "https://www.scottmadden.com/careers/"
       ],
-      "livePages": 1,
+      "livePages": 0,
       "attemptedPages": 1,
       "jobsSeen": 0,
       "relevantRoles": 0
@@ -2776,7 +2776,7 @@
         "Wood Mackenzie"
       ],
       "category": "Energy & Environmental Economics",
-      "status": "could-not-fully-verify",
+      "status": "confirmed-openings-no-matching-role",
       "careerPages": [
         "https://www.woodmac.com/careers/overview/",
         "https://woodmac.wd3.myworkdayjobs.com/woodmaccareers",
@@ -2883,7 +2883,7 @@
         "PwC (Economics / Transfer Pricing / Forensics)"
       ],
       "category": "Big 4 & Advisory Economics",
-      "status": "could-not-fully-verify",
+      "status": "confirmed-openings-no-matching-role",
       "careerPages": [
         "https://jobs.us.pwc.com/entry-level-transfer-pricing"
       ],
@@ -2917,7 +2917,7 @@
       "careerPages": [
         "https://www.kpmguscareers.com/early-career/"
       ],
-      "livePages": 1,
+      "livePages": 0,
       "attemptedPages": 1,
       "jobsSeen": 0,
       "relevantRoles": 0
@@ -2950,7 +2950,7 @@
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 657,
+      "jobsSeen": 664,
       "relevantRoles": 3
     },
     {
@@ -2963,9 +2963,9 @@
       "careerPages": [
         "https://jobs.rsmus.com/"
       ],
-      "livePages": 1,
+      "livePages": 0,
       "attemptedPages": 1,
-      "jobsSeen": 200,
+      "jobsSeen": 0,
       "relevantRoles": 0
     },
     {
@@ -3115,7 +3115,7 @@
         "https://www.kpmguscareers.com/early-career/",
         "https://www.kpmguscareers.com/job-search/"
       ],
-      "livePages": 3,
+      "livePages": 1,
       "attemptedPages": 3,
       "jobsSeen": 0,
       "relevantRoles": 0

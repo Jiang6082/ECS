@@ -1,9 +1,9 @@
 # New Econ Consulting Roles Since Last Run
 
-Previous scan: 2026-12-18T18:02:23.074Z
-Current scan: 2026-12-19T17:31:16.608Z
+Previous scan: 2026-12-19T17:31:16.608Z
+Current scan: 2026-12-20T17:40:09.570Z
 Previous rows: 57
-Current rows: 57
+Current rows: 50
 New stable job URLs: 0
 No longer present: 1
 
@@ -47,4 +47,4 @@ _None._
 
 ## No Longer Present
 
-- **FTI Consulting (Economic Consulting)** - [Intern, Economic Consulting](https://fticonsulting.wd108.myworkdayjobs.com/FTIConsultingCareers/job/Bogota-Colombia/Intern--Economic-Consulting_JR261985)
+- **BDO (Transfer Pricing)** - [Advisory Intern, Risk, Claims Recovery - Summer 2027 (Chicago, Dallas, Grand Rapids)](https://ebqb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BDOEntryLevelCareers/job/13676)

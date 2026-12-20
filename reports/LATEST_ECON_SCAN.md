@@ -1,23 +1,23 @@
 # ECS Latest Econ Consulting Scan
 
-Last updated: 2026-12-19T17:31:16.608Z
+Last updated: 2026-12-20T17:40:09.570Z
 
 ## Summary
 
 - Firms searched: 232
 - Career pages checked: 234
-- Current internship roles: 57
-- Entry-level analyst roles: 23 ([list](econ_entry_level_roles.md))
+- Current internship roles: 50
+- Entry-level analyst roles: 18 ([list](econ_entry_level_roles.md))
 - New stable job URLs since previous scan: 0
 - No longer present since previous scan: 1
-- Firms with matching roles: 19
+- Firms with matching roles: 15
 - Confirmed no open postings: 7
-- Openings but no matching role: 25
-- Could not fully verify: 181
+- Openings but no matching role: 26
+- Could not fully verify: 184
 
 ## Internships By Practice Area
 
-- Litigation, Antitrust & Damages: 42
+- Litigation, Antitrust & Damages: 35
 - Policy & Research Economics: 5
 - Energy & Environmental Economics: 3
 - Competition & Regulatory (Europe): 3
@@ -65,7 +65,7 @@ _None._
 
 ## No Longer Present
 
-- **FTI Consulting (Economic Consulting)** - [Intern, Economic Consulting](https://fticonsulting.wd108.myworkdayjobs.com/FTIConsultingCareers/job/Bogota-Colombia/Intern--Economic-Consulting_JR261985) - Bogota, Colombia
+- **BDO (Transfer Pricing)** - [Advisory Intern, Risk, Claims Recovery - Summer 2027 (Chicago, Dallas, Grand Rapids)](https://ebqb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BDOEntryLevelCareers/job/13676) - Chicago, IL, United States; Dallas, TX, United States; Grand Rapids, MI, United States
 
 ## Full Reports
 
