@@ -1,19 +1,39 @@
 {
-  "generatedAt": "2026-12-20T17:41:49.707Z",
-  "previousScanAt": "2026-12-19T17:31:16.608Z",
-  "currentScanAt": "2026-12-20T17:40:09.570Z",
-  "previousRows": 57,
-  "currentRows": 50,
+  "generatedAt": "2026-12-21T21:39:24.197Z",
+  "previousScanAt": "2026-12-20T17:40:09.570Z",
+  "currentScanAt": "2026-12-21T21:37:58.750Z",
+  "previousRows": 50,
+  "currentRows": 54,
   "added": [],
   "removed": [
     {
-      "Company": "BDO (Transfer Pricing)",
-      "Category": "Transfer Pricing & Valuation",
-      "Title": "Advisory Intern, Risk, Claims Recovery - Summer 2027 (Chicago, Dallas, Grand Rapids)",
-      "Location": "Chicago, IL, United States; Dallas, TX, United States; Grand Rapids, MI, United States",
+      "Company": "Ankura",
+      "Category": "Litigation, Antitrust & Damages",
+      "Title": "University Intern, Disputes & Economics - Financial Services Disputes",
+      "Location": "New York, NY",
       "Region": "North America",
-      "URL": "https://ebqb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BDOEntryLevelCareers/job/13676",
-      "Source": "Official ATS Oracle:ebqb/BDOEntryLevelCareers",
+      "URL": "https://ankura.wd5.myworkdayjobs.com/Ankura/job/New-York-NY/University-Intern--Disputes---Economics---Financial-Services-Disputes_R104995",
+      "Source": "Official ATS Workday:ankura/Ankura",
+      "Status": "Confirmed official posting"
+    },
+    {
+      "Company": "Ankura",
+      "Category": "Litigation, Antitrust & Damages",
+      "Title": "University Intern, Disputes & Economics - Financial Services Disputes",
+      "Location": "Washington D.C.",
+      "Region": "North America",
+      "URL": "https://ankura.wd5.myworkdayjobs.com/Ankura/job/Washington-DC/University-Intern--Disputes---Economics---Financial-Services-Disputes_R104993",
+      "Source": "Official ATS Workday:ankura/Ankura",
+      "Status": "Confirmed official posting"
+    },
+    {
+      "Company": "Berkeley Research Group",
+      "Category": "Litigation, Antitrust & Damages",
+      "Title": "Summer Economist- 2027",
+      "Location": "2 Locations",
+      "Region": "Remote / Unspecified",
+      "URL": "https://thinkbrg.wd5.myworkdayjobs.com/BRG_External_Career_Site/job/Washington-DC/Economist-Intern--2027_JR101164",
+      "Source": "Official ATS Workday:thinkbrg/BRG_External_Career_Site",
       "Status": "Confirmed official posting"
     }
   ]

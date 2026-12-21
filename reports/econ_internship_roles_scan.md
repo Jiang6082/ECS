@@ -1,10 +1,10 @@
 # Econ Consulting Internship Scan (v1: ATS boards)
 
-Scanned: 2026-12-20T17:39:54.178Z
+Scanned: 2026-12-21T21:37:23.642Z
 Firms in universe: 232
 Firms with at least one live ATS board: 49
-Internship roles: 50
-Entry-level analyst roles: 18
+Internship roles: 54
+Entry-level analyst roles: 19
 
 Criteria: open posting on an official ATS board; internship / summer analyst / summer associate / placement wording; economics-consulting function (large multi-practice firms must also match an economics, disputes, transfer-pricing, policy or HEOR keyword); excludes PhD/MBA/JD-only, recruiting events, and titles dated for past cycles.
 
@@ -31,6 +31,10 @@ Criteria: open posting on an official ATS board; internship / summer analyst / s
 - **Compass Lexecon** — [Summer Intern | Competition Practice | London](https://fticonsulting.wd108.myworkdayjobs.com/CompassLexeconCareers/job/London-United-Kingdom/Summer-Intern---Competition-Practice---London_JR261342) — London, United Kingdom (Official ATS Workday:fticonsulting/CompassLexeconCareers; timing: Summer)
 - **E.CA Economics** — [Intern at Economics Consultancy (m/f/d)](https://e-ca.jobs.personio.de/job/369975) — Berlin (Official ATS Personio:e-ca; timing not stated in title)
 - **Energy + Environmental Economics (E3)** — [2027 Consulting Internship](https://jobs.lever.co/ethree/4e029b3e-2c44-4f90-a04c-3980f4dedd57) — San Francisco, CA; Boston, MA; New York, NY; Calgary, Alberta (Official ATS Lever:ethree; timing: 2027)
+- **Frontier Economics** — [2027 Economic Analyst Internship (Long-term) - Amsterdam (Dutch speaking)](https://frontiereconomics.wd3.myworkdayjobs.com/Frontier_Economics_Careers/job/Amsterdam/XMLNAME-2027-Economic-Analyst-Internship--Long-term----Amsterdam_JR10263) — Amsterdam (Official ATS Workday:frontiereconomics/Frontier_Economics_Careers; timing: 2027)
+- **Frontier Economics** — [2027 Economic Analyst Internship (Long-term) - Paris](https://frontiereconomics.wd3.myworkdayjobs.com/Frontier_Economics_Careers/job/Paris/XMLNAME-2027-Economic-Analyst-Internship--Long-term----Paris_JR10257) — Paris (Official ATS Workday:frontiereconomics/Frontier_Economics_Careers; timing: 2027)
+- **Frontier Economics** — [2027 Economic Internship (Short-term) - Berlin](https://frontiereconomics.wd3.myworkdayjobs.com/Frontier_Economics_Careers/job/Berlin/XMLNAME-2027-Economic-Internship--Short-term----Berlin_JR10259) — Berlin (Official ATS Workday:frontiereconomics/Frontier_Economics_Careers; timing: 2027)
+- **Frontier Economics** — [2027 Economic Internship (Short-term) - Cologne](https://frontiereconomics.wd3.myworkdayjobs.com/Frontier_Economics_Careers/job/Cologne/XMLNAME-2027-Economic-Internship--Short-term----Cologne_JR10249) — Cologne (Official ATS Workday:frontiereconomics/Frontier_Economics_Careers; timing: 2027)
 - **FTI Consulting (Economic Consulting)** — [2027 Intern (Energy), Economic Regulation Advisory](https://fticonsulting.wd108.myworkdayjobs.com/FTIConsultingCareers/job/Paris-France/XMLNAME-2027-Intern--Energy---Economic-Regulation-Advisory_JR260063) — Paris, France (Official ATS Workday:fticonsulting/FTIConsultingCareers; timing: 2027)
 - **FTI Consulting (Economic Consulting)** — [2027 Intern, Economic & Financial Consulting](https://fticonsulting.wd108.myworkdayjobs.com/FTIConsultingCareers/job/Paris-France/ET-2027--Intern--Economic---Financial-Consulting_JR261872) — Paris, France (Official ATS Workday:fticonsulting/FTIConsultingCareers; timing: 2027)
 - **FTI Consulting (Economic Consulting)** — [Intern, Risk & Investigations](https://fticonsulting.wd108.myworkdayjobs.com/FTIConsultingCareers/job/Singapore-Singapore/Intern--Risk---Investigations_JR261777-1) — Singapore, Singapore (Official ATS Workday:fticonsulting/FTIConsultingCareers; timing not stated in title)
@@ -70,6 +74,7 @@ Criteria: open posting on an official ATS board; internship / summer analyst / s
 - **BDO (Transfer Pricing)** — [Tax Associate, Transfer Pricing - Summer 2027 (Atlanta)](https://ebqb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BDOEntryLevelCareers/job/14014) — Atlanta, GA, United States (Official ATS Oracle:ebqb/BDOEntryLevelCareers)
 - **BDO (Transfer Pricing)** — [Tax Associate, Transfer Pricing - Summer 2027 (Cleveland)](https://ebqb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BDOEntryLevelCareers/job/13710) — Cleveland, OH, United States; Akron, OH, United States (Official ATS Oracle:ebqb/BDOEntryLevelCareers)
 - **Eastern Research Group** — [Entry-Level Occupational Safety and Health Data Analyst](https://jobs.lever.co/erg/26fdd838-c4ba-4538-825c-c16b36d18fe1) — Fairfax, VA; Washington, DC; Arlington, VA; Alexandria, VA (Official ATS Lever:erg)
+- **Frontier Economics** — [2027 Graduate Economic Analyst - Cologne](https://frontiereconomics.wd3.myworkdayjobs.com/Frontier_Economics_Careers/job/Cologne/XMLNAME-2027-Graduate-Economic-Analyst---Cologne_JR10251) — Cologne (Official ATS Workday:frontiereconomics/Frontier_Economics_Careers)
 - **HR&A Advisors** — [Analyst, Inclusive Cities](https://hraadvisors.applytojob.com/apply/OIdLbkgMzp/Analyst-Inclusive-Cities) — New York, NY (Official ATS JazzHR:hraadvisors)
 - **HR&A Advisors** — [Analyst, Real Estate](https://hraadvisors.applytojob.com/apply/8bcLYtkdBZ/Analyst-Real-Estate) — New York, NY (Official ATS JazzHR:hraadvisors)
 - **HR&A Advisors** — [Analyst, Real Estate](https://hraadvisors.applytojob.com/apply/qq1AGC21ZP/Analyst-Real-Estate) — Washington, DC, DC (Official ATS JazzHR:hraadvisors)
@@ -90,8 +95,8 @@ Criteria: open posting on an official ATS board; internship / summer analyst / s
 - Berkeley Research Group
 - Intensity
 - Ankura
+- Guidehouse
 - Kroll
-- Stout
 - Houlihan Lokey (Dispute Resolution Consulting)
 - Global Economics Group
 - Greylock McKinnon Associates
@@ -206,7 +211,6 @@ Criteria: open posting on an official ATS board; internship / summer analyst / s
 - BERL
 - Asia Competition Associates
 - Mathematica
-- ICF
 - RTI International
 - Westat
 - NORC at the University of Chicago
@@ -232,12 +236,14 @@ Criteria: open posting on an official ATS board; internship / summer analyst / s
 - Concentric Energy Advisors
 - ScottMadden
 - Demand Side Analytics
+- Wood Mackenzie
 - Resources for the Future
 - Rhodium Group
 - Potomac Economics
 - Monitoring Analytics
 - Opinion Dynamics
 - Deloitte (Economics / Transfer Pricing)
+- PwC (Economics / Transfer Pricing / Forensics)
 - EY (QUEST / Economic Advisory / Transfer Pricing)
 - RSM (Transfer Pricing)
 - Crowe (Transfer Pricing)
@@ -250,7 +256,6 @@ Criteria: open posting on an official ATS board; internship / summer analyst / s
 - EY UK Economic Advisory
 - Grant Thornton UK Economic Consulting
 - KPMG Singapore Economics & Regulation
-- IQVIA (HEOR)
 - Evidera (Thermo Fisher)
 - Dobson DaVanzo & Associates
 - Milliman

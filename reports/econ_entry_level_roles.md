@@ -1,7 +1,7 @@
 # Entry-Level Econ Consulting Analyst Roles
 
-Scanned: 2026-12-20T17:40:09.570Z
-Roles: 18
+Scanned: 2026-12-21T21:37:58.750Z
+Roles: 19
 
 Full-time analyst / research analyst / associate roles aimed at new graduates, found on the same official boards as the internship scan.
 
@@ -17,9 +17,10 @@ Full-time analyst / research analyst / associate roles aimed at new graduates, f
 - **HR&A Advisors** - [Research Analyst, Real Estate](https://hraadvisors.applytojob.com/apply/j8PTH47DgC/Research-Analyst-Real-Estate) - Raleigh, NC - Confirmed official posting (Official ATS JazzHR:hraadvisors): timing not stated in title
 - **Oxford Economics** - [Research Associate - Thought Leadership - New York](https://careers.oxfordeconomics.com/en/postings/9bcbcc7c-719c-4d1a-91f3-f19ebf654943) - New York, US - Confirmed official posting (Official ATS Pinpoint:careers.oxfordeconomics.com): timing not stated in title; graduation years mentioned: 2025, 2026
 
-### Europe (4)
+### Europe (5)
 
 - **Aurora Energy Research** - [Research Associate, Ireland](https://careers.auroraer.com/en/postings/f8966b28-4438-40b1-b526-55230a4acc34) - Oxford, UK - Confirmed official posting (Official ATS Pinpoint:careers.auroraer.com): timing not stated in title
+- **Frontier Economics** - [2027 Graduate Economic Analyst - Cologne](https://frontiereconomics.wd3.myworkdayjobs.com/Frontier_Economics_Careers/job/Cologne/XMLNAME-2027-Graduate-Economic-Analyst---Cologne_JR10251) - Cologne - Confirmed official posting (Official ATS Workday:frontiereconomics/Frontier_Economics_Careers): timing: 2027
 - **Oxford Economics** - [Analyst, Europe Healthcare Strategic Insights](https://careers.oxfordeconomics.com/en/postings/0cfd6a4e-b9f1-42f4-9d1a-0872af06e41e) - Remote, Austria - Confirmed official posting (Official ATS Pinpoint:careers.oxfordeconomics.com): timing not stated in title
 - **The Brattle Group** - [Research Analyst - International Arbitration - Madrid - Immediate Start](https://job-boards.greenhouse.io/thebrattlegroup/jobs/4744137005) - Madrid, Spain - Confirmed official posting (Official ATS Greenhouse:thebrattlegroup): timing not stated in title
 - **The Brattle Group** - [Research Analyst - International Arbitration (Accounting)- London](https://job-boards.greenhouse.io/thebrattlegroup/jobs/4765611005) - London, England, United Kingdom - Confirmed official posting (Official ATS Greenhouse:thebrattlegroup): timing not stated in title

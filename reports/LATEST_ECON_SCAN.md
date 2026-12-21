@@ -1,26 +1,26 @@
 # ECS Latest Econ Consulting Scan
 
-Last updated: 2026-12-20T17:40:09.570Z
+Last updated: 2026-12-21T21:37:58.750Z
 
 ## Summary
 
 - Firms searched: 232
 - Career pages checked: 234
-- Current internship roles: 50
-- Entry-level analyst roles: 18 ([list](econ_entry_level_roles.md))
+- Current internship roles: 54
+- Entry-level analyst roles: 19 ([list](econ_entry_level_roles.md))
 - New stable job URLs since previous scan: 0
-- No longer present since previous scan: 1
-- Firms with matching roles: 15
+- No longer present since previous scan: 3
+- Firms with matching roles: 16
 - Confirmed no open postings: 7
-- Openings but no matching role: 26
-- Could not fully verify: 184
+- Openings but no matching role: 24
+- Could not fully verify: 185
 
 ## Internships By Practice Area
 
 - Litigation, Antitrust & Damages: 35
+- Competition & Regulatory (Europe): 7
 - Policy & Research Economics: 5
 - Energy & Environmental Economics: 3
-- Competition & Regulatory (Europe): 3
 - Macro & Economic Research: 2
 - Transfer Pricing & Valuation: 1
 - Health Economics & HEOR: 1
@@ -65,7 +65,9 @@ _None._
 
 ## No Longer Present
 
-- **BDO (Transfer Pricing)** - [Advisory Intern, Risk, Claims Recovery - Summer 2027 (Chicago, Dallas, Grand Rapids)](https://ebqb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BDOEntryLevelCareers/job/13676) - Chicago, IL, United States; Dallas, TX, United States; Grand Rapids, MI, United States
+- **Ankura** - [University Intern, Disputes & Economics - Financial Services Disputes](https://ankura.wd5.myworkdayjobs.com/Ankura/job/New-York-NY/University-Intern--Disputes---Economics---Financial-Services-Disputes_R104995) - New York, NY
+- **Ankura** - [University Intern, Disputes & Economics - Financial Services Disputes](https://ankura.wd5.myworkdayjobs.com/Ankura/job/Washington-DC/University-Intern--Disputes---Economics---Financial-Services-Disputes_R104993) - Washington D.C.
+- **Berkeley Research Group** - [Summer Economist- 2027](https://thinkbrg.wd5.myworkdayjobs.com/BRG_External_Career_Site/job/Washington-DC/Economist-Intern--2027_JR101164) - 2 Locations
 
 ## Full Reports
 
