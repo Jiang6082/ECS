@@ -1,18 +1,22 @@
 # Econ Consulting Internship Scan (v1: ATS boards)
 
-Scanned: 2026-12-21T21:37:23.642Z
+Scanned: 2026-12-22T19:52:22.566Z
 Firms in universe: 232
-Firms with at least one live ATS board: 49
-Internship roles: 54
-Entry-level analyst roles: 19
+Firms with at least one live ATS board: 52
+Internship roles: 56
+Entry-level analyst roles: 22
 
 Criteria: open posting on an official ATS board; internship / summer analyst / summer associate / placement wording; economics-consulting function (large multi-practice firms must also match an economics, disputes, transfer-pricing, policy or HEOR keyword); excludes PhD/MBA/JD-only, recruiting events, and titles dated for past cycles.
 
 ## Internships
 
+- **Ankura** — [University Intern, Disputes & Economics](https://ankura.wd5.myworkdayjobs.com/Ankura/job/Los-Angeles-CA/University-Intern--Disputes---Economics_R104987) — Los Angeles, CA (Official ATS Workday:ankura/Ankura; timing not stated in title)
+- **Ankura** — [University Intern, Disputes & Economics - Financial Services Disputes](https://ankura.wd5.myworkdayjobs.com/Ankura/job/New-York-NY/University-Intern--Disputes---Economics---Financial-Services-Disputes_R104995) — New York, NY (Official ATS Workday:ankura/Ankura; timing not stated in title)
+- **Ankura** — [University Intern, Disputes & Economics - Financial Services Disputes](https://ankura.wd5.myworkdayjobs.com/Ankura/job/Washington-DC/University-Intern--Disputes---Economics---Financial-Services-Disputes_R104993) — Washington D.C. (Official ATS Workday:ankura/Ankura; timing not stated in title)
 - **Aurora Energy Research** — [Energy Research Intern (with preference for women)](https://careers.auroraer.com/en/postings/4a7d9277-c38e-4a4f-b652-47f7705d0136) — São Paulo, Brazil (Official ATS Pinpoint:careers.auroraer.com; timing not stated in title)
 - **Aurora Energy Research** — [Research Intern (長期インターン)](https://careers.auroraer.com/en/postings/a0fa0ca9-5ff2-459f-95c6-2912c80e6afe) — Tokyo, Japan (Official ATS Pinpoint:careers.auroraer.com; timing not stated in title)
 - **BDO (Transfer Pricing)** — [Tax Intern, Transfer Pricing - Summer 2027 (Dallas)](https://ebqb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BDOEntryLevelCareers/job/13832) — Dallas, TX, United States (Official ATS Oracle:ebqb/BDOEntryLevelCareers; timing: Summer 2027)
+- **Berkeley Research Group** — [Summer Economist- 2027](https://thinkbrg.wd5.myworkdayjobs.com/BRG_External_Career_Site/job/Washington-DC/Economist-Intern--2027_JR101164) — 2 Locations (Official ATS Workday:thinkbrg/BRG_External_Career_Site; timing: 2027)
 - **Charles River Associates** — [(2028 Bachelor's/Master's graduates) Accounting/Business/Finance Consulting Analyst/Associate Intern (Summer 2027)](https://job-boards.greenhouse.io/charlesriverassociates/jobs/8160288) — Boston, MA, United States (Official ATS Greenhouse:charlesriverassociates; timing: Summer 2027; graduation years mentioned: 2027, 2028)
 - **Charles River Associates** — [(2028 Bachelor's/Master's graduates) Economics Consulting Analyst/Associate Intern (Summer 2027)](https://job-boards.greenhouse.io/charlesriverassociates/jobs/8120300) — Boston, MA, United States; Chicago, IL, United States; New York, NY, United States; Oakland, CA, United States; Salt Lake City, UT, United States; Washington, DC, United States (Official ATS Greenhouse:charlesriverassociates; timing: Summer 2027; graduation years mentioned: 2027, 2028)
 - **Charles River Associates** — [(2028 Bachelor's/Master's graduates) Economics Consulting Analyst/Associate Intern (Summer 2027)](https://job-boards.greenhouse.io/charlesriverassociates/jobs/8413002) — Toronto, ON, Canada (Official ATS Greenhouse:charlesriverassociates; timing: Summer 2027; graduation years mentioned: 2027, 2028)
@@ -31,13 +35,10 @@ Criteria: open posting on an official ATS board; internship / summer analyst / s
 - **Compass Lexecon** — [Summer Intern | Competition Practice | London](https://fticonsulting.wd108.myworkdayjobs.com/CompassLexeconCareers/job/London-United-Kingdom/Summer-Intern---Competition-Practice---London_JR261342) — London, United Kingdom (Official ATS Workday:fticonsulting/CompassLexeconCareers; timing: Summer)
 - **E.CA Economics** — [Intern at Economics Consultancy (m/f/d)](https://e-ca.jobs.personio.de/job/369975) — Berlin (Official ATS Personio:e-ca; timing not stated in title)
 - **Energy + Environmental Economics (E3)** — [2027 Consulting Internship](https://jobs.lever.co/ethree/4e029b3e-2c44-4f90-a04c-3980f4dedd57) — San Francisco, CA; Boston, MA; New York, NY; Calgary, Alberta (Official ATS Lever:ethree; timing: 2027)
-- **Frontier Economics** — [2027 Economic Analyst Internship (Long-term) - Amsterdam (Dutch speaking)](https://frontiereconomics.wd3.myworkdayjobs.com/Frontier_Economics_Careers/job/Amsterdam/XMLNAME-2027-Economic-Analyst-Internship--Long-term----Amsterdam_JR10263) — Amsterdam (Official ATS Workday:frontiereconomics/Frontier_Economics_Careers; timing: 2027)
-- **Frontier Economics** — [2027 Economic Analyst Internship (Long-term) - Paris](https://frontiereconomics.wd3.myworkdayjobs.com/Frontier_Economics_Careers/job/Paris/XMLNAME-2027-Economic-Analyst-Internship--Long-term----Paris_JR10257) — Paris (Official ATS Workday:frontiereconomics/Frontier_Economics_Careers; timing: 2027)
-- **Frontier Economics** — [2027 Economic Internship (Short-term) - Berlin](https://frontiereconomics.wd3.myworkdayjobs.com/Frontier_Economics_Careers/job/Berlin/XMLNAME-2027-Economic-Internship--Short-term----Berlin_JR10259) — Berlin (Official ATS Workday:frontiereconomics/Frontier_Economics_Careers; timing: 2027)
-- **Frontier Economics** — [2027 Economic Internship (Short-term) - Cologne](https://frontiereconomics.wd3.myworkdayjobs.com/Frontier_Economics_Careers/job/Cologne/XMLNAME-2027-Economic-Internship--Short-term----Cologne_JR10249) — Cologne (Official ATS Workday:frontiereconomics/Frontier_Economics_Careers; timing: 2027)
 - **FTI Consulting (Economic Consulting)** — [2027 Intern (Energy), Economic Regulation Advisory](https://fticonsulting.wd108.myworkdayjobs.com/FTIConsultingCareers/job/Paris-France/XMLNAME-2027-Intern--Energy---Economic-Regulation-Advisory_JR260063) — Paris, France (Official ATS Workday:fticonsulting/FTIConsultingCareers; timing: 2027)
 - **FTI Consulting (Economic Consulting)** — [2027 Intern, Economic & Financial Consulting](https://fticonsulting.wd108.myworkdayjobs.com/FTIConsultingCareers/job/Paris-France/ET-2027--Intern--Economic---Financial-Consulting_JR261872) — Paris, France (Official ATS Workday:fticonsulting/FTIConsultingCareers; timing: 2027)
 - **FTI Consulting (Economic Consulting)** — [Intern, Risk & Investigations](https://fticonsulting.wd108.myworkdayjobs.com/FTIConsultingCareers/job/Singapore-Singapore/Intern--Risk---Investigations_JR261777-1) — Singapore, Singapore (Official ATS Workday:fticonsulting/FTIConsultingCareers; timing not stated in title)
+- **Houlihan Lokey (Dispute Resolution Consulting)** — [Summer 2028 Financial Analyst (Class of 2029), Dispute Resolution Consulting - Multiple Locations](https://hl.wd1.myworkdayjobs.com/Campus/job/Los-Angeles-CA-USA/Summer-2028-Financial-Analyst--Class-of-2029---Dispute-Resolution-Consulting---Multiple-Locations_R3806) — 2 Locations (Official ATS Workday:hl/Campus; timing: Summer 2028)
 - **HR&A Advisors** — [2027 Summer Analyst Internship, Housing Affordability](https://hraadvisors.applytojob.com/apply/YNIOvLjcnS/2027-Summer-Analyst-Internship-Housing-Affordability) — New York, NY (Official ATS JazzHR:hraadvisors; timing: 2027 Summer)
 - **HR&A Advisors** — [2027 Summer Analyst Internship, Inclusive Cities](https://hraadvisors.applytojob.com/apply/7sE5ZbYB4P/2027-Summer-Analyst-Internship-Inclusive-Cities) — New York, NY (Official ATS JazzHR:hraadvisors; timing: 2027 Summer)
 - **HR&A Advisors** — [2027 Summer Analyst Internship, Tech & Society](https://hraadvisors.applytojob.com/apply/z6KCQOeODg/2027-Summer-Analyst-Internship-Tech-Society) — New York, NY (Official ATS JazzHR:hraadvisors; timing: 2027 Summer)
@@ -64,17 +65,21 @@ Criteria: open posting on an official ATS board; internship / summer analyst / s
 - **The Brattle Group** — [Research Analyst Intern (Economics & Finance) - Summer 2027](https://job-boards.greenhouse.io/thebrattlegroup/jobs/4757511005) — Chicago, Illinois, United States (Official ATS Greenhouse:thebrattlegroup; timing: Summer 2027)
 - **The Brattle Group** — [Research Analyst Intern (Economics) - Summer 2027](https://job-boards.greenhouse.io/thebrattlegroup/jobs/4735674005) — Washington, District of Columbia, United States (Official ATS Greenhouse:thebrattlegroup; timing: Summer 2027)
 - **The Brattle Group** — [Summer Associate - 2027](https://job-boards.greenhouse.io/thebrattlegroup/jobs/4764485005) — Washington, District of Columbia, United States (Official ATS Greenhouse:thebrattlegroup; timing: 2027)
+- **Trinity Life Sciences** — [Summer Associate - Value, Access and Pricing - London (Hybrid)](https://trinitylifesciences.wd108.myworkdayjobs.com/Trinity/job/London---Lime-Street/Summer-Associate---Value--Access-and-Pricing---London--Hybrid-_JR100935) — London - Lime Street (Official ATS Workday:trinitylifesciences/Trinity; timing: Summer)
 
 ## Entry-Level Analyst Roles
 
+- **Ankura** — [University Associate, Disputes & Economics - Financial Services Advisory (NYC)](https://ankura.wd5.myworkdayjobs.com/Ankura/job/New-York-NY/University-Associate--Disputes---Economics---Financial-Services-Advisory--NYC-_R104989) — New York, NY (Official ATS Workday:ankura/Ankura)
+- **Ankura** — [University Associate, Disputes & Economics - Intellectual Property (Ann Arbor - Jan 2027)](https://ankura.wd5.myworkdayjobs.com/Ankura/job/Ann-Arbor-MI/University-Associate--Disputes---Economics---Intellectual-Property--Ann-Arbor---Jan-2027-_R105201) — Ann Arbor, MI (Official ATS Workday:ankura/Ankura)
+- **Ankura** — [University Associate, Disputes & Economics - Valuation & Transaction Advisory](https://ankura.wd5.myworkdayjobs.com/Ankura/job/Chicago-IL/University-Associate--Disputes---Economics---Valuation---Transaction-Advisory_R104983) — Chicago, IL (Official ATS Workday:ankura/Ankura)
 - **Aurora Energy Research** — [2028 Graduate Analyst Opportunity (Tokyo)](https://careers.auroraer.com/en/postings/36016ed0-32b1-44ac-8d33-0f5ae74932c9) — Tokyo, Japan (Official ATS Pinpoint:careers.auroraer.com)
 - **Aurora Energy Research** — [Research Associate](https://careers.auroraer.com/en/postings/f564f5e6-867d-4bed-92ec-7b8ca70ffe31) — Tokyo, Japan (Official ATS Pinpoint:careers.auroraer.com)
 - **Aurora Energy Research** — [Research Associate, ASEAN (Vietnamese or Thai Speaking)](https://careers.auroraer.com/en/postings/85a6b607-ad7e-4028-a9ec-b0dc1c627e43) — Singapore (Official ATS Pinpoint:careers.auroraer.com)
 - **Aurora Energy Research** — [Research Associate, Ireland](https://careers.auroraer.com/en/postings/f8966b28-4438-40b1-b526-55230a4acc34) — Oxford, UK (Official ATS Pinpoint:careers.auroraer.com)
 - **BDO (Transfer Pricing)** — [Tax Associate, Transfer Pricing - Summer 2027 (Atlanta)](https://ebqb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BDOEntryLevelCareers/job/14014) — Atlanta, GA, United States (Official ATS Oracle:ebqb/BDOEntryLevelCareers)
 - **BDO (Transfer Pricing)** — [Tax Associate, Transfer Pricing - Summer 2027 (Cleveland)](https://ebqb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BDOEntryLevelCareers/job/13710) — Cleveland, OH, United States; Akron, OH, United States (Official ATS Oracle:ebqb/BDOEntryLevelCareers)
+- **Berkeley Research Group** — [Analyst, Data Analytics](https://thinkbrg.wd5.myworkdayjobs.com/BRG_External_Career_Site/job/Washington-DC/Analyst--Data-Analytics_JR101209) — Washington, DC (Official ATS Workday:thinkbrg/BRG_External_Career_Site)
 - **Eastern Research Group** — [Entry-Level Occupational Safety and Health Data Analyst](https://jobs.lever.co/erg/26fdd838-c4ba-4538-825c-c16b36d18fe1) — Fairfax, VA; Washington, DC; Arlington, VA; Alexandria, VA (Official ATS Lever:erg)
-- **Frontier Economics** — [2027 Graduate Economic Analyst - Cologne](https://frontiereconomics.wd3.myworkdayjobs.com/Frontier_Economics_Careers/job/Cologne/XMLNAME-2027-Graduate-Economic-Analyst---Cologne_JR10251) — Cologne (Official ATS Workday:frontiereconomics/Frontier_Economics_Careers)
 - **HR&A Advisors** — [Analyst, Inclusive Cities](https://hraadvisors.applytojob.com/apply/OIdLbkgMzp/Analyst-Inclusive-Cities) — New York, NY (Official ATS JazzHR:hraadvisors)
 - **HR&A Advisors** — [Analyst, Real Estate](https://hraadvisors.applytojob.com/apply/8bcLYtkdBZ/Analyst-Real-Estate) — New York, NY (Official ATS JazzHR:hraadvisors)
 - **HR&A Advisors** — [Analyst, Real Estate](https://hraadvisors.applytojob.com/apply/qq1AGC21ZP/Analyst-Real-Estate) — Washington, DC, DC (Official ATS JazzHR:hraadvisors)
@@ -92,12 +97,9 @@ Criteria: open posting on an official ATS board; internship / summer analyst / s
 - Analysis Group
 - NERA Economic Consulting
 - Bates White
-- Berkeley Research Group
 - Intensity
-- Ankura
 - Guidehouse
 - Kroll
-- Houlihan Lokey (Dispute Resolution Consulting)
 - Global Economics Group
 - Greylock McKinnon Associates
 - Economists Incorporated
@@ -211,6 +213,7 @@ Criteria: open posting on an official ATS board; internship / summer analyst / s
 - BERL
 - Asia Competition Associates
 - Mathematica
+- ICF
 - RTI International
 - Westat
 - NORC at the University of Chicago
@@ -236,14 +239,12 @@ Criteria: open posting on an official ATS board; internship / summer analyst / s
 - Concentric Energy Advisors
 - ScottMadden
 - Demand Side Analytics
-- Wood Mackenzie
 - Resources for the Future
 - Rhodium Group
 - Potomac Economics
 - Monitoring Analytics
 - Opinion Dynamics
 - Deloitte (Economics / Transfer Pricing)
-- PwC (Economics / Transfer Pricing / Forensics)
 - EY (QUEST / Economic Advisory / Transfer Pricing)
 - RSM (Transfer Pricing)
 - Crowe (Transfer Pricing)
@@ -256,6 +257,7 @@ Criteria: open posting on an official ATS board; internship / summer analyst / s
 - EY UK Economic Advisory
 - Grant Thornton UK Economic Consulting
 - KPMG Singapore Economics & Regulation
+- IQVIA (HEOR)
 - Evidera (Thermo Fisher)
 - Dobson DaVanzo & Associates
 - Milliman

@@ -1,10 +1,10 @@
 # Econ Consulting Internship Scan v2
 
-Scanned: 2026-12-21T21:37:58.750Z
+Scanned: 2026-12-22T19:53:07.764Z
 Firms searched: 232
 Career pages checked: 234
-Internship roles/leads retained: 54
-Entry-level analyst roles (separate report): 19
+Internship roles/leads retained: 56
+Entry-level analyst roles (separate report): 22
 
 Scope: litigation/antitrust economics, competition & regulatory economics, policy & research economics, energy economics, transfer pricing & valuation, Big-4 economics practices, health economics / HEOR, and macro research consultancies. Target: internships, summer analyst/associate/consultant programs, placements and vacation schemes for the 2027 cycle (undated postings kept).
 
@@ -15,8 +15,11 @@ Status guide:
 
 ## Roles And Leads By Region
 
-### North America (25)
+### North America (28)
 
+- **Ankura** - [University Intern, Disputes & Economics](https://ankura.wd5.myworkdayjobs.com/Ankura/job/Los-Angeles-CA/University-Intern--Disputes---Economics_R104987) - Los Angeles, CA - Confirmed official posting (Official ATS Workday:ankura/Ankura): timing not stated in title
+- **Ankura** - [University Intern, Disputes & Economics - Financial Services Disputes](https://ankura.wd5.myworkdayjobs.com/Ankura/job/New-York-NY/University-Intern--Disputes---Economics---Financial-Services-Disputes_R104995) - New York, NY - Confirmed official posting (Official ATS Workday:ankura/Ankura): timing not stated in title
+- **Ankura** - [University Intern, Disputes & Economics - Financial Services Disputes](https://ankura.wd5.myworkdayjobs.com/Ankura/job/Washington-DC/University-Intern--Disputes---Economics---Financial-Services-Disputes_R104993) - Washington D.C. - Confirmed official posting (Official ATS Workday:ankura/Ankura): timing not stated in title
 - **BDO (Transfer Pricing)** - [Tax Intern, Transfer Pricing - Summer 2027 (Dallas)](https://ebqb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BDOEntryLevelCareers/job/13832) - Dallas, TX, United States - Confirmed official posting (Official ATS Oracle:ebqb/BDOEntryLevelCareers): timing: Summer 2027
 - **Charles River Associates** - [(2028 Bachelor's/Master's graduates) Accounting/Business/Finance Consulting Analyst/Associate Intern (Summer 2027)](https://job-boards.greenhouse.io/charlesriverassociates/jobs/8160288) - Boston, MA, United States - Confirmed official posting (Official ATS Greenhouse:charlesriverassociates): timing: Summer 2027; graduation years mentioned: 2027, 2028
 - **Charles River Associates** - [(2028 Bachelor's/Master's graduates) Economics Consulting Analyst/Associate Intern (Summer 2027)](https://job-boards.greenhouse.io/charlesriverassociates/jobs/8120300) - Boston, MA, United States; Chicago, IL, United States; New York, NY, United States; Oakland, CA, United States; Salt Lake City, UT, United States; Washington, DC, United States - Confirmed official posting (Official ATS Greenhouse:charlesriverassociates): timing: Summer 2027; graduation years mentioned: 2027, 2028
@@ -43,7 +46,7 @@ Status guide:
 - **The Brattle Group** - [Research Analyst Intern (Economics) - Summer 2027](https://job-boards.greenhouse.io/thebrattlegroup/jobs/4735674005) - Washington, District of Columbia, United States - Confirmed official posting (Official ATS Greenhouse:thebrattlegroup): timing: Summer 2027
 - **The Brattle Group** - [Summer Associate - 2027](https://job-boards.greenhouse.io/thebrattlegroup/jobs/4764485005) - Washington, District of Columbia, United States - Confirmed official posting (Official ATS Greenhouse:thebrattlegroup): timing: 2027
 
-### Europe (25)
+### Europe (22)
 
 - **Charles River Associates** - [Intern (European Competition practice)](https://job-boards.greenhouse.io/charlesriverassociates/jobs/4467334) - Brussels, Belgium - Confirmed official posting (Official ATS Greenhouse:charlesriverassociates): timing not stated in title
 - **Charles River Associates** - [Intern (European Competition practice)](https://job-boards.greenhouse.io/charlesriverassociates/jobs/8420886) - Paris, France - Confirmed official posting (Official ATS Greenhouse:charlesriverassociates): timing not stated in title
@@ -59,10 +62,6 @@ Status guide:
 - **Compass Lexecon** - [Intern | Energy Practice | London](https://fticonsulting.wd108.myworkdayjobs.com/CompassLexeconCareers/job/London-United-Kingdom/Intern---Energy-Practice---London_JR261417) - London, United Kingdom - Confirmed official posting (Official ATS Workday:fticonsulting/CompassLexeconCareers): timing not stated in title
 - **Compass Lexecon** - [Summer Intern | Competition Practice | London](https://fticonsulting.wd108.myworkdayjobs.com/CompassLexeconCareers/job/London-United-Kingdom/Summer-Intern---Competition-Practice---London_JR261342) - London, United Kingdom - Confirmed official posting (Official ATS Workday:fticonsulting/CompassLexeconCareers): timing: Summer
 - **E.CA Economics** - [Intern at Economics Consultancy (m/f/d)](https://e-ca.jobs.personio.de/job/369975) - Berlin - Confirmed official posting (Official ATS Personio:e-ca): timing not stated in title
-- **Frontier Economics** - [2027 Economic Analyst Internship (Long-term) - Amsterdam (Dutch speaking)](https://frontiereconomics.wd3.myworkdayjobs.com/Frontier_Economics_Careers/job/Amsterdam/XMLNAME-2027-Economic-Analyst-Internship--Long-term----Amsterdam_JR10263) - Amsterdam - Confirmed official posting (Official ATS Workday:frontiereconomics/Frontier_Economics_Careers): timing: 2027
-- **Frontier Economics** - [2027 Economic Analyst Internship (Long-term) - Paris](https://frontiereconomics.wd3.myworkdayjobs.com/Frontier_Economics_Careers/job/Paris/XMLNAME-2027-Economic-Analyst-Internship--Long-term----Paris_JR10257) - Paris - Confirmed official posting (Official ATS Workday:frontiereconomics/Frontier_Economics_Careers): timing: 2027
-- **Frontier Economics** - [2027 Economic Internship (Short-term) - Berlin](https://frontiereconomics.wd3.myworkdayjobs.com/Frontier_Economics_Careers/job/Berlin/XMLNAME-2027-Economic-Internship--Short-term----Berlin_JR10259) - Berlin - Confirmed official posting (Official ATS Workday:frontiereconomics/Frontier_Economics_Careers): timing: 2027
-- **Frontier Economics** - [2027 Economic Internship (Short-term) - Cologne](https://frontiereconomics.wd3.myworkdayjobs.com/Frontier_Economics_Careers/job/Cologne/XMLNAME-2027-Economic-Internship--Short-term----Cologne_JR10249) - Cologne - Confirmed official posting (Official ATS Workday:frontiereconomics/Frontier_Economics_Careers): timing: 2027
 - **FTI Consulting (Economic Consulting)** - [2027 Intern (Energy), Economic Regulation Advisory](https://fticonsulting.wd108.myworkdayjobs.com/FTIConsultingCareers/job/Paris-France/XMLNAME-2027-Intern--Energy---Economic-Regulation-Advisory_JR260063) - Paris, France - Confirmed official posting (Official ATS Workday:fticonsulting/FTIConsultingCareers): timing: 2027
 - **FTI Consulting (Economic Consulting)** - [2027 Intern, Economic & Financial Consulting](https://fticonsulting.wd108.myworkdayjobs.com/FTIConsultingCareers/job/Paris-France/ET-2027--Intern--Economic---Financial-Consulting_JR261872) - Paris, France - Confirmed official posting (Official ATS Workday:fticonsulting/FTIConsultingCareers): timing: 2027
 - **Oxford Economics** - [2027 UK Placement Programme (London, Belfast & Oxford)](https://careers.oxfordeconomics.com/en/postings/0f831a56-2ad7-4ee9-a267-b5a2954f37d9) - London, UK - Confirmed official posting (Official ATS Pinpoint:careers.oxfordeconomics.com): timing: 2027
@@ -70,6 +69,7 @@ Status guide:
 - **Technopolis Group** - [Full time paid Internship / Stage Paris](https://technopolis-group.jobs.personio.com/job/2247787) - Paris - Confirmed official posting (Official ATS Personio:technopolis-group): timing not stated in title
 - **Technopolis Group** - [Full time paid Internship DSU/ Stage DSU Paris](https://technopolis-group.jobs.personio.com/job/2827272) - Paris - Confirmed official posting (Official ATS Personio:technopolis-group): timing not stated in title
 - **The Brattle Group** - [Research Analyst - International Arbitration - Madrid - Summer 2027](https://job-boards.greenhouse.io/thebrattlegroup/jobs/4758296005) - Madrid, Spain - Confirmed official posting (Official ATS Greenhouse:thebrattlegroup): timing: Summer 2027
+- **Trinity Life Sciences** - [Summer Associate - Value, Access and Pricing - London (Hybrid)](https://trinitylifesciences.wd108.myworkdayjobs.com/Trinity/job/London---Lime-Street/Summer-Associate---Value--Access-and-Pricing---London--Hybrid-_JR100935) - London - Lime Street - Confirmed official posting (Official ATS Workday:trinitylifesciences/Trinity): timing: Summer
 
 ### Asia (2)
 
@@ -96,8 +96,10 @@ _None._
 
 _None._
 
-### Remote / Unspecified (1)
+### Remote / Unspecified (3)
 
+- **Berkeley Research Group** - [Summer Economist- 2027](https://thinkbrg.wd5.myworkdayjobs.com/BRG_External_Career_Site/job/Washington-DC/Economist-Intern--2027_JR101164) - 2 Locations - Confirmed official posting (Official ATS Workday:thinkbrg/BRG_External_Career_Site): timing: 2027
+- **Houlihan Lokey (Dispute Resolution Consulting)** - [Summer 2028 Financial Analyst (Class of 2029), Dispute Resolution Consulting - Multiple Locations](https://hl.wd1.myworkdayjobs.com/Campus/job/Los-Angeles-CA-USA/Summer-2028-Financial-Analyst--Class-of-2029---Dispute-Resolution-Consulting---Multiple-Locations_R3806) - 2 Locations - Confirmed official posting (Official ATS Workday:hl/Campus): timing: Summer 2028
 - **Oxford Economics** - [Junior Analyst, APAC Healthcare Strategic Insights (Internship)](https://careers.oxfordeconomics.com/en/postings/99b7d294-5300-4554-b954-86682a0ba927) - Remote - Confirmed official posting (Official ATS Pinpoint:careers.oxfordeconomics.com): timing not stated in title
 
 ## Confirmed: Enumerated Source Reports No Open Postings
@@ -124,18 +126,19 @@ _None._
 - Econ One
 - Fathom Consulting
 - Fideres
+- Frontier Economics
 - Grant Thornton (Transfer Pricing / Economics)
 - HKA
-- IQVIA (HEOR)
 - J.S. Held
 - Lightcast
 - Nous Group
+- PwC (Economics / Transfer Pricing / Forensics)
 - SEO Amsterdam Economics
 - Stanford Consulting Group
 - Stout
 - Synapse Energy Economics
-- Trinity Life Sciences
 - Urban Institute
+- Wood Mackenzie
 
 ## Unverified: Could Not Fully Enumerate
 
@@ -152,7 +155,6 @@ No official source was enumerated (email-only applications, unsupported ATS, or 
 - Analysis & Inference
 - Analysis Group
 - Andersen (Transfer Pricing)
-- Ankura
 - Appleseed
 - Applied Economics Consulting Group
 - Ashenfelter & Ashmore
@@ -165,7 +167,6 @@ No official source was enumerated (email-only applications, unsupported ATS, or 
 - Bates Group
 - Bates White
 - Beacon Economics
-- Berkeley Research Group
 - BiGGAR Economics
 - Broadstreet HEOR
 - CE Delft
@@ -228,10 +229,10 @@ No official source was enumerated (email-only applications, unsupported ATS, or 
 - Health Advances
 - Health Management Associates
 - Hemming Morse
-- Houlihan Lokey (Dispute Resolution Consulting)
 - HoustonKemp
 - ICF
 - INFRAS
+- IQVIA (HEOR)
 - Incenta Economic Consulting
 - Indecon
 - Indepen
@@ -287,7 +288,6 @@ No official source was enumerated (email-only applications, unsupported ATS, or 
 - Precision Economics
 - Prognos
 - Prometeia
-- PwC (Economics / Transfer Pricing / Forensics)
 - Quadrant Economics
 - Quantitative Economic Solutions
 - RBB Economics
@@ -324,5 +324,4 @@ No official source was enumerated (email-only applications, unsupported ATS, or 
 - Wakely Consulting Group
 - Welch Consulting
 - Westat
-- Wood Mackenzie
 - Xcenda (Cencora)

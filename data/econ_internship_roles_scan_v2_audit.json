@@ -1,5 +1,5 @@
 {
-  "searchedAt": "2026-12-21T21:37:58.750Z",
+  "searchedAt": "2026-12-22T19:53:07.764Z",
   "companies": [
     "Analysis Group",
     "Cornerstone Research",
@@ -613,13 +613,8 @@
         ]
       },
       "unsupportedAts": [],
-      "boards": [
-        {
-          "source": "Workday:stout/Stout-Experienced-Careers",
-          "jobsSeen": 36
-        }
-      ],
-      "jobsSeen": 36,
+      "boards": [],
+      "jobsSeen": 0,
       "relevantRoles": 0
     },
     {
@@ -645,13 +640,8 @@
         ]
       },
       "unsupportedAts": [],
-      "boards": [
-        {
-          "source": "Workday:stout/Stout-Experienced-Careers",
-          "jobsSeen": 36
-        }
-      ],
-      "jobsSeen": 36,
+      "boards": [],
+      "jobsSeen": 0,
       "relevantRoles": 0
     },
     {
@@ -700,11 +690,11 @@
       ],
       "boards": [
         {
-          "source": "Workday:hl/Corporate",
-          "jobsSeen": 19
+          "source": "Workday:hl/Lateral",
+          "jobsSeen": 20
         }
       ],
-      "jobsSeen": 19,
+      "jobsSeen": 20,
       "relevantRoles": 0
     },
     {
@@ -1082,14 +1072,14 @@
       "boards": [
         {
           "source": "SmartRecruiters:JSHeldLLC",
-          "jobsSeen": 105
+          "jobsSeen": 102
         },
         {
           "source": "SmartRecruiters:external-referrals",
           "jobsSeen": 0
         }
       ],
-      "jobsSeen": 105,
+      "jobsSeen": 102,
       "relevantRoles": 0
     },
     {
@@ -1740,10 +1730,10 @@
       "boards": [
         {
           "source": "Greenhouse:baringa",
-          "jobsSeen": 99
+          "jobsSeen": 100
         }
       ],
-      "jobsSeen": 99,
+      "jobsSeen": 100,
       "relevantRoles": 0
     },
     {
@@ -2015,8 +2005,8 @@
       "company": "HoustonKemp",
       "pageUrl": "https://houstonkemp.com/careers/graduates/",
       "resolvedUrl": "https://houstonkemp.com/careers/graduates/",
-      "pageOk": true,
-      "pageStatus": 200,
+      "pageOk": false,
+      "pageStatus": 0,
       "atsTokens": {},
       "unsupportedAts": [],
       "boards": [],
@@ -2328,10 +2318,10 @@
       "boards": [
         {
           "source": "Greenhouse:americaninstitutesforresearch",
-          "jobsSeen": 30
+          "jobsSeen": 28
         }
       ],
-      "jobsSeen": 30,
+      "jobsSeen": 28,
       "relevantRoles": 0
     },
     {
@@ -3013,10 +3003,10 @@
       "boards": [
         {
           "source": "Oracle:ebqb/BDOExperiencedCareers",
-          "jobsSeen": 663
+          "jobsSeen": 656
         }
       ],
-      "jobsSeen": 663,
+      "jobsSeen": 656,
       "relevantRoles": 3
     },
     {
@@ -3232,8 +3222,8 @@
       "company": "IQVIA (HEOR)",
       "pageUrl": "https://iqvia.wd1.myworkdayjobs.com/IQVIA/",
       "resolvedUrl": "https://iqvia.wd1.myworkdayjobs.com/IQVIA/",
-      "pageOk": true,
-      "pageStatus": 200,
+      "pageOk": false,
+      "pageStatus": 429,
       "atsTokens": {
         "workday": [
           {
@@ -3362,13 +3352,8 @@
         ]
       },
       "unsupportedAts": [],
-      "boards": [
-        {
-          "source": "Workday:myhrabc/Global",
-          "jobsSeen": 200
-        }
-      ],
-      "jobsSeen": 200,
+      "boards": [],
+      "jobsSeen": 0,
       "relevantRoles": 0
     },
     {
