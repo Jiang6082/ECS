@@ -1,10 +1,10 @@
 # New Econ Consulting Roles Since Last Run
 
-Previous scan: 2026-12-21T21:37:58.750Z
-Current scan: 2026-12-22T19:53:07.764Z
-Previous rows: 54
-Current rows: 56
-New stable job URLs: 0
+Previous scan: 2026-12-22T19:53:07.764Z
+Current scan: 2026-12-23T19:31:47.178Z
+Previous rows: 56
+Current rows: 55
+New stable job URLs: 1
 No longer present: 0
 
 ## New Roles By Region
@@ -13,9 +13,9 @@ No longer present: 0
 
 _None._
 
-### Europe (0)
+### Europe (1)
 
-_None._
+- **Trinity Life Sciences** - [Summer Associate - Value, Access and Pricing - London (Hybrid)](https://trinitylifesciences.wd108.myworkdayjobs.com/Trinity/job/London---Lime-Street/Summer-Associate---Value--Access-and-Pricing---London--Hybrid-_JR100935) - London - Lime Street - Confirmed official posting (Official ATS Workday:trinitylifesciences/Trinity)
 
 ### Asia (0)
 

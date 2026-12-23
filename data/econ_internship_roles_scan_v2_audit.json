@@ -1,5 +1,5 @@
 {
-  "searchedAt": "2026-12-22T19:53:07.764Z",
+  "searchedAt": "2026-12-23T19:31:47.178Z",
   "companies": [
     "Analysis Group",
     "Cornerstone Research",
@@ -688,13 +688,8 @@
       "unsupportedAts": [
         "taleo"
       ],
-      "boards": [
-        {
-          "source": "Workday:hl/Lateral",
-          "jobsSeen": 20
-        }
-      ],
-      "jobsSeen": 20,
+      "boards": [],
+      "jobsSeen": 0,
       "relevantRoles": 0
     },
     {
@@ -1072,14 +1067,14 @@
       "boards": [
         {
           "source": "SmartRecruiters:JSHeldLLC",
-          "jobsSeen": 102
+          "jobsSeen": 103
         },
         {
           "source": "SmartRecruiters:external-referrals",
           "jobsSeen": 0
         }
       ],
-      "jobsSeen": 102,
+      "jobsSeen": 103,
       "relevantRoles": 0
     },
     {
@@ -1353,10 +1348,10 @@
       "boards": [
         {
           "source": "Pinpoint:auroraer.pinpointhq.com",
-          "jobsSeen": 68
+          "jobsSeen": 66
         }
       ],
-      "jobsSeen": 68,
+      "jobsSeen": 66,
       "relevantRoles": 6
     },
     {
@@ -1730,10 +1725,10 @@
       "boards": [
         {
           "source": "Greenhouse:baringa",
-          "jobsSeen": 100
+          "jobsSeen": 98
         }
       ],
-      "jobsSeen": 100,
+      "jobsSeen": 98,
       "relevantRoles": 0
     },
     {
@@ -2005,8 +2000,8 @@
       "company": "HoustonKemp",
       "pageUrl": "https://houstonkemp.com/careers/graduates/",
       "resolvedUrl": "https://houstonkemp.com/careers/graduates/",
-      "pageOk": false,
-      "pageStatus": 0,
+      "pageOk": true,
+      "pageStatus": 200,
       "atsTokens": {},
       "unsupportedAts": [],
       "boards": [],
@@ -3003,10 +2998,10 @@
       "boards": [
         {
           "source": "Oracle:ebqb/BDOExperiencedCareers",
-          "jobsSeen": 656
+          "jobsSeen": 654
         }
       ],
-      "jobsSeen": 656,
+      "jobsSeen": 654,
       "relevantRoles": 3
     },
     {
@@ -3352,8 +3347,13 @@
         ]
       },
       "unsupportedAts": [],
-      "boards": [],
-      "jobsSeen": 0,
+      "boards": [
+        {
+          "source": "Workday:myhrabc/Global",
+          "jobsSeen": 120
+        }
+      ],
+      "jobsSeen": 120,
       "relevantRoles": 0
     },
     {

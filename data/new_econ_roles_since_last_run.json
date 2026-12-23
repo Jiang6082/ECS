@@ -1,9 +1,20 @@
 {
-  "generatedAt": "2026-12-22T19:54:25.236Z",
-  "previousScanAt": "2026-12-21T21:37:58.750Z",
-  "currentScanAt": "2026-12-22T19:53:07.764Z",
-  "previousRows": 54,
-  "currentRows": 56,
-  "added": [],
+  "generatedAt": "2026-12-23T19:33:15.490Z",
+  "previousScanAt": "2026-12-22T19:53:07.764Z",
+  "currentScanAt": "2026-12-23T19:31:47.178Z",
+  "previousRows": 56,
+  "currentRows": 55,
+  "added": [
+    {
+      "Company": "Trinity Life Sciences",
+      "Category": "Health Economics & HEOR",
+      "Title": "Summer Associate - Value, Access and Pricing - London (Hybrid)",
+      "Location": "London - Lime Street",
+      "Region": "Europe",
+      "URL": "https://trinitylifesciences.wd108.myworkdayjobs.com/Trinity/job/London---Lime-Street/Summer-Associate---Value--Access-and-Pricing---London--Hybrid-_JR100935",
+      "Source": "Official ATS Workday:trinitylifesciences/Trinity",
+      "Status": "Confirmed official posting"
+    }
+  ],
   "removed": []
 }

@@ -1,23 +1,23 @@
 # ECS Latest Econ Consulting Scan
 
-Last updated: 2026-12-22T19:53:07.764Z
+Last updated: 2026-12-23T19:31:47.178Z
 
 ## Summary
 
 - Firms searched: 232
 - Career pages checked: 234
-- Current internship roles: 56
-- Entry-level analyst roles: 22 ([list](econ_entry_level_roles.md))
-- New stable job URLs since previous scan: 0
+- Current internship roles: 55
+- Entry-level analyst roles: 20 ([list](econ_entry_level_roles.md))
+- New stable job URLs since previous scan: 1
 - No longer present since previous scan: 0
-- Firms with matching roles: 19
-- Confirmed no open postings: 7
-- Openings but no matching role: 25
-- Could not fully verify: 181
+- Firms with matching roles: 17
+- Confirmed no open postings: 6
+- Openings but no matching role: 23
+- Could not fully verify: 186
 
 ## Internships By Practice Area
 
-- Litigation, Antitrust & Damages: 40
+- Litigation, Antitrust & Damages: 39
 - Policy & Research Economics: 5
 - Energy & Environmental Economics: 3
 - Competition & Regulatory (Europe): 3
@@ -31,9 +31,9 @@ Last updated: 2026-12-22T19:53:07.764Z
 
 _None._
 
-### Europe (0)
+### Europe (1)
 
-_None._
+- **Trinity Life Sciences** - [Summer Associate - Value, Access and Pricing - London (Hybrid)](https://trinitylifesciences.wd108.myworkdayjobs.com/Trinity/job/London---Lime-Street/Summer-Associate---Value--Access-and-Pricing---London--Hybrid-_JR100935) - London - Lime Street
 
 ### Asia (0)
 
