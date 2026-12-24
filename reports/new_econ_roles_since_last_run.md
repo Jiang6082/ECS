@@ -1,9 +1,9 @@
 # New Econ Consulting Roles Since Last Run
 
-Previous scan: 2026-12-22T19:53:07.764Z
-Current scan: 2026-12-23T19:31:47.178Z
-Previous rows: 56
-Current rows: 55
+Previous scan: 2026-12-23T19:31:47.178Z
+Current scan: 2026-12-24T19:28:31.611Z
+Previous rows: 55
+Current rows: 52
 New stable job URLs: 1
 No longer present: 0
 
@@ -13,9 +13,9 @@ No longer present: 0
 
 _None._
 
-### Europe (1)
+### Europe (0)
 
-- **Trinity Life Sciences** - [Summer Associate - Value, Access and Pricing - London (Hybrid)](https://trinitylifesciences.wd108.myworkdayjobs.com/Trinity/job/London---Lime-Street/Summer-Associate---Value--Access-and-Pricing---London--Hybrid-_JR100935) - London - Lime Street - Confirmed official posting (Official ATS Workday:trinitylifesciences/Trinity)
+_None._
 
 ### Asia (0)
 
@@ -41,9 +41,9 @@ _None._
 
 _None._
 
-### Remote / Unspecified (0)
+### Remote / Unspecified (1)
 
-_None._
+- **FTI Consulting (Economic Consulting)** - [Praktikant (m/w/d), Valuation & IP](https://fticonsulting.wd108.myworkdayjobs.com/FTIConsultingCareers/job/Frankfurt-Germany/Praktikant--m-w-d---Valuation---IP_JR260651) - 2 Locations - Confirmed official posting (Official ATS Workday:fticonsulting/FTIConsultingCareers)
 
 ## No Longer Present
 

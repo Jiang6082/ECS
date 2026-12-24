@@ -1,10 +1,10 @@
 # Econ Consulting Internship Scan (v1: ATS boards)
 
-Scanned: 2026-12-23T19:30:57.316Z
+Scanned: 2026-12-24T19:28:10.533Z
 Firms in universe: 232
-Firms with at least one live ATS board: 48
-Internship roles: 55
-Entry-level analyst roles: 20
+Firms with at least one live ATS board: 43
+Internship roles: 52
+Entry-level analyst roles: 19
 
 Criteria: open posting on an official ATS board; internship / summer analyst / summer associate / placement wording; economics-consulting function (large multi-practice firms must also match an economics, disputes, transfer-pricing, policy or HEOR keyword); excludes PhD/MBA/JD-only, recruiting events, and titles dated for past cycles.
 
@@ -43,9 +43,6 @@ Criteria: open posting on an official ATS board; internship / summer analyst / s
 - **Integra FEC** — [(SPRING) Research Analyst Intern](https://job-boards.greenhouse.io/integra/jobs/5406115008) — Austin, Texas (Official ATS Greenhouse:integra; timing: SPRING)
 - **Integra FEC** — [(SUMMER) Data Analyst Intern](https://job-boards.greenhouse.io/integra/jobs/5406109008) — Austin, Texas (Official ATS Greenhouse:integra; timing: SUMMER)
 - **Integra FEC** — [(SUMMER) Research Analyst Intern](https://job-boards.greenhouse.io/integra/jobs/5406119008) — Austin, Texas (Official ATS Greenhouse:integra; timing: SUMMER)
-- **NERA Economic Consulting** — [NERA Summer Internship (Summer 2028 Grads) (Multiple Locations)](https://mmc.wd1.myworkdayjobs.com/MMC/job/New-York---1166/NERA-Summer-Internship--Summer-2028-Grads---Multiple-Locations-_R_364008-1) — 6 Locations (Official ATS Workday:mmc/MMC; timing: Summer 2028)
-- **NERA Economic Consulting** — [NERA Summer Internship 2027 - London](https://mmc.wd1.myworkdayjobs.com/MMC/job/London---St-Botolph/NERA-Summer-Intern-2027---London_R_363208) — London - St. Botolph (Official ATS Workday:mmc/MMC; timing: 2027)
-- **NERA Economic Consulting** — [NERA: Internship (Berlin, Paris, and Frankfurt)](https://mmc.wd1.myworkdayjobs.com/MMC/job/Paris---Euler/NERA--Internship--Berlin-and-Frankfurt-_R_281719-1) — Paris - Euler (Official ATS Workday:mmc/MMC; timing not stated in title)
 - **Oxford Economics** — [2027 UK Placement Programme (London, Belfast & Oxford)](https://careers.oxfordeconomics.com/en/postings/0f831a56-2ad7-4ee9-a267-b5a2954f37d9) — London, UK (Official ATS Pinpoint:careers.oxfordeconomics.com; timing: 2027)
 - **Oxford Economics** — [Junior Analyst, APAC Healthcare Strategic Insights (Internship)](https://careers.oxfordeconomics.com/en/postings/99b7d294-5300-4554-b954-86682a0ba927) — Remote (Official ATS Pinpoint:careers.oxfordeconomics.com; timing not stated in title)
 - **PRECISIONheor (Precision AQ)** — [Summer 2027 Internship, Market Access Consulting](https://job-boards.greenhouse.io/precisionaq/jobs/6205781004) — New York, NY, USA (Official ATS Greenhouse:precisionaq; timing: Summer 2027; graduation years mentioned: 2027, 2029)
@@ -81,7 +78,6 @@ Criteria: open posting on an official ATS board; internship / summer analyst / s
 - **HR&A Advisors** — [Analyst, Tech & Society](https://hraadvisors.applytojob.com/apply/UidawXAPEQ/Analyst-Tech-Society) — New York, NY (Official ATS JazzHR:hraadvisors)
 - **HR&A Advisors** — [Analyst, Workforce Development - Tech & Society](https://hraadvisors.applytojob.com/apply/2q1rQynLui/Analyst-Workforce-Development-Tech-Society) — New York, NY (Official ATS JazzHR:hraadvisors)
 - **HR&A Advisors** — [Research Analyst, Real Estate](https://hraadvisors.applytojob.com/apply/j8PTH47DgC/Research-Analyst-Real-Estate) — Raleigh, NC (Official ATS JazzHR:hraadvisors)
-- **NERA Economic Consulting** — [NERA Research Associate (Summer 2027 Grads) (Multiple Locations)](https://mmc.wd1.myworkdayjobs.com/MMC/job/New-York---1166/NERA-Research-Associate--Summer-2027-Grads---Multiple-Locations-_R_364004-1) — 6 Locations (Official ATS Workday:mmc/MMC)
 - **Oxford Economics** — [Analyst, Europe Healthcare Strategic Insights](https://careers.oxfordeconomics.com/en/postings/0cfd6a4e-b9f1-42f4-9d1a-0872af06e41e) — Remote, Austria (Official ATS Pinpoint:careers.oxfordeconomics.com)
 - **Oxford Economics** — [Junior Analyst, Healthcare Strategic Insights (Vietnam)](https://careers.oxfordeconomics.com/en/postings/25259067-c285-4427-9154-c8a4e1caa1ae) — Remote, Vietnam (Official ATS Pinpoint:careers.oxfordeconomics.com)
 - **Oxford Economics** — [Junior Analyst, LATAM Healthcare Strategic Insights](https://careers.oxfordeconomics.com/en/postings/af079626-7711-4f6e-869e-6d2aa98321fa) — Remote, Colombia (Official ATS Pinpoint:careers.oxfordeconomics.com)
@@ -92,8 +88,10 @@ Criteria: open posting on an official ATS board; internship / summer analyst / s
 ## Firms Without A Live ATS Board (v1)
 
 - Analysis Group
+- NERA Economic Consulting
 - Bates White
 - Berkeley Research Group
+- Econ One
 - Intensity
 - Ankura
 - Guidehouse
@@ -213,6 +211,7 @@ Criteria: open posting on an official ATS board; internship / summer analyst / s
 - BERL
 - Asia Competition Associates
 - Mathematica
+- ICF
 - RTI International
 - Westat
 - NORC at the University of Chicago
@@ -221,6 +220,7 @@ Criteria: open posting on an official ATS board; internship / summer analyst / s
 - Chemonics International
 - DAI Global
 - Econsult Solutions
+- Economic & Planning Systems
 - BAE Urban Economics
 - Keyser Marston Associates
 - TischlerBise
@@ -273,5 +273,6 @@ Criteria: open posting on an official ATS board; internship / summer analyst / s
 - Broadstreet HEOR
 - Health Advances
 - Wakely Consulting Group
+- Capital Economics
 - Moody's Analytics (Economics)
 - S&P Global (Economics)

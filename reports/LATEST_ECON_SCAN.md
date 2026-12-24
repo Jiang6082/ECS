@@ -1,23 +1,23 @@
 # ECS Latest Econ Consulting Scan
 
-Last updated: 2026-12-23T19:31:47.178Z
+Last updated: 2026-12-24T19:28:31.611Z
 
 ## Summary
 
 - Firms searched: 232
 - Career pages checked: 234
-- Current internship roles: 55
-- Entry-level analyst roles: 20 ([list](econ_entry_level_roles.md))
+- Current internship roles: 52
+- Entry-level analyst roles: 19 ([list](econ_entry_level_roles.md))
 - New stable job URLs since previous scan: 1
 - No longer present since previous scan: 0
-- Firms with matching roles: 17
-- Confirmed no open postings: 6
+- Firms with matching roles: 16
+- Confirmed no open postings: 4
 - Openings but no matching role: 23
-- Could not fully verify: 186
+- Could not fully verify: 189
 
 ## Internships By Practice Area
 
-- Litigation, Antitrust & Damages: 39
+- Litigation, Antitrust & Damages: 36
 - Policy & Research Economics: 5
 - Energy & Environmental Economics: 3
 - Competition & Regulatory (Europe): 3
@@ -31,9 +31,9 @@ Last updated: 2026-12-23T19:31:47.178Z
 
 _None._
 
-### Europe (1)
+### Europe (0)
 
-- **Trinity Life Sciences** - [Summer Associate - Value, Access and Pricing - London (Hybrid)](https://trinitylifesciences.wd108.myworkdayjobs.com/Trinity/job/London---Lime-Street/Summer-Associate---Value--Access-and-Pricing---London--Hybrid-_JR100935) - London - Lime Street
+_None._
 
 ### Asia (0)
 
@@ -59,9 +59,9 @@ _None._
 
 _None._
 
-### Remote / Unspecified (0)
+### Remote / Unspecified (1)
 
-_None._
+- **FTI Consulting (Economic Consulting)** - [Praktikant (m/w/d), Valuation & IP](https://fticonsulting.wd108.myworkdayjobs.com/FTIConsultingCareers/job/Frankfurt-Germany/Praktikant--m-w-d---Valuation---IP_JR260651) - 2 Locations
 
 ## No Longer Present
 

@@ -1,10 +1,10 @@
 # Econ Consulting Internship Scan v2
 
-Scanned: 2026-12-23T19:31:47.178Z
+Scanned: 2026-12-24T19:28:31.611Z
 Firms searched: 232
 Career pages checked: 234
-Internship roles/leads retained: 55
-Entry-level analyst roles (separate report): 20
+Internship roles/leads retained: 52
+Entry-level analyst roles (separate report): 19
 
 Scope: litigation/antitrust economics, competition & regulatory economics, policy & research economics, energy economics, transfer pricing & valuation, Big-4 economics practices, health economics / HEOR, and macro research consultancies. Target: internships, summer analyst/associate/consultant programs, placements and vacation schemes for the 2027 cycle (undated postings kept).
 
@@ -43,7 +43,7 @@ Status guide:
 - **The Brattle Group** - [Research Analyst Intern (Economics) - Summer 2027](https://job-boards.greenhouse.io/thebrattlegroup/jobs/4735674005) - Washington, District of Columbia, United States - Confirmed official posting (Official ATS Greenhouse:thebrattlegroup): timing: Summer 2027
 - **The Brattle Group** - [Summer Associate - 2027](https://job-boards.greenhouse.io/thebrattlegroup/jobs/4764485005) - Washington, District of Columbia, United States - Confirmed official posting (Official ATS Greenhouse:thebrattlegroup): timing: 2027
 
-### Europe (24)
+### Europe (22)
 
 - **Charles River Associates** - [Intern (European Competition practice)](https://job-boards.greenhouse.io/charlesriverassociates/jobs/4467334) - Brussels, Belgium - Confirmed official posting (Official ATS Greenhouse:charlesriverassociates): timing not stated in title
 - **Charles River Associates** - [Intern (European Competition practice)](https://job-boards.greenhouse.io/charlesriverassociates/jobs/8420886) - Paris, France - Confirmed official posting (Official ATS Greenhouse:charlesriverassociates): timing not stated in title
@@ -61,8 +61,6 @@ Status guide:
 - **E.CA Economics** - [Intern at Economics Consultancy (m/f/d)](https://e-ca.jobs.personio.de/job/369975) - Berlin - Confirmed official posting (Official ATS Personio:e-ca): timing not stated in title
 - **FTI Consulting (Economic Consulting)** - [2027 Intern (Energy), Economic Regulation Advisory](https://fticonsulting.wd108.myworkdayjobs.com/FTIConsultingCareers/job/Paris-France/XMLNAME-2027-Intern--Energy---Economic-Regulation-Advisory_JR260063) - Paris, France - Confirmed official posting (Official ATS Workday:fticonsulting/FTIConsultingCareers): timing: 2027
 - **FTI Consulting (Economic Consulting)** - [2027 Intern, Economic & Financial Consulting](https://fticonsulting.wd108.myworkdayjobs.com/FTIConsultingCareers/job/Paris-France/ET-2027--Intern--Economic---Financial-Consulting_JR261872) - Paris, France - Confirmed official posting (Official ATS Workday:fticonsulting/FTIConsultingCareers): timing: 2027
-- **NERA Economic Consulting** - [NERA Summer Internship 2027 - London](https://mmc.wd1.myworkdayjobs.com/MMC/job/London---St-Botolph/NERA-Summer-Intern-2027---London_R_363208) - London - St. Botolph - Confirmed official posting (Official ATS Workday:mmc/MMC): timing: 2027
-- **NERA Economic Consulting** - [NERA: Internship (Berlin, Paris, and Frankfurt)](https://mmc.wd1.myworkdayjobs.com/MMC/job/Paris---Euler/NERA--Internship--Berlin-and-Frankfurt-_R_281719-1) - Paris - Euler - Confirmed official posting (Official ATS Workday:mmc/MMC): timing not stated in title
 - **Oxford Economics** - [2027 UK Placement Programme (London, Belfast & Oxford)](https://careers.oxfordeconomics.com/en/postings/0f831a56-2ad7-4ee9-a267-b5a2954f37d9) - London, UK - Confirmed official posting (Official ATS Pinpoint:careers.oxfordeconomics.com): timing: 2027
 - **Secretariat** - [Intern, Damages and Valuations](https://job-boards.greenhouse.io/secretariatadvisorsllc/jobs/4279106009) - München, Bavaria, Germany - Confirmed official posting (Official ATS Greenhouse:secretariatadvisorsllc): timing not stated in title
 - **Technopolis Group** - [Full time paid Internship / Stage Paris](https://technopolis-group.jobs.personio.com/job/2247787) - Paris - Confirmed official posting (Official ATS Personio:technopolis-group): timing not stated in title
@@ -95,18 +93,15 @@ _None._
 
 _None._
 
-### Remote / Unspecified (3)
+### Remote / Unspecified (2)
 
 - **FTI Consulting (Economic Consulting)** - [Praktikant (m/w/d), Valuation & IP](https://fticonsulting.wd108.myworkdayjobs.com/FTIConsultingCareers/job/Frankfurt-Germany/Praktikant--m-w-d---Valuation---IP_JR260651) - 2 Locations - Confirmed official posting (Official ATS Workday:fticonsulting/FTIConsultingCareers): timing not stated in title
-- **NERA Economic Consulting** - [NERA Summer Internship (Summer 2028 Grads) (Multiple Locations)](https://mmc.wd1.myworkdayjobs.com/MMC/job/New-York---1166/NERA-Summer-Internship--Summer-2028-Grads---Multiple-Locations-_R_364008-1) - 6 Locations - Confirmed official posting (Official ATS Workday:mmc/MMC): timing: Summer 2028
 - **Oxford Economics** - [Junior Analyst, APAC Healthcare Strategic Insights (Internship)](https://careers.oxfordeconomics.com/en/postings/99b7d294-5300-4554-b954-86682a0ba927) - Remote - Confirmed official posting (Official ATS Pinpoint:careers.oxfordeconomics.com): timing not stated in title
 
 ## Confirmed: Enumerated Source Reports No Open Postings
 
-- Capital Economics
 - Chmura Economics & Analytics
 - Cornwall Insight
-- Economic & Planning Systems
 - Edgeworth Economics
 - REMI
 
@@ -122,7 +117,6 @@ _None._
 - Coherent Economics
 - Cornerstone Research
 - Eastern Research Group
-- Econ One
 - Fathom Consulting
 - Fideres
 - Frontier Economics
@@ -133,6 +127,7 @@ _None._
 - Nous Group
 - SEO Amsterdam Economics
 - Stanford Consulting Group
+- Stout
 - Synapse Energy Economics
 - Urban Institute
 
@@ -172,6 +167,7 @@ No official source was enumerated (email-only applications, unsupported ATS, or 
 - CEPA
 - Cambridge Econometrics
 - Camoin Associates
+- Capital Economics
 - Capital Trade
 - Castalia
 - Cebr
@@ -199,7 +195,9 @@ No official source was enumerated (email-only applications, unsupported ATS, or 
 - ERS Group
 - EY (QUEST / Economic Advisory / Transfer Pricing)
 - EY UK Economic Advisory
+- Econ One
 - Econometrica
+- Economic & Planning Systems
 - Economic Consulting Associates
 - Economic Consulting Services
 - Economic Insight
@@ -268,6 +266,7 @@ No official source was enumerated (email-only applications, unsupported ATS, or 
 - Monitoring Analytics
 - Monument Economics Group
 - Moody's Analytics (Economics)
+- NERA Economic Consulting
 - NORC at the University of Chicago
 - NZIER
 - Nathan Associates
@@ -306,7 +305,6 @@ No official source was enumerated (email-only applications, unsupported ATS, or 
 - Sapere Research Group
 - ScottMadden
 - Steer
-- Stout
 - Summit Consulting
 - Swiss Economics
 - Synergies Economic Consulting

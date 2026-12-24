@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-12-23T19:30:57.316Z",
+  "scannedAt": "2026-12-24T19:28:10.533Z",
   "results": [
     {
       "company": "Analysis Group",
@@ -35,8 +35,8 @@
       ],
       "jobsSeen": 10,
       "rejected": {
-        "non-economics function": 4,
-        "not an internship or entry-level role": 6
+        "not an internship or entry-level role": 6,
+        "non-economics function": 4
       },
       "matches": []
     },
@@ -70,7 +70,7 @@
           "Location": "Madrid, Spain",
           "URL": "https://fticonsulting.wd108.myworkdayjobs.com/CompassLexeconCareers/job/Madrid-Spain/Intern---Competition-Practice---Madrid_JR261344",
           "Source": "Official ATS Workday:fticonsulting/CompassLexeconCareers",
-          "PostedAt": "Posted 16 Days Ago",
+          "PostedAt": "Posted 17 Days Ago",
           "Notes": "timing not stated in title"
         },
         {
@@ -266,65 +266,15 @@
       "category": "Litigation, Antitrust & Damages",
       "boards": [
         {
-          "source": "Workday:mmc/MMC",
+          "source": "workday:mmc.wd1.myworkdayjobs.com/MMC",
           "origin": "seeded",
-          "ok": true,
-          "count": 20
+          "ok": false,
+          "count": 0
         }
       ],
-      "jobsSeen": 20,
-      "rejected": {
-        "not an internship or entry-level role": 7,
-        "non-economics function": 1,
-        "PhD/MBA/JD-only": 1,
-        "outside firm scope (\\bNERA\\b)": 7
-      },
-      "matches": [
-        {
-          "Company": "NERA Economic Consulting",
-          "Category": "Litigation, Antitrust & Damages",
-          "Track": "Internship",
-          "Title": "NERA Summer Internship 2027 - London",
-          "Location": "London - St. Botolph",
-          "URL": "https://mmc.wd1.myworkdayjobs.com/MMC/job/London---St-Botolph/NERA-Summer-Intern-2027---London_R_363208",
-          "Source": "Official ATS Workday:mmc/MMC",
-          "PostedAt": "Posted 30+ Days Ago",
-          "Notes": "timing: 2027"
-        },
-        {
-          "Company": "NERA Economic Consulting",
-          "Category": "Litigation, Antitrust & Damages",
-          "Track": "Internship",
-          "Title": "NERA: Internship (Berlin, Paris, and Frankfurt)",
-          "Location": "Paris - Euler",
-          "URL": "https://mmc.wd1.myworkdayjobs.com/MMC/job/Paris---Euler/NERA--Internship--Berlin-and-Frankfurt-_R_281719-1",
-          "Source": "Official ATS Workday:mmc/MMC",
-          "PostedAt": "Posted 7 Days Ago",
-          "Notes": "timing not stated in title"
-        },
-        {
-          "Company": "NERA Economic Consulting",
-          "Category": "Litigation, Antitrust & Damages",
-          "Track": "Entry-level",
-          "Title": "NERA Research Associate (Summer 2027 Grads) (Multiple Locations)",
-          "Location": "6 Locations",
-          "URL": "https://mmc.wd1.myworkdayjobs.com/MMC/job/New-York---1166/NERA-Research-Associate--Summer-2027-Grads---Multiple-Locations-_R_364004-1",
-          "Source": "Official ATS Workday:mmc/MMC",
-          "PostedAt": "Posted 30+ Days Ago",
-          "Notes": "timing: Summer 2027"
-        },
-        {
-          "Company": "NERA Economic Consulting",
-          "Category": "Litigation, Antitrust & Damages",
-          "Track": "Internship",
-          "Title": "NERA Summer Internship (Summer 2028 Grads) (Multiple Locations)",
-          "Location": "6 Locations",
-          "URL": "https://mmc.wd1.myworkdayjobs.com/MMC/job/New-York---1166/NERA-Summer-Internship--Summer-2028-Grads---Multiple-Locations-_R_364008-1",
-          "Source": "Official ATS Workday:mmc/MMC",
-          "PostedAt": "Posted 30+ Days Ago",
-          "Notes": "timing: Summer 2028"
-        }
-      ]
+      "jobsSeen": 0,
+      "rejected": {},
+      "matches": []
     },
     {
       "company": "The Brattle Group",
@@ -535,15 +485,15 @@
           "source": "Workday:fticonsulting/FTIConsultingCareers",
           "origin": "seeded",
           "ok": true,
-          "count": 226
+          "count": 228
         }
       ],
-      "jobsSeen": 226,
+      "jobsSeen": 228,
       "rejected": {
+        "non-economics practice": 83,
+        "outside firm scope (econ)": 80,
         "not an internship or entry-level role": 22,
-        "outside firm scope (econ)": 79,
-        "non-economics function": 39,
-        "non-economics practice": 82
+        "non-economics function": 39
       },
       "matches": [
         {
@@ -554,7 +504,7 @@
           "Location": "2 Locations",
           "URL": "https://fticonsulting.wd108.myworkdayjobs.com/FTIConsultingCareers/job/Frankfurt-Germany/Praktikant--m-w-d---Valuation---IP_JR260651",
           "Source": "Official ATS Workday:fticonsulting/FTIConsultingCareers",
-          "PostedAt": "Posted Today",
+          "PostedAt": "Posted Yesterday",
           "Notes": "timing not stated in title"
         },
         {
@@ -565,7 +515,7 @@
           "Location": "Singapore, Singapore",
           "URL": "https://fticonsulting.wd108.myworkdayjobs.com/FTIConsultingCareers/job/Singapore-Singapore/Intern--Risk---Investigations_JR261777-1",
           "Source": "Official ATS Workday:fticonsulting/FTIConsultingCareers",
-          "PostedAt": "Posted 12 Days Ago",
+          "PostedAt": "Posted 13 Days Ago",
           "Notes": "timing not stated in title"
         },
         {
@@ -597,16 +547,14 @@
       "category": "Litigation, Antitrust & Damages",
       "boards": [
         {
-          "source": "Workable:econ-one-research",
+          "source": "workable:econ-one-research",
           "origin": "seeded",
-          "ok": true,
-          "count": 4
+          "ok": false,
+          "count": 0
         }
       ],
-      "jobsSeen": 4,
-      "rejected": {
-        "not an internship or entry-level role": 4
-      },
+      "jobsSeen": 0,
+      "rejected": {},
       "matches": []
     },
     {
@@ -710,14 +658,14 @@
           "source": "Greenhouse:alixpartners",
           "origin": "seeded",
           "ok": true,
-          "count": 149
+          "count": 148
         }
       ],
-      "jobsSeen": 149,
+      "jobsSeen": 148,
       "rejected": {
         "non-economics function": 15,
         "outside firm scope (econ)": 97,
-        "not an internship or entry-level role": 22,
+        "not an internship or entry-level role": 21,
         "non-economics practice": 15
       },
       "matches": []
@@ -951,14 +899,14 @@
           "source": "Ashby:resolution",
           "origin": "guessed",
           "ok": true,
-          "count": 7
+          "count": 8
         }
       ],
-      "jobsSeen": 7,
+      "jobsSeen": 8,
       "rejected": {
         "not an internship or entry-level role": 3,
         "recruiting event / talent pool": 1,
-        "non-economics function": 3
+        "non-economics function": 4
       },
       "matches": []
     },
@@ -1072,12 +1020,12 @@
           "source": "Greenhouse:fideres",
           "origin": "guessed",
           "ok": true,
-          "count": 7
+          "count": 8
         }
       ],
-      "jobsSeen": 7,
+      "jobsSeen": 8,
       "rejected": {
-        "not an internship or entry-level role": 6,
+        "not an internship or entry-level role": 7,
         "recruiting event / talent pool": 1
       },
       "matches": []
@@ -1439,12 +1387,12 @@
           "source": "Pinpoint:careers.auroraer.com",
           "origin": "seeded",
           "ok": true,
-          "count": 66
+          "count": 65
         }
       ],
-      "jobsSeen": 66,
+      "jobsSeen": 65,
       "rejected": {
-        "not an internship or entry-level role": 53,
+        "not an internship or entry-level role": 52,
         "non-economics function": 7
       },
       "matches": [
@@ -2166,13 +2114,13 @@
           "source": "Oracle:egpy/JoinAbt",
           "origin": "seeded",
           "ok": true,
-          "count": 17
+          "count": 18
         }
       ],
-      "jobsSeen": 17,
+      "jobsSeen": 18,
       "rejected": {
-        "outside firm scope (econ)": 13,
-        "recruiting event / talent pool": 2,
+        "outside firm scope (econ)": 12,
+        "recruiting event / talent pool": 4,
         "non-economics function": 2
       },
       "matches": []
@@ -2182,19 +2130,14 @@
       "category": "Policy & Research Economics",
       "boards": [
         {
-          "source": "Workday:icf/ICFExternal_Career_Site",
+          "source": "workday:icf.wd5.myworkdayjobs.com/ICFExternal_Career_Site",
           "origin": "seeded",
-          "ok": true,
-          "count": 40
+          "ok": false,
+          "count": 0
         }
       ],
-      "jobsSeen": 40,
-      "rejected": {
-        "outside firm scope (econ)": 34,
-        "non-economics function": 4,
-        "non-economics practice": 1,
-        "not an internship or entry-level role": 1
-      },
+      "jobsSeen": 0,
+      "rejected": {},
       "matches": []
     },
     {
@@ -2277,12 +2220,12 @@
           "source": "Greenhouse:americaninstitutesforresearch",
           "origin": "guessed",
           "ok": true,
-          "count": 28
+          "count": 27
         }
       ],
-      "jobsSeen": 28,
+      "jobsSeen": 27,
       "rejected": {
-        "outside firm scope (econ)": 10,
+        "outside firm scope (econ)": 9,
         "not an internship or entry-level role": 17,
         "non-economics function": 1
       },
@@ -2347,9 +2290,9 @@
       "category": "Policy & Research Economics",
       "boards": [
         {
-          "source": "Workable:epsys",
+          "source": "workable:epsys",
           "origin": "seeded",
-          "ok": true,
+          "ok": false,
           "count": 0
         }
       ],
@@ -2886,19 +2829,19 @@
           "source": "Oracle:ehzq/CX_1",
           "origin": "seeded",
           "ok": true,
-          "count": 151
+          "count": 150
         },
         {
           "source": "Oracle:ehzq/CX_4",
           "origin": "seeded",
           "ok": true,
-          "count": 151
+          "count": 150
         }
       ],
-      "jobsSeen": 302,
+      "jobsSeen": 300,
       "rejected": {
         "outside firm scope (econ)": 230,
-        "non-economics function": 24,
+        "non-economics function": 22,
         "non-economics practice": 44,
         "not an internship or entry-level role": 4
       },
@@ -2918,12 +2861,12 @@
           "source": "Oracle:ebqb/BDOEntryLevelCareers",
           "origin": "seeded",
           "ok": true,
-          "count": 654
+          "count": 652
         }
       ],
-      "jobsSeen": 698,
+      "jobsSeen": 696,
       "rejected": {
-        "outside firm scope (econ)": 618,
+        "outside firm scope (econ)": 616,
         "non-economics practice": 13,
         "non-economics function": 41,
         "not an internship or entry-level role": 20
@@ -3232,7 +3175,7 @@
           "Location": "London - Lime Street",
           "URL": "https://trinitylifesciences.wd108.myworkdayjobs.com/Trinity/job/London---Lime-Street/Summer-Associate---Value--Access-and-Pricing---London--Hybrid-_JR100935",
           "Source": "Official ATS Workday:trinitylifesciences/Trinity",
-          "PostedAt": "Posted Yesterday",
+          "PostedAt": "Posted 2 Days Ago",
           "Notes": "timing: Summer"
         }
       ]
@@ -3391,9 +3334,9 @@
       "category": "Macro & Economic Research",
       "boards": [
         {
-          "source": "Workable:capital-economics",
+          "source": "workable:capital-economics",
           "origin": "seeded",
-          "ok": true,
+          "ok": false,
           "count": 0
         }
       ],
