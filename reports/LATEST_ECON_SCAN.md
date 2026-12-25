@@ -1,27 +1,27 @@
 # ECS Latest Econ Consulting Scan
 
-Last updated: 2026-12-24T19:28:31.611Z
+Last updated: 2026-12-25T19:16:05.673Z
 
 ## Summary
 
 - Firms searched: 232
 - Career pages checked: 234
-- Current internship roles: 52
-- Entry-level analyst roles: 19 ([list](econ_entry_level_roles.md))
-- New stable job URLs since previous scan: 1
+- Current internship roles: 64
+- Entry-level analyst roles: 24 ([list](econ_entry_level_roles.md))
+- New stable job URLs since previous scan: 0
 - No longer present since previous scan: 0
-- Firms with matching roles: 16
-- Confirmed no open postings: 4
-- Openings but no matching role: 23
-- Could not fully verify: 189
+- Firms with matching roles: 21
+- Confirmed no open postings: 6
+- Openings but no matching role: 26
+- Could not fully verify: 179
 
 ## Internships By Practice Area
 
-- Litigation, Antitrust & Damages: 36
+- Litigation, Antitrust & Damages: 47
 - Policy & Research Economics: 5
 - Energy & Environmental Economics: 3
 - Competition & Regulatory (Europe): 3
-- Macro & Economic Research: 2
+- Macro & Economic Research: 3
 - Health Economics & HEOR: 2
 - Transfer Pricing & Valuation: 1
 
@@ -59,9 +59,9 @@ _None._
 
 _None._
 
-### Remote / Unspecified (1)
+### Remote / Unspecified (0)
 
-- **FTI Consulting (Economic Consulting)** - [Praktikant (m/w/d), Valuation & IP](https://fticonsulting.wd108.myworkdayjobs.com/FTIConsultingCareers/job/Frankfurt-Germany/Praktikant--m-w-d---Valuation---IP_JR260651) - 2 Locations
+_None._
 
 ## No Longer Present
 

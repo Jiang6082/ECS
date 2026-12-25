@@ -1,20 +1,9 @@
 {
-  "generatedAt": "2026-12-24T19:29:52.929Z",
-  "previousScanAt": "2026-12-23T19:31:47.178Z",
-  "currentScanAt": "2026-12-24T19:28:31.611Z",
-  "previousRows": 55,
-  "currentRows": 52,
-  "added": [
-    {
-      "Company": "FTI Consulting (Economic Consulting)",
-      "Category": "Litigation, Antitrust & Damages",
-      "Title": "Praktikant (m/w/d), Valuation & IP",
-      "Location": "2 Locations",
-      "Region": "Remote / Unspecified",
-      "URL": "https://fticonsulting.wd108.myworkdayjobs.com/FTIConsultingCareers/job/Frankfurt-Germany/Praktikant--m-w-d---Valuation---IP_JR260651",
-      "Source": "Official ATS Workday:fticonsulting/FTIConsultingCareers",
-      "Status": "Confirmed official posting"
-    }
-  ],
+  "generatedAt": "2026-12-25T19:17:40.131Z",
+  "previousScanAt": "2026-12-24T19:28:31.611Z",
+  "currentScanAt": "2026-12-25T19:16:05.673Z",
+  "previousRows": 52,
+  "currentRows": 64,
+  "added": [],
   "removed": []
 }
