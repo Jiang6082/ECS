@@ -1,5 +1,5 @@
 {
-  "searchedAt": "2026-12-25T19:16:05.673Z",
+  "searchedAt": "2026-12-26T17:59:10.846Z",
   "companies": [
     "Analysis Group",
     "Cornerstone Research",
@@ -235,7 +235,7 @@
     "S&P Global (Economics)"
   ],
   "careerPageDb": {
-    "generatedAt": "2026-12-25T19:16:05.674Z",
+    "generatedAt": "2026-12-26T17:59:10.847Z",
     "companies": {
       "Analysis Group": {
         "careerPages": [
@@ -2868,8 +2868,13 @@
         ]
       },
       "unsupportedAts": [],
-      "boards": [],
-      "jobsSeen": 0,
+      "boards": [
+        {
+          "source": "Workday:stout/Stout-Experienced-Careers",
+          "jobsSeen": 20
+        }
+      ],
+      "jobsSeen": 20,
       "relevantRoles": 0
     },
     {
@@ -2895,8 +2900,13 @@
         ]
       },
       "unsupportedAts": [],
-      "boards": [],
-      "jobsSeen": 0,
+      "boards": [
+        {
+          "source": "Workday:stout/Stout-Experienced-Careers",
+          "jobsSeen": 39
+        }
+      ],
+      "jobsSeen": 39,
       "relevantRoles": 0
     },
     {
@@ -2946,14 +2956,10 @@
       "boards": [
         {
           "source": "Workday:hl/Lateral",
-          "jobsSeen": 83
-        },
-        {
-          "source": "Workday:hl/Corporate",
-          "jobsSeen": 19
+          "jobsSeen": 80
         }
       ],
-      "jobsSeen": 102,
+      "jobsSeen": 80,
       "relevantRoles": 0
     },
     {
@@ -3963,9 +3969,13 @@
       "company": "Baringa",
       "pageUrl": "https://www.baringa.com/en/careers/experienced/",
       "resolvedUrl": "https://www.baringa.com/en/careers/experienced/",
-      "pageOk": false,
-      "pageStatus": 0,
-      "atsTokens": {},
+      "pageOk": true,
+      "pageStatus": 200,
+      "atsTokens": {
+        "greenhouse_eu": [
+          "baringa"
+        ]
+      },
       "unsupportedAts": [],
       "boards": [],
       "jobsSeen": 0,
@@ -5054,8 +5064,8 @@
       "company": "Wood Mackenzie",
       "pageUrl": "https://woodmac.wd3.myworkdayjobs.com/woodmaccareers",
       "resolvedUrl": "https://woodmac.wd3.myworkdayjobs.com/woodmaccareers",
-      "pageOk": true,
-      "pageStatus": 200,
+      "pageOk": false,
+      "pageStatus": 429,
       "atsTokens": {
         "workday": [
           {
@@ -5286,10 +5296,10 @@
       "boards": [
         {
           "source": "Workday:rsm/RSMCareers",
-          "jobsSeen": 140
+          "jobsSeen": 80
         }
       ],
-      "jobsSeen": 140,
+      "jobsSeen": 80,
       "relevantRoles": 0
     },
     {
@@ -5486,8 +5496,8 @@
       "company": "IQVIA (HEOR)",
       "pageUrl": "https://iqvia.wd1.myworkdayjobs.com/IQVIA/",
       "resolvedUrl": "https://iqvia.wd1.myworkdayjobs.com/IQVIA/",
-      "pageOk": true,
-      "pageStatus": 200,
+      "pageOk": false,
+      "pageStatus": 429,
       "atsTokens": {
         "workday": [
           {
@@ -5619,10 +5629,10 @@
       "boards": [
         {
           "source": "Workday:myhrabc/Global",
-          "jobsSeen": 120
+          "jobsSeen": 200
         }
       ],
-      "jobsSeen": 120,
+      "jobsSeen": 200,
       "relevantRoles": 0
     },
     {
@@ -6159,6 +6169,32 @@
       "Company": "Ankura",
       "Category": "Litigation, Antitrust & Damages",
       "Track": "Internship",
+      "Title": "University Intern, Disputes & Economics - Healthcare and Life Sciences",
+      "Location": "Chicago, IL",
+      "URL": "https://ankura.wd5.myworkdayjobs.com/Ankura/job/Chicago-IL/University-Intern--Disputes---Economics---Healthcare-and-Life-Sciences_R104974",
+      "Source": "Official ATS Workday:ankura/Ankura",
+      "PostedAt": "Posted 30+ Days Ago",
+      "Notes": "timing not stated in title",
+      "Status": "Confirmed official posting",
+      "Region": "North America"
+    },
+    {
+      "Company": "Ankura",
+      "Category": "Litigation, Antitrust & Damages",
+      "Track": "Internship",
+      "Title": "University Intern, Disputes & Economics - Healthcare and Life Sciences",
+      "Location": "Washington D.C.",
+      "URL": "https://ankura.wd5.myworkdayjobs.com/Ankura/job/Washington-DC/University-Intern--Disputes---Economics---Healthcare-and-Life-Sciences_R104981",
+      "Source": "Official ATS Workday:ankura/Ankura",
+      "PostedAt": "Posted 30+ Days Ago",
+      "Notes": "timing not stated in title",
+      "Status": "Confirmed official posting",
+      "Region": "North America"
+    },
+    {
+      "Company": "Ankura",
+      "Category": "Litigation, Antitrust & Damages",
+      "Track": "Internship",
       "Title": "University Intern, Disputes & Economics - Valuation & Transaction Advisory",
       "Location": "Chicago, IL",
       "URL": "https://ankura.wd5.myworkdayjobs.com/Ankura/job/Chicago-IL/University-Intern--Disputes---Economics---Valuation---Transaction-Advisory_R104985",
@@ -6206,32 +6242,6 @@
       "Notes": "timing: Summer 2027",
       "Status": "Confirmed official posting",
       "Region": "North America"
-    },
-    {
-      "Company": "Berkeley Research Group",
-      "Category": "Litigation, Antitrust & Damages",
-      "Track": "Internship",
-      "Title": "Intern (m/f/d) - Competition Economics (E.CA)",
-      "Location": "Berlin, GER",
-      "URL": "https://thinkbrg.wd5.myworkdayjobs.com/BRG_External_Career_Site/job/Berlin-GER/Intern--m-f-d----Competition-Economics--ECA-_JR101044",
-      "Source": "Official ATS Workday:thinkbrg/BRG_External_Career_Site",
-      "PostedAt": "Posted 30+ Days Ago",
-      "Notes": "timing not stated in title",
-      "Status": "Confirmed official posting",
-      "Region": "Europe"
-    },
-    {
-      "Company": "Berkeley Research Group",
-      "Category": "Litigation, Antitrust & Damages",
-      "Track": "Internship",
-      "Title": "Internship - Competition Economics (German Speaker)",
-      "Location": "Brussels, BEL",
-      "URL": "https://thinkbrg.wd5.myworkdayjobs.com/BRG_External_Career_Site/job/Brussels-BEL/Internship---Competition-Economics--German-Speaker-_JR100948",
-      "Source": "Official ATS Workday:thinkbrg/BRG_External_Career_Site",
-      "PostedAt": "Posted 30+ Days Ago",
-      "Notes": "timing not stated in title",
-      "Status": "Confirmed official posting",
-      "Region": "Europe"
     },
     {
       "Company": "Berkeley Research Group",
@@ -6384,7 +6394,7 @@
       "Location": "Madrid, Spain",
       "URL": "https://fticonsulting.wd108.myworkdayjobs.com/CompassLexeconCareers/job/Madrid-Spain/Intern---Competition-Practice---Madrid_JR261344",
       "Source": "Official ATS Workday:fticonsulting/CompassLexeconCareers",
-      "PostedAt": "Posted 18 Days Ago",
+      "PostedAt": "Posted 19 Days Ago",
       "Notes": "timing not stated in title",
       "Status": "Confirmed official posting",
       "Region": "Europe"
@@ -6514,7 +6524,7 @@
       "Location": "Singapore, Singapore",
       "URL": "https://fticonsulting.wd108.myworkdayjobs.com/FTIConsultingCareers/job/Singapore-Singapore/Intern--Risk---Investigations_JR261777-1",
       "Source": "Official ATS Workday:fticonsulting/FTIConsultingCareers",
-      "PostedAt": "Posted 14 Days Ago",
+      "PostedAt": "Posted 15 Days Ago",
       "Notes": "timing not stated in title",
       "Status": "Confirmed official posting",
       "Region": "Asia"
@@ -6527,7 +6537,7 @@
       "Location": "2 Locations",
       "URL": "https://fticonsulting.wd108.myworkdayjobs.com/FTIConsultingCareers/job/Frankfurt-Germany/Praktikant--m-w-d---Valuation---IP_JR260651",
       "Source": "Official ATS Workday:fticonsulting/FTIConsultingCareers",
-      "PostedAt": "Posted 2 Days Ago",
+      "PostedAt": "Posted 3 Days Ago",
       "Notes": "timing not stated in title",
       "Status": "Confirmed official posting",
       "Region": "Remote / Unspecified"
@@ -6540,7 +6550,7 @@
       "Location": "2 Locations",
       "URL": "https://hl.wd1.myworkdayjobs.com/Campus/job/Los-Angeles-CA-USA/Summer-2028-Financial-Analyst--Class-of-2029---Dispute-Resolution-Consulting---Multiple-Locations_R3806",
       "Source": "Official ATS Workday:hl/Campus",
-      "PostedAt": "Posted 17 Days Ago",
+      "PostedAt": "Posted 18 Days Ago",
       "Notes": "timing: Summer 2028",
       "Status": "Confirmed official posting",
       "Region": "Remote / Unspecified"
@@ -6683,7 +6693,7 @@
       "Location": "Paris - Euler",
       "URL": "https://mmc.wd1.myworkdayjobs.com/MMC/job/Paris---Euler/NERA--Internship--Berlin-and-Frankfurt-_R_281719-1",
       "Source": "Official ATS Workday:mmc/MMC",
-      "PostedAt": "Posted 9 Days Ago",
+      "PostedAt": "Posted 10 Days Ago",
       "Notes": "timing not stated in title",
       "Status": "Confirmed official posting",
       "Region": "Europe"
@@ -6739,19 +6749,6 @@
       "Notes": "timing: 2027 Summer",
       "Status": "Confirmed official posting",
       "Region": "North America"
-    },
-    {
-      "Company": "S&P Global (Economics)",
-      "Category": "Macro & Economic Research",
-      "Track": "Internship",
-      "Title": "Agribusiness Intern - Economist/Agronomist",
-      "Location": "Virtual, BR",
-      "URL": "https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/Virtual-BR/Agribusiness-Intern---Economist-Agronomist_333202-2",
-      "Source": "Official ATS Workday:spgi/SPGI_Careers",
-      "PostedAt": "Posted 9 Days Ago",
-      "Notes": "timing not stated in title",
-      "Status": "Confirmed official posting",
-      "Region": "Remote / Unspecified"
     },
     {
       "Company": "Secretariat",
@@ -6943,7 +6940,7 @@
       "Location": "London - Lime Street",
       "URL": "https://trinitylifesciences.wd108.myworkdayjobs.com/Trinity/job/London---Lime-Street/Summer-Associate---Value--Access-and-Pricing---London--Hybrid-_JR100935",
       "Source": "Official ATS Workday:trinitylifesciences/Trinity",
-      "PostedAt": "Posted 3 Days Ago",
+      "PostedAt": "Posted 4 Days Ago",
       "Notes": "timing: Summer",
       "Status": "Confirmed official posting",
       "Region": "Europe"
@@ -6967,11 +6964,50 @@
       "Company": "Ankura",
       "Category": "Litigation, Antitrust & Damages",
       "Track": "Entry-level",
+      "Title": "University Associate, Disputes & Economics - Healthcare and Life Sciences",
+      "Location": "Chicago, IL",
+      "URL": "https://ankura.wd5.myworkdayjobs.com/Ankura/job/Chicago-IL/University-Associate--Disputes---Economics---Healthcare-and-Life-Sciences_R104973",
+      "Source": "Official ATS Workday:ankura/Ankura",
+      "PostedAt": "Posted 30+ Days Ago",
+      "Notes": "timing not stated in title",
+      "Status": "Confirmed official posting",
+      "Region": "North America"
+    },
+    {
+      "Company": "Ankura",
+      "Category": "Litigation, Antitrust & Damages",
+      "Track": "Entry-level",
+      "Title": "University Associate, Disputes & Economics - Healthcare and Life Sciences",
+      "Location": "New York, NY",
+      "URL": "https://ankura.wd5.myworkdayjobs.com/Ankura/job/New-York-NY/University-Associate--Disputes---Economics---Healthcare-and-Life-Sciences_R104982",
+      "Source": "Official ATS Workday:ankura/Ankura",
+      "PostedAt": "Posted 30+ Days Ago",
+      "Notes": "timing not stated in title",
+      "Status": "Confirmed official posting",
+      "Region": "North America"
+    },
+    {
+      "Company": "Ankura",
+      "Category": "Litigation, Antitrust & Damages",
+      "Track": "Entry-level",
+      "Title": "University Associate, Disputes & Economics - Healthcare and Life Sciences",
+      "Location": "Washington D.C.",
+      "URL": "https://ankura.wd5.myworkdayjobs.com/Ankura/job/Washington-DC/University-Associate--Disputes---Economics---Healthcare-and-Life-Sciences_R104980",
+      "Source": "Official ATS Workday:ankura/Ankura",
+      "PostedAt": "Posted 30+ Days Ago",
+      "Notes": "timing not stated in title",
+      "Status": "Confirmed official posting",
+      "Region": "North America"
+    },
+    {
+      "Company": "Ankura",
+      "Category": "Litigation, Antitrust & Damages",
+      "Track": "Entry-level",
       "Title": "University Associate, Disputes & Economics - Intellectual Property (Ann Arbor - Jan 2027)",
       "Location": "Ann Arbor, MI",
       "URL": "https://ankura.wd5.myworkdayjobs.com/Ankura/job/Ann-Arbor-MI/University-Associate--Disputes---Economics---Intellectual-Property--Ann-Arbor---Jan-2027-_R105201",
       "Source": "Official ATS Workday:ankura/Ankura",
-      "PostedAt": "Posted 18 Days Ago",
+      "PostedAt": "Posted 19 Days Ago",
       "Notes": "timing: 2027",
       "Status": "Confirmed official posting",
       "Region": "North America"
@@ -7064,19 +7100,6 @@
       "Source": "Official ATS Oracle:ebqb/BDOEntryLevelCareers",
       "PostedAt": "2026-12-18",
       "Notes": "timing: Summer 2027",
-      "Status": "Confirmed official posting",
-      "Region": "North America"
-    },
-    {
-      "Company": "Berkeley Research Group",
-      "Category": "Litigation, Antitrust & Damages",
-      "Track": "Entry-level",
-      "Title": "Analyst, Data Analytics",
-      "Location": "Washington, DC",
-      "URL": "https://thinkbrg.wd5.myworkdayjobs.com/BRG_External_Career_Site/job/Washington-DC/Analyst--Data-Analytics_JR101209",
-      "Source": "Official ATS Workday:thinkbrg/BRG_External_Career_Site",
-      "PostedAt": "Posted 30+ Days Ago",
-      "Notes": "timing not stated in title",
       "Status": "Confirmed official posting",
       "Region": "North America"
     },
@@ -7446,6 +7469,7 @@
     "Resources for the Future",
     "Rhodium Group",
     "Ryan (Transfer Pricing)",
+    "S&P Global (Economics)",
     "SEO Amsterdam Economics",
     "SGS Economics & Planning",
     "SQW",
@@ -7502,7 +7526,6 @@
     "Grant Thornton (Transfer Pricing / Economics)",
     "Guidehouse",
     "HKA",
-    "IQVIA (HEOR)",
     "J.S. Held",
     "Lightcast",
     "Nous Group",
@@ -7600,6 +7623,7 @@
     "HoustonKemp",
     "ICF",
     "INFRAS",
+    "IQVIA (HEOR)",
     "Incenta Economic Consulting",
     "Indecon",
     "Indepen",
@@ -7668,6 +7692,7 @@
     "Resources for the Future",
     "Rhodium Group",
     "Ryan (Transfer Pricing)",
+    "S&P Global (Economics)",
     "SGS Economics & Planning",
     "SQW",
     "Sapere Research Group",

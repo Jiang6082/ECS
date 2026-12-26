@@ -1,5 +1,5 @@
 {
-  "searchedAt": "2026-12-25T19:16:05.673Z",
+  "searchedAt": "2026-12-26T17:59:10.846Z",
   "companies": [
     "Analysis Group",
     "Cornerstone Research",
@@ -613,8 +613,13 @@
         ]
       },
       "unsupportedAts": [],
-      "boards": [],
-      "jobsSeen": 0,
+      "boards": [
+        {
+          "source": "Workday:stout/Stout-Experienced-Careers",
+          "jobsSeen": 20
+        }
+      ],
+      "jobsSeen": 20,
       "relevantRoles": 0
     },
     {
@@ -640,8 +645,13 @@
         ]
       },
       "unsupportedAts": [],
-      "boards": [],
-      "jobsSeen": 0,
+      "boards": [
+        {
+          "source": "Workday:stout/Stout-Experienced-Careers",
+          "jobsSeen": 39
+        }
+      ],
+      "jobsSeen": 39,
       "relevantRoles": 0
     },
     {
@@ -691,14 +701,10 @@
       "boards": [
         {
           "source": "Workday:hl/Lateral",
-          "jobsSeen": 83
-        },
-        {
-          "source": "Workday:hl/Corporate",
-          "jobsSeen": 19
+          "jobsSeen": 80
         }
       ],
-      "jobsSeen": 102,
+      "jobsSeen": 80,
       "relevantRoles": 0
     },
     {
@@ -1708,9 +1714,13 @@
       "company": "Baringa",
       "pageUrl": "https://www.baringa.com/en/careers/experienced/",
       "resolvedUrl": "https://www.baringa.com/en/careers/experienced/",
-      "pageOk": false,
-      "pageStatus": 0,
-      "atsTokens": {},
+      "pageOk": true,
+      "pageStatus": 200,
+      "atsTokens": {
+        "greenhouse_eu": [
+          "baringa"
+        ]
+      },
       "unsupportedAts": [],
       "boards": [],
       "jobsSeen": 0,
@@ -2799,8 +2809,8 @@
       "company": "Wood Mackenzie",
       "pageUrl": "https://woodmac.wd3.myworkdayjobs.com/woodmaccareers",
       "resolvedUrl": "https://woodmac.wd3.myworkdayjobs.com/woodmaccareers",
-      "pageOk": true,
-      "pageStatus": 200,
+      "pageOk": false,
+      "pageStatus": 429,
       "atsTokens": {
         "workday": [
           {
@@ -3031,10 +3041,10 @@
       "boards": [
         {
           "source": "Workday:rsm/RSMCareers",
-          "jobsSeen": 140
+          "jobsSeen": 80
         }
       ],
-      "jobsSeen": 140,
+      "jobsSeen": 80,
       "relevantRoles": 0
     },
     {
@@ -3231,8 +3241,8 @@
       "company": "IQVIA (HEOR)",
       "pageUrl": "https://iqvia.wd1.myworkdayjobs.com/IQVIA/",
       "resolvedUrl": "https://iqvia.wd1.myworkdayjobs.com/IQVIA/",
-      "pageOk": true,
-      "pageStatus": 200,
+      "pageOk": false,
+      "pageStatus": 429,
       "atsTokens": {
         "workday": [
           {
@@ -3364,10 +3374,10 @@
       "boards": [
         {
           "source": "Workday:myhrabc/Global",
-          "jobsSeen": 120
+          "jobsSeen": 200
         }
       ],
-      "jobsSeen": 120,
+      "jobsSeen": 200,
       "relevantRoles": 0
     },
     {
