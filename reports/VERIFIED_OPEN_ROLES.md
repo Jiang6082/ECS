@@ -1,24 +1,13 @@
 # Open Econ Consulting Internships
 
-**Last scan:** 2026-12-26 17:59 UTC · **63 roles confirmed live on official job boards** across 20 firms · **12 hand-checked roles** on sites the scanner can't read
+**Last scan:** 2026-12-27 18:25 UTC · **53 roles confirmed live on official job boards** across 17 firms · **12 hand-checked roles** on sites the scanner can't read
 
 Every role below is economics-consulting work (litigation & antitrust economics, competition, damages, transfer pricing economics, regulatory/policy, energy economics, health economics). Technology, construction, engineering, forensic accounting, restructuring and strategy-only roles are filtered out.
 
 - **Confirmed live** = returned by the firm's own applicant-tracking system during the scan above. Updated automatically every day.
 - **Hand-checked** = sites without a machine-readable job board; status as of the date shown.
 
-## ✅ Confirmed Live On Official Job Boards (63)
-
-### Ankura (6)
-
-| Role | Location | Region |
-|---|---|---|
-| [University Intern, Disputes & Economics](https://ankura.wd5.myworkdayjobs.com/Ankura/job/Los-Angeles-CA/University-Intern--Disputes---Economics_R104987) | Los Angeles, CA | North America |
-| [University Intern, Disputes & Economics - Financial Services Disputes](https://ankura.wd5.myworkdayjobs.com/Ankura/job/New-York-NY/University-Intern--Disputes---Economics---Financial-Services-Disputes_R104995) | New York, NY | North America |
-| [University Intern, Disputes & Economics - Financial Services Disputes](https://ankura.wd5.myworkdayjobs.com/Ankura/job/Washington-DC/University-Intern--Disputes---Economics---Financial-Services-Disputes_R104993) | Washington D.C. | North America |
-| [University Intern, Disputes & Economics - Healthcare and Life Sciences](https://ankura.wd5.myworkdayjobs.com/Ankura/job/Chicago-IL/University-Intern--Disputes---Economics---Healthcare-and-Life-Sciences_R104974) | Chicago, IL | North America |
-| [University Intern, Disputes & Economics - Healthcare and Life Sciences](https://ankura.wd5.myworkdayjobs.com/Ankura/job/Washington-DC/University-Intern--Disputes---Economics---Healthcare-and-Life-Sciences_R104981) | Washington D.C. | North America |
-| [University Intern, Disputes & Economics - Valuation & Transaction Advisory](https://ankura.wd5.myworkdayjobs.com/Ankura/job/Chicago-IL/University-Intern--Disputes---Economics---Valuation---Transaction-Advisory_R104985) | Chicago, IL | North America |
+## ✅ Confirmed Live On Official Job Boards (53)
 
 ### Aurora Energy Research (2)
 
@@ -32,12 +21,6 @@ Every role below is economics-consulting work (litigation & antitrust economics,
 | Role | Location | Region |
 |---|---|---|
 | [Tax Intern, Transfer Pricing - Summer 2027 (Dallas)](https://ebqb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BDOEntryLevelCareers/job/13832) | Dallas, TX, United States | North America |
-
-### Berkeley Research Group (1)
-
-| Role | Location | Region |
-|---|---|---|
-| [Summer Economist- 2027](https://thinkbrg.wd5.myworkdayjobs.com/BRG_External_Career_Site/job/Washington-DC/Economist-Intern--2027_JR101164) | Multiple locations | Remote / Unspecified |
 
 ### Charles River Associates (7)
 
@@ -88,12 +71,6 @@ _Resume review began Oct 15 and is rolling._
 | [Intern, Risk & Investigations](https://fticonsulting.wd108.myworkdayjobs.com/FTIConsultingCareers/job/Singapore-Singapore/Intern--Risk---Investigations_JR261777-1) | Singapore, Singapore | Asia |
 | [Praktikant (m/w/d), Valuation & IP](https://fticonsulting.wd108.myworkdayjobs.com/FTIConsultingCareers/job/Frankfurt-Germany/Praktikant--m-w-d---Valuation---IP_JR260651) | Multiple locations | Remote / Unspecified |
 
-### Houlihan Lokey (Dispute Resolution Consulting) (1)
-
-| Role | Location | Region |
-|---|---|---|
-| [Summer 2028 Financial Analyst (Class of 2029), Dispute Resolution Consulting - Multiple Locations](https://hl.wd1.myworkdayjobs.com/Campus/job/Los-Angeles-CA-USA/Summer-2028-Financial-Analyst--Class-of-2029---Dispute-Resolution-Consulting---Multiple-Locations_R3806) | Multiple locations | Remote / Unspecified |
-
 ### HR&A Advisors (4)
 
 | Role | Location | Region |
@@ -111,14 +88,6 @@ _Resume review began Oct 15 and is rolling._
 | [(SPRING) Research Analyst Intern](https://job-boards.greenhouse.io/integra/jobs/5406115008) | Austin, Texas | North America |
 | [(SUMMER) Data Analyst Intern](https://job-boards.greenhouse.io/integra/jobs/5406109008) | Austin, Texas | North America |
 | [(SUMMER) Research Analyst Intern](https://job-boards.greenhouse.io/integra/jobs/5406119008) | Austin, Texas | North America |
-
-### NERA Economic Consulting (3)
-
-| Role | Location | Region |
-|---|---|---|
-| [NERA Summer Internship (Summer 2028 Grads) (Multiple Locations)](https://mmc.wd1.myworkdayjobs.com/MMC/job/New-York---1166/NERA-Summer-Internship--Summer-2028-Grads---Multiple-Locations-_R_364008-1) | Multiple locations | Remote / Unspecified |
-| [NERA Summer Internship 2027 - London](https://mmc.wd1.myworkdayjobs.com/MMC/job/London---St-Botolph/NERA-Summer-Intern-2027---London_R_363208) | London - St. Botolph | Europe |
-| [NERA: Internship (Berlin, Paris, and Frankfurt)](https://mmc.wd1.myworkdayjobs.com/MMC/job/Paris---Euler/NERA--Internship--Berlin-and-Frankfurt-_R_281719-1) | Paris - Euler | Europe |
 
 ### Oxford Economics (2)
 
@@ -138,6 +107,12 @@ _Resume review began Oct 15 and is rolling._
 | Role | Location | Region |
 |---|---|---|
 | [2027 Summer Intern, Real Estate Economics & Consulting](https://job-boards.greenhouse.io/rclco/jobs/8266046) | Washington, D.C. | North America |
+
+### S&P Global (Economics) (1)
+
+| Role | Location | Region |
+|---|---|---|
+| [Agribusiness Intern - Economist/Agronomist](https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/Virtual-BR/Agribusiness-Intern---Economist-Agronomist_333202-2) | Virtual, BR | Remote / Unspecified |
 
 ### Secretariat (4)
 
@@ -195,7 +170,7 @@ _Both stated deadlines (Sep 14, Oct 12) have passed, but these postings are stil
 
 ## Entry-Level (Full-Time 2027) Analyst Roles
 
-26 full-time analyst/associate roles for 2027 graduates are listed separately in [econ_entry_level_roles.md](econ_entry_level_roles.md).
+19 full-time analyst/associate roles for 2027 graduates are listed separately in [econ_entry_level_roles.md](econ_entry_level_roles.md).
 
 ## ⛔ Closed In The Last 14 Days (16)
 
@@ -218,4 +193,4 @@ _Both stated deadlines (Sep 14, Oct 12) have passed, but these postings are stil
 | Charles River Associates | [[2028 graduates] Intern (Antitrust & Competition Economics Practice) - Summer 2027](https://job-boards.greenhouse.io/charlesriverassociates/jobs/8186451) | 2026-12-17 |
 | Aurora Energy Research | [Energy Modelling Intern (with preference for women)](https://careers.auroraer.com/en/postings/0cee7a3a-b797-4169-af07-4b78630a6c32) | 2026-12-16 |
 
-_Generated by ECS on 2026-12-26. Full detail: [econ_internship_roles_scan_v2.md](econ_internship_roles_scan_v2.md) · [CSV](VERIFIED_OPEN_ROLES.csv)_
+_Generated by ECS on 2026-12-27. Full detail: [econ_internship_roles_scan_v2.md](econ_internship_roles_scan_v2.md) · [CSV](VERIFIED_OPEN_ROLES.csv)_

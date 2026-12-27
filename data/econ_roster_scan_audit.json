@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-26T18:00:26.797Z",
-  "scanStartedAt": "2026-12-26T17:59:10.846Z",
+  "generatedAt": "2026-12-27T18:26:31.775Z",
+  "scanStartedAt": "2026-12-27T18:25:16.854Z",
   "sourceRosterEntries": 232,
   "canonicalCompanies": 232,
   "counts": {
-    "matching-role-found": 20,
+    "matching-role-found": 17,
     "confirmed-no-open-postings": 6,
-    "confirmed-openings-no-matching-role": 25,
-    "could-not-fully-verify": 181
+    "confirmed-openings-no-matching-role": 24,
+    "could-not-fully-verify": 185
   },
   "companies": [
     {
@@ -76,7 +76,7 @@
         "NERA Economic Consulting"
       ],
       "category": "Litigation, Antitrust & Damages",
-      "status": "matching-role-found",
+      "status": "could-not-fully-verify",
       "careerPages": [
         "https://www.nera.com/open-roles.html"
       ],
@@ -151,7 +151,7 @@
         "Berkeley Research Group"
       ],
       "category": "Litigation, Antitrust & Damages",
-      "status": "matching-role-found",
+      "status": "could-not-fully-verify",
       "careerPages": [
         "https://www.thinkbrg.com/careers/early-careers/"
       ],
@@ -228,7 +228,7 @@
         "Ankura"
       ],
       "category": "Litigation, Antitrust & Damages",
-      "status": "matching-role-found",
+      "status": "could-not-fully-verify",
       "careerPages": [
         "https://ankura.com/job-openings"
       ],
@@ -258,7 +258,7 @@
         "Guidehouse"
       ],
       "category": "Litigation, Antitrust & Damages",
-      "status": "confirmed-openings-no-matching-role",
+      "status": "could-not-fully-verify",
       "careerPages": [
         "https://guidehouse.com/careers/internship"
       ],
@@ -305,13 +305,13 @@
         "Houlihan Lokey (Dispute Resolution Consulting)"
       ],
       "category": "Litigation, Antitrust & Damages",
-      "status": "matching-role-found",
+      "status": "could-not-fully-verify",
       "careerPages": [
         "https://hl.com/careers/"
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 80,
+      "jobsSeen": 102,
       "relevantRoles": 0
     },
     {
@@ -1155,7 +1155,7 @@
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 65,
+      "jobsSeen": 64,
       "relevantRoles": 6
     },
     {
@@ -1516,7 +1516,7 @@
         "https://www.baringa.com/en/careers/experienced/",
         "https://job-boards.greenhouse.io/baringa"
       ],
-      "livePages": 3,
+      "livePages": 2,
       "attemptedPages": 3,
       "jobsSeen": 98,
       "relevantRoles": 0
@@ -1863,7 +1863,7 @@
       "careerPages": [
         "https://www.biggarcountry.ca/"
       ],
-      "livePages": 1,
+      "livePages": 0,
       "attemptedPages": 1,
       "jobsSeen": 0,
       "relevantRoles": 0
@@ -2556,9 +2556,11 @@
       ],
       "category": "Policy & Research Economics",
       "status": "could-not-fully-verify",
-      "careerPages": [],
-      "livePages": 0,
-      "attemptedPages": 0,
+      "careerPages": [
+        "https://econometricainc.com/careers/"
+      ],
+      "livePages": 1,
+      "attemptedPages": 1,
       "jobsSeen": 0,
       "relevantRoles": 0
     },
@@ -2950,7 +2952,7 @@
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 650,
+      "jobsSeen": 648,
       "relevantRoles": 3
     },
     {
@@ -2965,7 +2967,7 @@
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 80,
+      "jobsSeen": 0,
       "relevantRoles": 0
     },
     {
@@ -3146,7 +3148,7 @@
         "https://jobs.iqvia.com/en",
         "https://iqvia.wd1.myworkdayjobs.com/IQVIA/"
       ],
-      "livePages": 0,
+      "livePages": 1,
       "attemptedPages": 2,
       "jobsSeen": 0,
       "relevantRoles": 0
@@ -3268,7 +3270,7 @@
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 200,
+      "jobsSeen": 0,
       "relevantRoles": 0
     },
     {
@@ -3445,7 +3447,7 @@
         "S&P Global (Economics)"
       ],
       "category": "Macro & Economic Research",
-      "status": "could-not-fully-verify",
+      "status": "matching-role-found",
       "careerPages": [],
       "livePages": 0,
       "attemptedPages": 0,

@@ -1,5 +1,5 @@
 {
-  "searchedAt": "2026-12-26T17:59:10.846Z",
+  "searchedAt": "2026-12-27T18:25:16.854Z",
   "companies": [
     "Analysis Group",
     "Cornerstone Research",
@@ -269,7 +269,6 @@
     "BERL",
     "Asia Competition Associates",
     "TischlerBise",
-    "Econometrica",
     "L&M Policy Research",
     "Rhodium Group",
     "Economics Partners",
@@ -616,10 +615,10 @@
       "boards": [
         {
           "source": "Workday:stout/Stout-Experienced-Careers",
-          "jobsSeen": 20
+          "jobsSeen": 39
         }
       ],
-      "jobsSeen": 20,
+      "jobsSeen": 39,
       "relevantRoles": 0
     },
     {
@@ -701,10 +700,14 @@
       "boards": [
         {
           "source": "Workday:hl/Lateral",
-          "jobsSeen": 80
+          "jobsSeen": 83
+        },
+        {
+          "source": "Workday:hl/Corporate",
+          "jobsSeen": 19
         }
       ],
-      "jobsSeen": 80,
+      "jobsSeen": 102,
       "relevantRoles": 0
     },
     {
@@ -1363,10 +1366,10 @@
       "boards": [
         {
           "source": "Pinpoint:auroraer.pinpointhq.com",
-          "jobsSeen": 65
+          "jobsSeen": 64
         }
       ],
-      "jobsSeen": 65,
+      "jobsSeen": 64,
       "relevantRoles": 6
     },
     {
@@ -1714,13 +1717,9 @@
       "company": "Baringa",
       "pageUrl": "https://www.baringa.com/en/careers/experienced/",
       "resolvedUrl": "https://www.baringa.com/en/careers/experienced/",
-      "pageOk": true,
-      "pageStatus": 200,
-      "atsTokens": {
-        "greenhouse_eu": [
-          "baringa"
-        ]
-      },
+      "pageOk": false,
+      "pageStatus": 0,
+      "atsTokens": {},
       "unsupportedAts": [],
       "boards": [],
       "jobsSeen": 0,
@@ -1995,8 +1994,8 @@
       "company": "BiGGAR Economics",
       "pageUrl": "https://www.biggarcountry.ca/",
       "resolvedUrl": "https://www.biggarcountry.ca/",
-      "pageOk": true,
-      "pageStatus": 200,
+      "pageOk": false,
+      "pageStatus": 0,
       "atsTokens": {},
       "unsupportedAts": [],
       "boards": [],
@@ -2619,6 +2618,18 @@
       "relevantRoles": 0
     },
     {
+      "company": "Econometrica",
+      "pageUrl": "https://econometricainc.com/careers/",
+      "resolvedUrl": "https://econometricainc.com/careers/",
+      "pageOk": true,
+      "pageStatus": 200,
+      "atsTokens": {},
+      "unsupportedAts": [],
+      "boards": [],
+      "jobsSeen": 0,
+      "relevantRoles": 0
+    },
+    {
       "company": "ECONorthwest",
       "pageUrl": "https://econw.com/careers/",
       "resolvedUrl": "https://econw.com/careers/",
@@ -3017,10 +3028,10 @@
       "boards": [
         {
           "source": "Oracle:ebqb/BDOExperiencedCareers",
-          "jobsSeen": 650
+          "jobsSeen": 648
         }
       ],
-      "jobsSeen": 650,
+      "jobsSeen": 648,
       "relevantRoles": 3
     },
     {
@@ -3038,13 +3049,8 @@
         ]
       },
       "unsupportedAts": [],
-      "boards": [
-        {
-          "source": "Workday:rsm/RSMCareers",
-          "jobsSeen": 80
-        }
-      ],
-      "jobsSeen": 80,
+      "boards": [],
+      "jobsSeen": 0,
       "relevantRoles": 0
     },
     {
@@ -3241,8 +3247,8 @@
       "company": "IQVIA (HEOR)",
       "pageUrl": "https://iqvia.wd1.myworkdayjobs.com/IQVIA/",
       "resolvedUrl": "https://iqvia.wd1.myworkdayjobs.com/IQVIA/",
-      "pageOk": false,
-      "pageStatus": 429,
+      "pageOk": true,
+      "pageStatus": 200,
       "atsTokens": {
         "workday": [
           {
@@ -3371,13 +3377,8 @@
         ]
       },
       "unsupportedAts": [],
-      "boards": [
-        {
-          "source": "Workday:myhrabc/Global",
-          "jobsSeen": 200
-        }
-      ],
-      "jobsSeen": 200,
+      "boards": [],
+      "jobsSeen": 0,
       "relevantRoles": 0
     },
     {
