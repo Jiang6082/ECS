@@ -1,15 +1,16 @@
 # Entry-Level Econ Consulting Analyst Roles
 
-Scanned: 2026-12-27T18:25:16.854Z
-Roles: 19
+Scanned: 2026-12-28T23:18:16.974Z
+Roles: 20
 
 Full-time analyst / research analyst / associate roles aimed at new graduates, found on the same official boards as the internship scan.
 
-### North America (10)
+### North America (11)
 
+- **Ankura** - [University Associate, Disputes & Economics - Intellectual Property (Ann Arbor - Jan 2027)](https://ankura.wd5.myworkdayjobs.com/Ankura/job/Ann-Arbor-MI/University-Associate--Disputes---Economics---Intellectual-Property--Ann-Arbor---Jan-2027-_R105201) - Ann Arbor, MI - Confirmed official posting (Official ATS Workday:ankura/Ankura): timing: 2027
 - **BDO (Transfer Pricing)** - [Tax Associate, Transfer Pricing - Summer 2027 (Atlanta)](https://ebqb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BDOEntryLevelCareers/job/14014) - Atlanta, GA, United States - Confirmed official posting (Official ATS Oracle:ebqb/BDOEntryLevelCareers): timing: Summer 2027
 - **BDO (Transfer Pricing)** - [Tax Associate, Transfer Pricing - Summer 2027 (Cleveland)](https://ebqb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BDOEntryLevelCareers/job/13710) - Cleveland, OH, United States; Akron, OH, United States - Confirmed official posting (Official ATS Oracle:ebqb/BDOEntryLevelCareers): timing: Summer 2027
-- **Eastern Research Group** - [Entry-Level Occupational Safety and Health Data Analyst](https://jobs.lever.co/erg/26fdd838-c4ba-4538-825c-c16b36d18fe1) - Fairfax, VA; Washington, DC; Arlington, VA; Alexandria, VA - Confirmed official posting (Official ATS Lever:erg): timing not stated in title
+- **Berkeley Research Group** - [Analyst, Data Analytics](https://thinkbrg.wd5.myworkdayjobs.com/BRG_External_Career_Site/job/Washington-DC/Analyst--Data-Analytics_JR101209) - Washington, DC - Confirmed official posting (Official ATS Workday:thinkbrg/BRG_External_Career_Site): timing not stated in title
 - **HR&A Advisors** - [Analyst, Inclusive Cities](https://hraadvisors.applytojob.com/apply/OIdLbkgMzp/Analyst-Inclusive-Cities) - New York, NY - Confirmed official posting (Official ATS JazzHR:hraadvisors): timing not stated in title
 - **HR&A Advisors** - [Analyst, Real Estate](https://hraadvisors.applytojob.com/apply/8bcLYtkdBZ/Analyst-Real-Estate) - New York, NY - Confirmed official posting (Official ATS JazzHR:hraadvisors): timing not stated in title
 - **HR&A Advisors** - [Analyst, Real Estate](https://hraadvisors.applytojob.com/apply/qq1AGC21ZP/Analyst-Real-Estate) - Washington, DC, DC - Confirmed official posting (Official ATS JazzHR:hraadvisors): timing not stated in title

@@ -1,6 +1,6 @@
 # Econ Consulting Roster Scan Audit
 
-Scan started: 2026-12-27T18:25:16.854Z
+Scan started: 2026-12-28T23:18:16.974Z
 Source roster entries: 232
 Canonical companies after aliases: 232
 
@@ -11,6 +11,7 @@ Canonical companies after aliases: 232
 | Compass Lexecon | Litigation, Antitrust & Damages | 1/1 pages live | [link](https://www.compasslexecon.com/careers/students-graduates) |
 | Charles River Associates | Litigation, Antitrust & Damages | 1/1 pages live | [link](https://www.crai.com/cra-careers/jobs/) |
 | The Brattle Group | Litigation, Antitrust & Damages | 1/1 pages live | [link](https://www.brattle.com/careers/current-openings/) |
+| Berkeley Research Group | Litigation, Antitrust & Damages | 1/1 pages live | [link](https://www.thinkbrg.com/careers/early-careers/) |
 | FTI Consulting (Economic Consulting) | Litigation, Antitrust & Damages | 1/1 pages live | [link](https://www.fticonsulting.com/careers) |
 | Secretariat | Litigation, Antitrust & Damages | 3/3 pages live | [link](https://secretariat-intl.com/careers/current-openings/) [link](https://secretariat-intl.com/careers/) [link](https://job-boards.greenhouse.io/secretariatadvisorsllc/) |
 | Integra FEC | Litigation, Antitrust & Damages | 3/3 pages live | [link](https://www.integrafec.com/careers) [link](https://job-boards.greenhouse.io/integra) [link](https://job-boards.greenhouse.io/integra?gh_src=web3.career) |
@@ -24,25 +25,22 @@ Canonical companies after aliases: 232
 | PRECISIONheor (Precision AQ) | Health Economics & HEOR | 1/1 pages live | [link](https://job-boards.greenhouse.io/precisionaq) |
 | Trinity Life Sciences | Health Economics & HEOR | 1/1 pages live | [link](https://www.trinitychurch.com/) |
 | Oxford Economics | Macro & Economic Research | 1/1 pages live | [link](https://careers.oxfordeconomics.com/) |
-| S&P Global (Economics) | Macro & Economic Research | no saved page attempted | none |
 
-## Confirmed No Open Postings (6)
+## Confirmed No Open Postings (4)
 
 | Company | Category | Source health | Saved pages |
 | --- | --- | --- | --- |
 | Edgeworth Economics | Litigation, Antitrust & Damages | 1/1 pages live | [link](https://www.edgewortheconomics.com/careers-open-positions) |
 | Cornwall Insight | Energy & Environmental Economics | 1/1 pages live | [link](https://cornwallinsight.pinpointhq.com/) |
-| Economic & Planning Systems | Policy & Research Economics | 1/1 pages live | [link](https://www.epsys.com/careers) |
 | REMI | Policy & Research Economics | 1/1 pages live | [link](https://www.remi.com/careers/) |
 | Chmura Economics & Analytics | Policy & Research Economics | 1/1 pages live | [link](https://www.chmura.com/events) |
-| Capital Economics | Macro & Economic Research | 1/1 pages live | [link](https://apply.workable.com/capital-economics/) |
 
 ## Confirmed Openings, No Matching Role (24)
 
 | Company | Category | Source health | Saved pages |
 | --- | --- | --- | --- |
 | Cornerstone Research | Litigation, Antitrust & Damages | 1/1 pages live | [link](https://www.cornerstone.com/careers/analyst/) |
-| Econ One | Litigation, Antitrust & Damages | 1/1 pages live | [link](https://econone.com/careers/) |
+| Ankura | Litigation, Antitrust & Damages | 1/1 pages live | [link](https://ankura.com/job-openings) |
 | AlixPartners | Litigation, Antitrust & Damages | 1/1 pages live | [link](https://www.alixpartners.com/careers/job-search/) |
 | Stout | Transfer Pricing & Valuation | 2/3 pages live | [link](https://www.stout.com/en/careers) [link](https://www.stout.com/en/careers/search) [link](https://stout.wd5.myworkdayjobs.com/Stout-Careers) |
 | Coherent Economics | Litigation, Antitrust & Damages | 1/1 pages live | [link](https://coherentecon.com/job-openings/) |
@@ -66,7 +64,7 @@ Canonical companies after aliases: 232
 | Grant Thornton (Transfer Pricing / Economics) | Transfer Pricing & Valuation | 2/2 pages live | [link](https://www.grants.gov/) [link](https://grantable.co/grants) |
 | Avalere Health | Health Economics & HEOR | 1/1 pages live | [link](https://jobs.lever.co/avalerehealth) |
 
-## Could Not Fully Verify (185)
+## Could Not Fully Verify (187)
 
 | Company | Category | Source health | Saved pages |
 | --- | --- | --- | --- |
@@ -74,9 +72,8 @@ Canonical companies after aliases: 232
 | NERA Economic Consulting | Litigation, Antitrust & Damages | 1/1 pages live | [link](https://www.nera.com/open-roles.html) |
 | Bates White | Litigation, Antitrust & Damages | 1/1 pages live | [link](https://www.bateswhite.com/careers/current-openings) |
 | Keystone Strategy | Litigation, Antitrust & Damages | 1/1 pages live | [link](https://www.keystone.com/careers) |
-| Berkeley Research Group | Litigation, Antitrust & Damages | 1/1 pages live | [link](https://www.thinkbrg.com/careers/early-careers/) |
+| Econ One | Litigation, Antitrust & Damages | 1/1 pages live | [link](https://econone.com/careers/) |
 | Intensity | Litigation, Antitrust & Damages | 0/1 pages live | [link](https://intensity.com/opening/analyst) |
-| Ankura | Litigation, Antitrust & Damages | 1/1 pages live | [link](https://ankura.com/job-openings) |
 | Guidehouse | Litigation, Antitrust & Damages | 1/1 pages live | [link](https://guidehouse.com/careers/internship) |
 | Kroll | Transfer Pricing & Valuation | 1/1 pages live | [link](https://careers.kroll.com/en/students) |
 | Houlihan Lokey (Dispute Resolution Consulting) | Litigation, Antitrust & Damages | 1/1 pages live | [link](https://hl.com/careers/) |
@@ -123,7 +120,7 @@ Canonical companies after aliases: 232
 | Alvarez & Marsal (Disputes & Investigations) | Big 4 & Advisory Economics | 0/1 pages live | [link](https://alvarezguitars.com/) |
 | Oxera | Competition & Regulatory (Europe) | 1/1 pages live | [link](https://careers.oxera.com/jobs) |
 | RBB Economics | Competition & Regulatory (Europe) | 1/1 pages live | [link](https://www.rbbecon.com/careers/) |
-| Copenhagen Economics | Competition & Regulatory (Europe) | 0/1 pages live | [link](https://copenhageneconomics.com/careers/vacancies/) |
+| Copenhagen Economics | Competition & Regulatory (Europe) | 1/1 pages live | [link](https://copenhageneconomics.com/careers/vacancies/) |
 | Economic Insight | Competition & Regulatory (Europe) | 1/1 pages live | [link](https://www.economic-insight.com/careers/) |
 | Europe Economics | Competition & Regulatory (Europe) | no saved page attempted | none |
 | CEPA | Competition & Regulatory (Europe) | 1/1 pages live | [link](https://www.cepa.co.uk/careers/working-at-cepa) |
@@ -170,7 +167,7 @@ Canonical companies after aliases: 232
 | DKM Economic Consultants | Competition & Regulatory (Europe) | 1/1 pages live | [link](https://www.dkmedigroup.com/) |
 | SQW | Competition & Regulatory (Europe) | no saved page attempted | none |
 | Steer | Competition & Regulatory (Europe) | 1/1 pages live | [link](https://steer.education/) |
-| BiGGAR Economics | Competition & Regulatory (Europe) | 0/1 pages live | [link](https://www.biggarcountry.ca/) |
+| BiGGAR Economics | Competition & Regulatory (Europe) | 1/1 pages live | [link](https://www.biggarcountry.ca/) |
 | Metro Dynamics | Competition & Regulatory (Europe) | 1/1 pages live | [link](https://www.metrostate.edu/students) |
 | HoustonKemp | Economic Consulting (APAC) | 1/1 pages live | [link](https://houstonkemp.com/careers/graduates/) |
 | CEG (Competition Economists Group) | Economic Consulting (APAC) | 1/1 pages live | [link](https://www.ceg-global.com/careers) |
@@ -201,6 +198,7 @@ Canonical companies after aliases: 232
 | Chemonics International | Policy & Research Economics | 1/1 pages live | [link](https://www.chemonics.com/careers/) |
 | DAI Global | Policy & Research Economics | 1/1 pages live | [link](https://careers.daicompanies.com/) |
 | Econsult Solutions | Policy & Research Economics | 1/1 pages live | [link](https://econsultsolutions.com/careers/) |
+| Economic & Planning Systems | Policy & Research Economics | 1/1 pages live | [link](https://www.epsys.com/careers) |
 | BAE Urban Economics | Policy & Research Economics | 1/1 pages live | [link](https://www.bae1.com/careers) |
 | Keyser Marston Associates | Policy & Research Economics | 1/1 pages live | [link](https://www.keysermarston.com/careers/) |
 | TischlerBise | Policy & Research Economics | no saved page attempted | none |
@@ -254,5 +252,7 @@ Canonical companies after aliases: 232
 | Broadstreet HEOR | Health Economics & HEOR | 1/1 pages live | [link](https://broadstreetglobal.com/) |
 | Health Advances | Health Economics & HEOR | 1/3 pages live | [link](https://www.healthadvances.com/careers) [link](https://www.healthadvances.com/careers/explore) [link](https://healthadvances.hrmdirect.com/employment/job-openings.php?search=true) |
 | Wakely Consulting Group | Health Economics & HEOR | 1/1 pages live | [link](https://www.wakely.com/join-our-team/) |
+| Capital Economics | Macro & Economic Research | 1/1 pages live | [link](https://apply.workable.com/capital-economics/) |
 | Moody's Analytics (Economics) | Macro & Economic Research | 1/1 pages live | [link](https://careers.moodys.com/en/search-jobs) |
+| S&P Global (Economics) | Macro & Economic Research | no saved page attempted | none |
 

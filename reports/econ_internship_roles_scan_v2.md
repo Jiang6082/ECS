@@ -1,10 +1,10 @@
 # Econ Consulting Internship Scan v2
 
-Scanned: 2026-12-27T18:25:16.854Z
+Scanned: 2026-12-28T23:18:16.974Z
 Firms searched: 232
 Career pages checked: 235
-Internship roles/leads retained: 53
-Entry-level analyst roles (separate report): 19
+Internship roles/leads retained: 55
+Entry-level analyst roles (separate report): 20
 
 Scope: litigation/antitrust economics, competition & regulatory economics, policy & research economics, energy economics, transfer pricing & valuation, Big-4 economics practices, health economics / HEOR, and macro research consultancies. Target: internships, summer analyst/associate/consultant programs, placements and vacation schemes for the 2027 cycle (undated postings kept).
 
@@ -43,8 +43,10 @@ Status guide:
 - **The Brattle Group** - [Research Analyst Intern (Economics) - Summer 2027](https://job-boards.greenhouse.io/thebrattlegroup/jobs/4735674005) - Washington, District of Columbia, United States - Confirmed official posting (Official ATS Greenhouse:thebrattlegroup): timing: Summer 2027
 - **The Brattle Group** - [Summer Associate - 2027](https://job-boards.greenhouse.io/thebrattlegroup/jobs/4764485005) - Washington, District of Columbia, United States - Confirmed official posting (Official ATS Greenhouse:thebrattlegroup): timing: 2027
 
-### Europe (22)
+### Europe (24)
 
+- **Berkeley Research Group** - [Intern (m/f/d) - Competition Economics (E.CA)](https://thinkbrg.wd5.myworkdayjobs.com/BRG_External_Career_Site/job/Berlin-GER/Intern--m-f-d----Competition-Economics--ECA-_JR101044) - Berlin, GER - Confirmed official posting (Official ATS Workday:thinkbrg/BRG_External_Career_Site): timing not stated in title
+- **Berkeley Research Group** - [Internship - Competition Economics (German Speaker)](https://thinkbrg.wd5.myworkdayjobs.com/BRG_External_Career_Site/job/Brussels-BEL/Internship---Competition-Economics--German-Speaker-_JR100948) - Brussels, BEL - Confirmed official posting (Official ATS Workday:thinkbrg/BRG_External_Career_Site): timing not stated in title
 - **Charles River Associates** - [Intern (European Competition practice)](https://job-boards.greenhouse.io/charlesriverassociates/jobs/4467334) - Brussels, Belgium - Confirmed official posting (Official ATS Greenhouse:charlesriverassociates): timing not stated in title
 - **Charles River Associates** - [Intern (European Competition practice)](https://job-boards.greenhouse.io/charlesriverassociates/jobs/8420886) - Paris, France - Confirmed official posting (Official ATS Greenhouse:charlesriverassociates): timing not stated in title
 - **Charles River Associates** - [Intern (European Competition practice) - m/f/d](https://job-boards.greenhouse.io/charlesriverassociates/jobs/5174914) - Munich, Germany - Confirmed official posting (Official ATS Greenhouse:charlesriverassociates): timing not stated in title
@@ -95,16 +97,14 @@ _None._
 
 ### Remote / Unspecified (3)
 
+- **Berkeley Research Group** - [Summer Economist- 2027](https://thinkbrg.wd5.myworkdayjobs.com/BRG_External_Career_Site/job/Washington-DC/Economist-Intern--2027_JR101164) - 2 Locations - Confirmed official posting (Official ATS Workday:thinkbrg/BRG_External_Career_Site): timing: 2027
 - **FTI Consulting (Economic Consulting)** - [Praktikant (m/w/d), Valuation & IP](https://fticonsulting.wd108.myworkdayjobs.com/FTIConsultingCareers/job/Frankfurt-Germany/Praktikant--m-w-d---Valuation---IP_JR260651) - 2 Locations - Confirmed official posting (Official ATS Workday:fticonsulting/FTIConsultingCareers): timing not stated in title
 - **Oxford Economics** - [Junior Analyst, APAC Healthcare Strategic Insights (Internship)](https://careers.oxfordeconomics.com/en/postings/99b7d294-5300-4554-b954-86682a0ba927) - Remote - Confirmed official posting (Official ATS Pinpoint:careers.oxfordeconomics.com): timing not stated in title
-- **S&P Global (Economics)** - [Agribusiness Intern - Economist/Agronomist](https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/Virtual-BR/Agribusiness-Intern---Economist-Agronomist_333202-2) - Virtual, BR - Confirmed official posting (Official ATS Workday:spgi/SPGI_Careers): timing not stated in title
 
 ## Confirmed: Enumerated Source Reports No Open Postings
 
-- Capital Economics
 - Chmura Economics & Analytics
 - Cornwall Insight
-- Economic & Planning Systems
 - Edgeworth Economics
 - REMI
 
@@ -114,13 +114,13 @@ _None._
 - Acumen
 - AlixPartners
 - Analysys Mason
+- Ankura
 - Avalere Health
 - Axiom Economics
 - Baringa
 - Coherent Economics
 - Cornerstone Research
 - Eastern Research Group
-- Econ One
 - Fathom Consulting
 - Fideres
 - Frontier Economics
@@ -150,7 +150,6 @@ No official source was enumerated (email-only applications, unsupported ATS, or 
 - Analysis & Inference
 - Analysis Group
 - Andersen (Transfer Pricing)
-- Ankura
 - Appleseed
 - Applied Economics Consulting Group
 - Ashenfelter & Ashmore
@@ -163,7 +162,6 @@ No official source was enumerated (email-only applications, unsupported ATS, or 
 - Bates Group
 - Bates White
 - Beacon Economics
-- Berkeley Research Group
 - BiGGAR Economics
 - Broadstreet HEOR
 - CE Delft
@@ -171,6 +169,7 @@ No official source was enumerated (email-only applications, unsupported ATS, or 
 - CEPA
 - Cambridge Econometrics
 - Camoin Associates
+- Capital Economics
 - Capital Trade
 - Castalia
 - Cebr
@@ -198,7 +197,9 @@ No official source was enumerated (email-only applications, unsupported ATS, or 
 - ERS Group
 - EY (QUEST / Economic Advisory / Transfer Pricing)
 - EY UK Economic Advisory
+- Econ One
 - Econometrica
+- Economic & Planning Systems
 - Economic Consulting Associates
 - Economic Consulting Services
 - Economic Insight
@@ -300,6 +301,7 @@ No official source was enumerated (email-only applications, unsupported ATS, or 
 - Resources for the Future
 - Rhodium Group
 - Ryan (Transfer Pricing)
+- S&P Global (Economics)
 - SGS Economics & Planning
 - SQW
 - Sapere Research Group

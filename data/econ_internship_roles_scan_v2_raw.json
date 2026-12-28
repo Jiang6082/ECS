@@ -1,5 +1,5 @@
 {
-  "searchedAt": "2026-12-27T18:25:16.854Z",
+  "searchedAt": "2026-12-28T23:18:16.974Z",
   "companies": [
     "Analysis Group",
     "Cornerstone Research",
@@ -235,7 +235,7 @@
     "S&P Global (Economics)"
   ],
   "careerPageDb": {
-    "generatedAt": "2026-12-27T18:25:16.856Z",
+    "generatedAt": "2026-12-28T23:18:16.975Z",
     "companies": {
       "Analysis Group": {
         "careerPages": [
@@ -2874,13 +2874,8 @@
         ]
       },
       "unsupportedAts": [],
-      "boards": [
-        {
-          "source": "Workday:stout/Stout-Experienced-Careers",
-          "jobsSeen": 39
-        }
-      ],
-      "jobsSeen": 39,
+      "boards": [],
+      "jobsSeen": 0,
       "relevantRoles": 0
     },
     {
@@ -2906,13 +2901,8 @@
         ]
       },
       "unsupportedAts": [],
-      "boards": [
-        {
-          "source": "Workday:stout/Stout-Experienced-Careers",
-          "jobsSeen": 39
-        }
-      ],
-      "jobsSeen": 39,
+      "boards": [],
+      "jobsSeen": 0,
       "relevantRoles": 0
     },
     {
@@ -2962,14 +2952,14 @@
       "boards": [
         {
           "source": "Workday:hl/Lateral",
-          "jobsSeen": 83
+          "jobsSeen": 82
         },
         {
           "source": "Workday:hl/Corporate",
           "jobsSeen": 19
         }
       ],
-      "jobsSeen": 102,
+      "jobsSeen": 101,
       "relevantRoles": 0
     },
     {
@@ -3250,7 +3240,7 @@
     {
       "company": "BLDS",
       "pageUrl": "https://www.bldsrestaurant.net/menu/",
-      "resolvedUrl": "https://www.bldsrestaurant.net/cgi-sys/suspendedpage.cgi",
+      "resolvedUrl": "https://www.bldsrestaurant.net/menu/",
       "pageOk": true,
       "pageStatus": 200,
       "atsTokens": {},
@@ -3541,12 +3531,21 @@
       "company": "Copenhagen Economics",
       "pageUrl": "https://copenhageneconomics.com/careers/vacancies/",
       "resolvedUrl": "https://copenhageneconomics.com/careers/vacancies/",
-      "pageOk": false,
-      "pageStatus": 0,
-      "atsTokens": {},
+      "pageOk": true,
+      "pageStatus": 200,
+      "atsTokens": {
+        "personio": [
+          "copenhagen-economics"
+        ]
+      },
       "unsupportedAts": [],
-      "boards": [],
-      "jobsSeen": 0,
+      "boards": [
+        {
+          "source": "Personio:copenhagen-economics",
+          "jobsSeen": 1
+        }
+      ],
+      "jobsSeen": 1,
       "relevantRoles": 0
     },
     {
@@ -3628,10 +3627,10 @@
       "boards": [
         {
           "source": "Pinpoint:auroraer.pinpointhq.com",
-          "jobsSeen": 64
+          "jobsSeen": 66
         }
       ],
-      "jobsSeen": 64,
+      "jobsSeen": 66,
       "relevantRoles": 6
     },
     {
@@ -4256,8 +4255,8 @@
       "company": "BiGGAR Economics",
       "pageUrl": "https://www.biggarcountry.ca/",
       "resolvedUrl": "https://www.biggarcountry.ca/",
-      "pageOk": false,
-      "pageStatus": 0,
+      "pageOk": true,
+      "pageStatus": 200,
       "atsTokens": {},
       "unsupportedAts": [],
       "boards": [],
@@ -5311,8 +5310,13 @@
         ]
       },
       "unsupportedAts": [],
-      "boards": [],
-      "jobsSeen": 0,
+      "boards": [
+        {
+          "source": "Workday:rsm/RSMCareers",
+          "jobsSeen": 180
+        }
+      ],
+      "jobsSeen": 180,
       "relevantRoles": 0
     },
     {
@@ -5639,8 +5643,13 @@
         ]
       },
       "unsupportedAts": [],
-      "boards": [],
-      "jobsSeen": 0,
+      "boards": [
+        {
+          "source": "Workday:myhrabc/Global",
+          "jobsSeen": 60
+        }
+      ],
+      "jobsSeen": 60,
       "relevantRoles": 0
     },
     {
@@ -6174,6 +6183,45 @@
       "Region": "North America"
     },
     {
+      "Company": "Berkeley Research Group",
+      "Category": "Litigation, Antitrust & Damages",
+      "Track": "Internship",
+      "Title": "Intern (m/f/d) - Competition Economics (E.CA)",
+      "Location": "Berlin, GER",
+      "URL": "https://thinkbrg.wd5.myworkdayjobs.com/BRG_External_Career_Site/job/Berlin-GER/Intern--m-f-d----Competition-Economics--ECA-_JR101044",
+      "Source": "Official ATS Workday:thinkbrg/BRG_External_Career_Site",
+      "PostedAt": "Posted 30+ Days Ago",
+      "Notes": "timing not stated in title",
+      "Status": "Confirmed official posting",
+      "Region": "Europe"
+    },
+    {
+      "Company": "Berkeley Research Group",
+      "Category": "Litigation, Antitrust & Damages",
+      "Track": "Internship",
+      "Title": "Internship - Competition Economics (German Speaker)",
+      "Location": "Brussels, BEL",
+      "URL": "https://thinkbrg.wd5.myworkdayjobs.com/BRG_External_Career_Site/job/Brussels-BEL/Internship---Competition-Economics--German-Speaker-_JR100948",
+      "Source": "Official ATS Workday:thinkbrg/BRG_External_Career_Site",
+      "PostedAt": "Posted 30+ Days Ago",
+      "Notes": "timing not stated in title",
+      "Status": "Confirmed official posting",
+      "Region": "Europe"
+    },
+    {
+      "Company": "Berkeley Research Group",
+      "Category": "Litigation, Antitrust & Damages",
+      "Track": "Internship",
+      "Title": "Summer Economist- 2027",
+      "Location": "2 Locations",
+      "URL": "https://thinkbrg.wd5.myworkdayjobs.com/BRG_External_Career_Site/job/Washington-DC/Economist-Intern--2027_JR101164",
+      "Source": "Official ATS Workday:thinkbrg/BRG_External_Career_Site",
+      "PostedAt": "Posted 30+ Days Ago",
+      "Notes": "timing: 2027",
+      "Status": "Confirmed official posting",
+      "Region": "Remote / Unspecified"
+    },
+    {
       "Company": "Charles River Associates",
       "Category": "Litigation, Antitrust & Damages",
       "Track": "Internship",
@@ -6311,7 +6359,7 @@
       "Location": "Madrid, Spain",
       "URL": "https://fticonsulting.wd108.myworkdayjobs.com/CompassLexeconCareers/job/Madrid-Spain/Intern---Competition-Practice---Madrid_JR261344",
       "Source": "Official ATS Workday:fticonsulting/CompassLexeconCareers",
-      "PostedAt": "Posted 20 Days Ago",
+      "PostedAt": "Posted 21 Days Ago",
       "Notes": "timing not stated in title",
       "Status": "Confirmed official posting",
       "Region": "Europe"
@@ -6441,7 +6489,7 @@
       "Location": "Singapore, Singapore",
       "URL": "https://fticonsulting.wd108.myworkdayjobs.com/FTIConsultingCareers/job/Singapore-Singapore/Intern--Risk---Investigations_JR261777-1",
       "Source": "Official ATS Workday:fticonsulting/FTIConsultingCareers",
-      "PostedAt": "Posted 16 Days Ago",
+      "PostedAt": "Posted 17 Days Ago",
       "Notes": "timing not stated in title",
       "Status": "Confirmed official posting",
       "Region": "Asia"
@@ -6454,7 +6502,7 @@
       "Location": "2 Locations",
       "URL": "https://fticonsulting.wd108.myworkdayjobs.com/FTIConsultingCareers/job/Frankfurt-Germany/Praktikant--m-w-d---Valuation---IP_JR260651",
       "Source": "Official ATS Workday:fticonsulting/FTIConsultingCareers",
-      "PostedAt": "Posted 4 Days Ago",
+      "PostedAt": "Posted 5 Days Ago",
       "Notes": "timing not stated in title",
       "Status": "Confirmed official posting",
       "Region": "Remote / Unspecified"
@@ -6614,19 +6662,6 @@
       "Notes": "timing: 2027 Summer",
       "Status": "Confirmed official posting",
       "Region": "North America"
-    },
-    {
-      "Company": "S&P Global (Economics)",
-      "Category": "Macro & Economic Research",
-      "Track": "Internship",
-      "Title": "Agribusiness Intern - Economist/Agronomist",
-      "Location": "Virtual, BR",
-      "URL": "https://spgi.wd5.myworkdayjobs.com/SPGI_Careers/job/Virtual-BR/Agribusiness-Intern---Economist-Agronomist_333202-2",
-      "Source": "Official ATS Workday:spgi/SPGI_Careers",
-      "PostedAt": "Posted 11 Days Ago",
-      "Notes": "timing not stated in title",
-      "Status": "Confirmed official posting",
-      "Region": "Remote / Unspecified"
     },
     {
       "Company": "Secretariat",
@@ -6818,13 +6853,26 @@
       "Location": "London - Lime Street",
       "URL": "https://trinitylifesciences.wd108.myworkdayjobs.com/Trinity/job/London---Lime-Street/Summer-Associate---Value--Access-and-Pricing---London--Hybrid-_JR100935",
       "Source": "Official ATS Workday:trinitylifesciences/Trinity",
-      "PostedAt": "Posted 5 Days Ago",
+      "PostedAt": "Posted 6 Days Ago",
       "Notes": "timing: Summer",
       "Status": "Confirmed official posting",
       "Region": "Europe"
     }
   ],
   "entryLevelRows": [
+    {
+      "Company": "Ankura",
+      "Category": "Litigation, Antitrust & Damages",
+      "Track": "Entry-level",
+      "Title": "University Associate, Disputes & Economics - Intellectual Property (Ann Arbor - Jan 2027)",
+      "Location": "Ann Arbor, MI",
+      "URL": "https://ankura.wd5.myworkdayjobs.com/Ankura/job/Ann-Arbor-MI/University-Associate--Disputes---Economics---Intellectual-Property--Ann-Arbor---Jan-2027-_R105201",
+      "Source": "Official ATS Workday:ankura/Ankura",
+      "PostedAt": "Posted 21 Days Ago",
+      "Notes": "timing: 2027",
+      "Status": "Confirmed official posting",
+      "Region": "North America"
+    },
     {
       "Company": "Aurora Energy Research",
       "Category": "Energy & Environmental Economics",
@@ -6904,14 +6952,14 @@
       "Region": "North America"
     },
     {
-      "Company": "Eastern Research Group",
-      "Category": "Policy & Research Economics",
+      "Company": "Berkeley Research Group",
+      "Category": "Litigation, Antitrust & Damages",
       "Track": "Entry-level",
-      "Title": "Entry-Level Occupational Safety and Health Data Analyst",
-      "Location": "Fairfax, VA; Washington, DC; Arlington, VA; Alexandria, VA",
-      "URL": "https://jobs.lever.co/erg/26fdd838-c4ba-4538-825c-c16b36d18fe1",
-      "Source": "Official ATS Lever:erg",
-      "PostedAt": "2026-09-22T17:38:01.711Z",
+      "Title": "Analyst, Data Analytics",
+      "Location": "Washington, DC",
+      "URL": "https://thinkbrg.wd5.myworkdayjobs.com/BRG_External_Career_Site/job/Washington-DC/Analyst--Data-Analytics_JR101209",
+      "Source": "Official ATS Workday:thinkbrg/BRG_External_Career_Site",
+      "PostedAt": "Posted 30+ Days Ago",
       "Notes": "timing not stated in title",
       "Status": "Confirmed official posting",
       "Region": "North America"
@@ -7105,7 +7153,6 @@
     "Bates Group",
     "Bates White",
     "Beacon Economics",
-    "Berkeley Research Group",
     "BiGGAR Economics",
     "Broadstreet HEOR",
     "CE Delft",
@@ -7260,6 +7307,7 @@
     "Resources for the Future",
     "Rhodium Group",
     "Ryan (Transfer Pricing)",
+    "S&P Global (Economics)",
     "SEO Amsterdam Economics",
     "SGS Economics & Planning",
     "SQW",
@@ -7291,10 +7339,8 @@
     "Xcenda (Cencora)"
   ],
   "confirmedNoOpenPostings": [
-    "Capital Economics",
     "Chmura Economics & Analytics",
     "Cornwall Insight",
-    "Economic & Planning Systems",
     "Edgeworth Economics",
     "REMI"
   ],
@@ -7303,13 +7349,13 @@
     "Acumen",
     "AlixPartners",
     "Analysys Mason",
+    "Ankura",
     "Avalere Health",
     "Axiom Economics",
     "Baringa",
     "Coherent Economics",
     "Cornerstone Research",
     "Eastern Research Group",
-    "Econ One",
     "Fathom Consulting",
     "Fideres",
     "Frontier Economics",
@@ -7336,7 +7382,6 @@
     "Analysis & Inference",
     "Analysis Group",
     "Andersen (Transfer Pricing)",
-    "Ankura",
     "Appleseed",
     "Applied Economics Consulting Group",
     "Ashenfelter & Ashmore",
@@ -7349,7 +7394,6 @@
     "Bates Group",
     "Bates White",
     "Beacon Economics",
-    "Berkeley Research Group",
     "BiGGAR Economics",
     "Broadstreet HEOR",
     "CE Delft",
@@ -7357,6 +7401,7 @@
     "CEPA",
     "Cambridge Econometrics",
     "Camoin Associates",
+    "Capital Economics",
     "Capital Trade",
     "Castalia",
     "Cebr",
@@ -7384,7 +7429,9 @@
     "ERS Group",
     "EY (QUEST / Economic Advisory / Transfer Pricing)",
     "EY UK Economic Advisory",
+    "Econ One",
     "Econometrica",
+    "Economic & Planning Systems",
     "Economic Consulting Associates",
     "Economic Consulting Services",
     "Economic Insight",
@@ -7486,6 +7533,7 @@
     "Resources for the Future",
     "Rhodium Group",
     "Ryan (Transfer Pricing)",
+    "S&P Global (Economics)",
     "SGS Economics & Planning",
     "SQW",
     "Sapere Research Group",

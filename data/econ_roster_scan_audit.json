@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-27T18:26:31.775Z",
-  "scanStartedAt": "2026-12-27T18:25:16.854Z",
+  "generatedAt": "2026-12-28T23:19:42.016Z",
+  "scanStartedAt": "2026-12-28T23:18:16.974Z",
   "sourceRosterEntries": 232,
   "canonicalCompanies": 232,
   "counts": {
     "matching-role-found": 17,
-    "confirmed-no-open-postings": 6,
+    "confirmed-no-open-postings": 4,
     "confirmed-openings-no-matching-role": 24,
-    "could-not-fully-verify": 185
+    "could-not-fully-verify": 187
   },
   "companies": [
     {
@@ -151,7 +151,7 @@
         "Berkeley Research Group"
       ],
       "category": "Litigation, Antitrust & Damages",
-      "status": "could-not-fully-verify",
+      "status": "matching-role-found",
       "careerPages": [
         "https://www.thinkbrg.com/careers/early-careers/"
       ],
@@ -181,7 +181,7 @@
         "Econ One"
       ],
       "category": "Litigation, Antitrust & Damages",
-      "status": "confirmed-openings-no-matching-role",
+      "status": "could-not-fully-verify",
       "careerPages": [
         "https://econone.com/careers/"
       ],
@@ -228,7 +228,7 @@
         "Ankura"
       ],
       "category": "Litigation, Antitrust & Damages",
-      "status": "could-not-fully-verify",
+      "status": "confirmed-openings-no-matching-role",
       "careerPages": [
         "https://ankura.com/job-openings"
       ],
@@ -296,7 +296,7 @@
       ],
       "livePages": 2,
       "attemptedPages": 3,
-      "jobsSeen": 39,
+      "jobsSeen": 0,
       "relevantRoles": 0
     },
     {
@@ -311,7 +311,7 @@
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 102,
+      "jobsSeen": 101,
       "relevantRoles": 0
     },
     {
@@ -1050,9 +1050,9 @@
       "careerPages": [
         "https://copenhageneconomics.com/careers/vacancies/"
       ],
-      "livePages": 0,
+      "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 0,
+      "jobsSeen": 1,
       "relevantRoles": 0
     },
     {
@@ -1155,7 +1155,7 @@
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 64,
+      "jobsSeen": 66,
       "relevantRoles": 6
     },
     {
@@ -1863,7 +1863,7 @@
       "careerPages": [
         "https://www.biggarcountry.ca/"
       ],
-      "livePages": 0,
+      "livePages": 1,
       "attemptedPages": 1,
       "jobsSeen": 0,
       "relevantRoles": 0
@@ -2392,7 +2392,7 @@
         "Economic & Planning Systems"
       ],
       "category": "Policy & Research Economics",
-      "status": "confirmed-no-open-postings",
+      "status": "could-not-fully-verify",
       "careerPages": [
         "https://www.epsys.com/careers"
       ],
@@ -2967,7 +2967,7 @@
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 0,
+      "jobsSeen": 180,
       "relevantRoles": 0
     },
     {
@@ -3270,7 +3270,7 @@
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 0,
+      "jobsSeen": 60,
       "relevantRoles": 0
     },
     {
@@ -3417,7 +3417,7 @@
         "Capital Economics"
       ],
       "category": "Macro & Economic Research",
-      "status": "confirmed-no-open-postings",
+      "status": "could-not-fully-verify",
       "careerPages": [
         "https://apply.workable.com/capital-economics/"
       ],
@@ -3447,7 +3447,7 @@
         "S&P Global (Economics)"
       ],
       "category": "Macro & Economic Research",
-      "status": "matching-role-found",
+      "status": "could-not-fully-verify",
       "careerPages": [],
       "livePages": 0,
       "attemptedPages": 0,

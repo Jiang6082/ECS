@@ -1,5 +1,5 @@
 {
-  "searchedAt": "2026-12-27T18:25:16.854Z",
+  "searchedAt": "2026-12-28T23:18:16.974Z",
   "companies": [
     "Analysis Group",
     "Cornerstone Research",
@@ -612,13 +612,8 @@
         ]
       },
       "unsupportedAts": [],
-      "boards": [
-        {
-          "source": "Workday:stout/Stout-Experienced-Careers",
-          "jobsSeen": 39
-        }
-      ],
-      "jobsSeen": 39,
+      "boards": [],
+      "jobsSeen": 0,
       "relevantRoles": 0
     },
     {
@@ -644,13 +639,8 @@
         ]
       },
       "unsupportedAts": [],
-      "boards": [
-        {
-          "source": "Workday:stout/Stout-Experienced-Careers",
-          "jobsSeen": 39
-        }
-      ],
-      "jobsSeen": 39,
+      "boards": [],
+      "jobsSeen": 0,
       "relevantRoles": 0
     },
     {
@@ -700,14 +690,14 @@
       "boards": [
         {
           "source": "Workday:hl/Lateral",
-          "jobsSeen": 83
+          "jobsSeen": 82
         },
         {
           "source": "Workday:hl/Corporate",
           "jobsSeen": 19
         }
       ],
-      "jobsSeen": 102,
+      "jobsSeen": 101,
       "relevantRoles": 0
     },
     {
@@ -988,7 +978,7 @@
     {
       "company": "BLDS",
       "pageUrl": "https://www.bldsrestaurant.net/menu/",
-      "resolvedUrl": "https://www.bldsrestaurant.net/cgi-sys/suspendedpage.cgi",
+      "resolvedUrl": "https://www.bldsrestaurant.net/menu/",
       "pageOk": true,
       "pageStatus": 200,
       "atsTokens": {},
@@ -1279,12 +1269,21 @@
       "company": "Copenhagen Economics",
       "pageUrl": "https://copenhageneconomics.com/careers/vacancies/",
       "resolvedUrl": "https://copenhageneconomics.com/careers/vacancies/",
-      "pageOk": false,
-      "pageStatus": 0,
-      "atsTokens": {},
+      "pageOk": true,
+      "pageStatus": 200,
+      "atsTokens": {
+        "personio": [
+          "copenhagen-economics"
+        ]
+      },
       "unsupportedAts": [],
-      "boards": [],
-      "jobsSeen": 0,
+      "boards": [
+        {
+          "source": "Personio:copenhagen-economics",
+          "jobsSeen": 1
+        }
+      ],
+      "jobsSeen": 1,
       "relevantRoles": 0
     },
     {
@@ -1366,10 +1365,10 @@
       "boards": [
         {
           "source": "Pinpoint:auroraer.pinpointhq.com",
-          "jobsSeen": 64
+          "jobsSeen": 66
         }
       ],
-      "jobsSeen": 64,
+      "jobsSeen": 66,
       "relevantRoles": 6
     },
     {
@@ -1994,8 +1993,8 @@
       "company": "BiGGAR Economics",
       "pageUrl": "https://www.biggarcountry.ca/",
       "resolvedUrl": "https://www.biggarcountry.ca/",
-      "pageOk": false,
-      "pageStatus": 0,
+      "pageOk": true,
+      "pageStatus": 200,
       "atsTokens": {},
       "unsupportedAts": [],
       "boards": [],
@@ -3049,8 +3048,13 @@
         ]
       },
       "unsupportedAts": [],
-      "boards": [],
-      "jobsSeen": 0,
+      "boards": [
+        {
+          "source": "Workday:rsm/RSMCareers",
+          "jobsSeen": 180
+        }
+      ],
+      "jobsSeen": 180,
       "relevantRoles": 0
     },
     {
@@ -3377,8 +3381,13 @@
         ]
       },
       "unsupportedAts": [],
-      "boards": [],
-      "jobsSeen": 0,
+      "boards": [
+        {
+          "source": "Workday:myhrabc/Global",
+          "jobsSeen": 60
+        }
+      ],
+      "jobsSeen": 60,
       "relevantRoles": 0
     },
     {
