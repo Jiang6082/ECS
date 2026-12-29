@@ -1,5 +1,5 @@
 {
-  "searchedAt": "2026-12-28T23:18:16.974Z",
+  "searchedAt": "2026-12-29T20:42:19.408Z",
   "companies": [
     "Analysis Group",
     "Cornerstone Research",
@@ -235,7 +235,7 @@
     "S&P Global (Economics)"
   ],
   "careerPageDb": {
-    "generatedAt": "2026-12-28T23:18:16.975Z",
+    "generatedAt": "2026-12-29T20:42:19.409Z",
     "companies": {
       "Analysis Group": {
         "careerPages": [
@@ -2874,8 +2874,13 @@
         ]
       },
       "unsupportedAts": [],
-      "boards": [],
-      "jobsSeen": 0,
+      "boards": [
+        {
+          "source": "Workday:stout/Stout-Experienced-Careers",
+          "jobsSeen": 39
+        }
+      ],
+      "jobsSeen": 39,
       "relevantRoles": 0
     },
     {
@@ -2901,8 +2906,13 @@
         ]
       },
       "unsupportedAts": [],
-      "boards": [],
-      "jobsSeen": 0,
+      "boards": [
+        {
+          "source": "Workday:stout/Stout-Experienced-Careers",
+          "jobsSeen": 39
+        }
+      ],
+      "jobsSeen": 39,
       "relevantRoles": 0
     },
     {
@@ -2949,17 +2959,8 @@
       "unsupportedAts": [
         "taleo"
       ],
-      "boards": [
-        {
-          "source": "Workday:hl/Lateral",
-          "jobsSeen": 82
-        },
-        {
-          "source": "Workday:hl/Corporate",
-          "jobsSeen": 19
-        }
-      ],
-      "jobsSeen": 101,
+      "boards": [],
+      "jobsSeen": 0,
       "relevantRoles": 0
     },
     {
@@ -3337,14 +3338,14 @@
       "boards": [
         {
           "source": "SmartRecruiters:JSHeldLLC",
-          "jobsSeen": 104
+          "jobsSeen": 102
         },
         {
           "source": "SmartRecruiters:external-referrals",
           "jobsSeen": 0
         }
       ],
-      "jobsSeen": 104,
+      "jobsSeen": 102,
       "relevantRoles": 0
     },
     {
@@ -3567,9 +3568,9 @@
     {
       "company": "Economic Insight",
       "pageUrl": "https://www.economic-insight.com/careers/",
-      "resolvedUrl": "https://economic-insight.com/careers/",
-      "pageOk": true,
-      "pageStatus": 200,
+      "resolvedUrl": "https://www.economic-insight.com/careers/",
+      "pageOk": false,
+      "pageStatus": 0,
       "atsTokens": {},
       "unsupportedAts": [],
       "boards": [],
@@ -3978,9 +3979,13 @@
       "company": "Baringa",
       "pageUrl": "https://www.baringa.com/en/careers/experienced/",
       "resolvedUrl": "https://www.baringa.com/en/careers/experienced/",
-      "pageOk": false,
-      "pageStatus": 0,
-      "atsTokens": {},
+      "pageOk": true,
+      "pageStatus": 200,
+      "atsTokens": {
+        "greenhouse_eu": [
+          "baringa"
+        ]
+      },
       "unsupportedAts": [],
       "boards": [],
       "jobsSeen": 0,
@@ -4592,10 +4597,10 @@
       "boards": [
         {
           "source": "Greenhouse:americaninstitutesforresearch",
-          "jobsSeen": 27
+          "jobsSeen": 28
         }
       ],
-      "jobsSeen": 27,
+      "jobsSeen": 28,
       "relevantRoles": 0
     },
     {
@@ -5289,10 +5294,10 @@
       "boards": [
         {
           "source": "Oracle:ebqb/BDOExperiencedCareers",
-          "jobsSeen": 648
+          "jobsSeen": 649
         }
       ],
-      "jobsSeen": 648,
+      "jobsSeen": 649,
       "relevantRoles": 3
     },
     {
@@ -5646,10 +5651,10 @@
       "boards": [
         {
           "source": "Workday:myhrabc/Global",
-          "jobsSeen": 60
+          "jobsSeen": 200
         }
       ],
-      "jobsSeen": 60,
+      "jobsSeen": 200,
       "relevantRoles": 0
     },
     {
@@ -6183,45 +6188,6 @@
       "Region": "North America"
     },
     {
-      "Company": "Berkeley Research Group",
-      "Category": "Litigation, Antitrust & Damages",
-      "Track": "Internship",
-      "Title": "Intern (m/f/d) - Competition Economics (E.CA)",
-      "Location": "Berlin, GER",
-      "URL": "https://thinkbrg.wd5.myworkdayjobs.com/BRG_External_Career_Site/job/Berlin-GER/Intern--m-f-d----Competition-Economics--ECA-_JR101044",
-      "Source": "Official ATS Workday:thinkbrg/BRG_External_Career_Site",
-      "PostedAt": "Posted 30+ Days Ago",
-      "Notes": "timing not stated in title",
-      "Status": "Confirmed official posting",
-      "Region": "Europe"
-    },
-    {
-      "Company": "Berkeley Research Group",
-      "Category": "Litigation, Antitrust & Damages",
-      "Track": "Internship",
-      "Title": "Internship - Competition Economics (German Speaker)",
-      "Location": "Brussels, BEL",
-      "URL": "https://thinkbrg.wd5.myworkdayjobs.com/BRG_External_Career_Site/job/Brussels-BEL/Internship---Competition-Economics--German-Speaker-_JR100948",
-      "Source": "Official ATS Workday:thinkbrg/BRG_External_Career_Site",
-      "PostedAt": "Posted 30+ Days Ago",
-      "Notes": "timing not stated in title",
-      "Status": "Confirmed official posting",
-      "Region": "Europe"
-    },
-    {
-      "Company": "Berkeley Research Group",
-      "Category": "Litigation, Antitrust & Damages",
-      "Track": "Internship",
-      "Title": "Summer Economist- 2027",
-      "Location": "2 Locations",
-      "URL": "https://thinkbrg.wd5.myworkdayjobs.com/BRG_External_Career_Site/job/Washington-DC/Economist-Intern--2027_JR101164",
-      "Source": "Official ATS Workday:thinkbrg/BRG_External_Career_Site",
-      "PostedAt": "Posted 30+ Days Ago",
-      "Notes": "timing: 2027",
-      "Status": "Confirmed official posting",
-      "Region": "Remote / Unspecified"
-    },
-    {
       "Company": "Charles River Associates",
       "Category": "Litigation, Antitrust & Damages",
       "Track": "Internship",
@@ -6359,7 +6325,7 @@
       "Location": "Madrid, Spain",
       "URL": "https://fticonsulting.wd108.myworkdayjobs.com/CompassLexeconCareers/job/Madrid-Spain/Intern---Competition-Practice---Madrid_JR261344",
       "Source": "Official ATS Workday:fticonsulting/CompassLexeconCareers",
-      "PostedAt": "Posted 21 Days Ago",
+      "PostedAt": "Posted 22 Days Ago",
       "Notes": "timing not stated in title",
       "Status": "Confirmed official posting",
       "Region": "Europe"
@@ -6489,7 +6455,7 @@
       "Location": "Singapore, Singapore",
       "URL": "https://fticonsulting.wd108.myworkdayjobs.com/FTIConsultingCareers/job/Singapore-Singapore/Intern--Risk---Investigations_JR261777-1",
       "Source": "Official ATS Workday:fticonsulting/FTIConsultingCareers",
-      "PostedAt": "Posted 17 Days Ago",
+      "PostedAt": "Posted 18 Days Ago",
       "Notes": "timing not stated in title",
       "Status": "Confirmed official posting",
       "Region": "Asia"
@@ -6502,10 +6468,23 @@
       "Location": "2 Locations",
       "URL": "https://fticonsulting.wd108.myworkdayjobs.com/FTIConsultingCareers/job/Frankfurt-Germany/Praktikant--m-w-d---Valuation---IP_JR260651",
       "Source": "Official ATS Workday:fticonsulting/FTIConsultingCareers",
-      "PostedAt": "Posted 5 Days Ago",
+      "PostedAt": "Posted 6 Days Ago",
       "Notes": "timing not stated in title",
       "Status": "Confirmed official posting",
       "Region": "Remote / Unspecified"
+    },
+    {
+      "Company": "Grant Thornton (Transfer Pricing / Economics)",
+      "Category": "Transfer Pricing & Valuation",
+      "Track": "Internship",
+      "Title": "Valuation & Modeling Intern - Summer 2027",
+      "Location": "Houston, TX, United States",
+      "URL": "https://ehzq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/115706",
+      "Source": "Official ATS Oracle:ehzq/CX_1",
+      "PostedAt": "2026-12-29",
+      "Notes": "timing: Summer 2027",
+      "Status": "Confirmed official posting",
+      "Region": "North America"
     },
     {
       "Company": "HR&A Advisors",
@@ -6853,26 +6832,13 @@
       "Location": "London - Lime Street",
       "URL": "https://trinitylifesciences.wd108.myworkdayjobs.com/Trinity/job/London---Lime-Street/Summer-Associate---Value--Access-and-Pricing---London--Hybrid-_JR100935",
       "Source": "Official ATS Workday:trinitylifesciences/Trinity",
-      "PostedAt": "Posted 6 Days Ago",
+      "PostedAt": "Posted 7 Days Ago",
       "Notes": "timing: Summer",
       "Status": "Confirmed official posting",
       "Region": "Europe"
     }
   ],
   "entryLevelRows": [
-    {
-      "Company": "Ankura",
-      "Category": "Litigation, Antitrust & Damages",
-      "Track": "Entry-level",
-      "Title": "University Associate, Disputes & Economics - Intellectual Property (Ann Arbor - Jan 2027)",
-      "Location": "Ann Arbor, MI",
-      "URL": "https://ankura.wd5.myworkdayjobs.com/Ankura/job/Ann-Arbor-MI/University-Associate--Disputes---Economics---Intellectual-Property--Ann-Arbor---Jan-2027-_R105201",
-      "Source": "Official ATS Workday:ankura/Ankura",
-      "PostedAt": "Posted 21 Days Ago",
-      "Notes": "timing: 2027",
-      "Status": "Confirmed official posting",
-      "Region": "North America"
-    },
     {
       "Company": "Aurora Energy Research",
       "Category": "Energy & Environmental Economics",
@@ -6948,19 +6914,6 @@
       "Source": "Official ATS Oracle:ebqb/BDOEntryLevelCareers",
       "PostedAt": "2026-12-18",
       "Notes": "timing: Summer 2027",
-      "Status": "Confirmed official posting",
-      "Region": "North America"
-    },
-    {
-      "Company": "Berkeley Research Group",
-      "Category": "Litigation, Antitrust & Damages",
-      "Track": "Entry-level",
-      "Title": "Analyst, Data Analytics",
-      "Location": "Washington, DC",
-      "URL": "https://thinkbrg.wd5.myworkdayjobs.com/BRG_External_Career_Site/job/Washington-DC/Analyst--Data-Analytics_JR101209",
-      "Source": "Official ATS Workday:thinkbrg/BRG_External_Career_Site",
-      "PostedAt": "Posted 30+ Days Ago",
-      "Notes": "timing not stated in title",
       "Status": "Confirmed official posting",
       "Region": "North America"
     },
@@ -7153,6 +7106,7 @@
     "Bates Group",
     "Bates White",
     "Beacon Economics",
+    "Berkeley Research Group",
     "BiGGAR Economics",
     "Broadstreet HEOR",
     "CE Delft",
@@ -7221,7 +7175,6 @@
     "Georgetown Economic Services",
     "Global Economics Group",
     "Gnarus Advisors",
-    "Grant Thornton (Transfer Pricing / Economics)",
     "Grant Thornton UK Economic Consulting",
     "Greylock McKinnon Associates",
     "Guidehouse",
@@ -7339,9 +7292,12 @@
     "Xcenda (Cencora)"
   ],
   "confirmedNoOpenPostings": [
+    "Capital Economics",
     "Chmura Economics & Analytics",
     "Cornwall Insight",
+    "Economic & Planning Systems",
     "Edgeworth Economics",
+    "Fathom Consulting",
     "REMI"
   ],
   "confirmedNoMatchingRoles": [
@@ -7349,17 +7305,16 @@
     "Acumen",
     "AlixPartners",
     "Analysys Mason",
-    "Ankura",
     "Avalere Health",
     "Axiom Economics",
     "Baringa",
     "Coherent Economics",
     "Cornerstone Research",
     "Eastern Research Group",
-    "Fathom Consulting",
+    "Econ One",
     "Fideres",
     "Frontier Economics",
-    "Grant Thornton (Transfer Pricing / Economics)",
+    "Guidehouse",
     "HKA",
     "J.S. Held",
     "Lightcast",
@@ -7382,6 +7337,7 @@
     "Analysis & Inference",
     "Analysis Group",
     "Andersen (Transfer Pricing)",
+    "Ankura",
     "Appleseed",
     "Applied Economics Consulting Group",
     "Ashenfelter & Ashmore",
@@ -7394,6 +7350,7 @@
     "Bates Group",
     "Bates White",
     "Beacon Economics",
+    "Berkeley Research Group",
     "BiGGAR Economics",
     "Broadstreet HEOR",
     "CE Delft",
@@ -7401,7 +7358,6 @@
     "CEPA",
     "Cambridge Econometrics",
     "Camoin Associates",
-    "Capital Economics",
     "Capital Trade",
     "Castalia",
     "Cebr",
@@ -7429,9 +7385,7 @@
     "ERS Group",
     "EY (QUEST / Economic Advisory / Transfer Pricing)",
     "EY UK Economic Advisory",
-    "Econ One",
     "Econometrica",
-    "Economic & Planning Systems",
     "Economic Consulting Associates",
     "Economic Consulting Services",
     "Economic Insight",
@@ -7455,7 +7409,6 @@
     "Gnarus Advisors",
     "Grant Thornton UK Economic Consulting",
     "Greylock McKinnon Associates",
-    "Guidehouse",
     "Health Advances",
     "Health Management Associates",
     "Hemming Morse",

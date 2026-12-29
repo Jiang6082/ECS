@@ -1,90 +1,9 @@
 {
-  "generatedAt": "2026-12-28T23:19:42.071Z",
-  "previousScanAt": "2026-12-27T18:25:16.854Z",
-  "currentScanAt": "2026-12-28T23:18:16.974Z",
-  "previousRows": 53,
-  "currentRows": 55,
+  "generatedAt": "2026-12-29T20:43:42.561Z",
+  "previousScanAt": "2026-12-28T23:18:16.974Z",
+  "currentScanAt": "2026-12-29T20:42:19.408Z",
+  "previousRows": 55,
+  "currentRows": 53,
   "added": [],
-  "removed": [
-    {
-      "Company": "Ankura",
-      "Category": "Litigation, Antitrust & Damages",
-      "Title": "University Intern, Disputes & Economics",
-      "Location": "Los Angeles, CA",
-      "Region": "North America",
-      "URL": "https://ankura.wd5.myworkdayjobs.com/Ankura/job/Los-Angeles-CA/University-Intern--Disputes---Economics_R104987",
-      "Source": "Official ATS Workday:ankura/Ankura",
-      "Status": "Confirmed official posting"
-    },
-    {
-      "Company": "Ankura",
-      "Category": "Litigation, Antitrust & Damages",
-      "Title": "University Intern, Disputes & Economics - Financial Services Disputes",
-      "Location": "New York, NY",
-      "Region": "North America",
-      "URL": "https://ankura.wd5.myworkdayjobs.com/Ankura/job/New-York-NY/University-Intern--Disputes---Economics---Financial-Services-Disputes_R104995",
-      "Source": "Official ATS Workday:ankura/Ankura",
-      "Status": "Confirmed official posting"
-    },
-    {
-      "Company": "Ankura",
-      "Category": "Litigation, Antitrust & Damages",
-      "Title": "University Intern, Disputes & Economics - Financial Services Disputes",
-      "Location": "Washington D.C.",
-      "Region": "North America",
-      "URL": "https://ankura.wd5.myworkdayjobs.com/Ankura/job/Washington-DC/University-Intern--Disputes---Economics---Financial-Services-Disputes_R104993",
-      "Source": "Official ATS Workday:ankura/Ankura",
-      "Status": "Confirmed official posting"
-    },
-    {
-      "Company": "Ankura",
-      "Category": "Litigation, Antitrust & Damages",
-      "Title": "University Intern, Disputes & Economics - Valuation & Transaction Advisory",
-      "Location": "Chicago, IL",
-      "Region": "North America",
-      "URL": "https://ankura.wd5.myworkdayjobs.com/Ankura/job/Chicago-IL/University-Intern--Disputes---Economics---Valuation---Transaction-Advisory_R104985",
-      "Source": "Official ATS Workday:ankura/Ankura",
-      "Status": "Confirmed official posting"
-    },
-    {
-      "Company": "Houlihan Lokey (Dispute Resolution Consulting)",
-      "Category": "Litigation, Antitrust & Damages",
-      "Title": "Summer 2028 Financial Analyst (Class of 2029), Dispute Resolution Consulting - Multiple Locations",
-      "Location": "2 Locations",
-      "Region": "Remote / Unspecified",
-      "URL": "https://hl.wd1.myworkdayjobs.com/Campus/job/Los-Angeles-CA-USA/Summer-2028-Financial-Analyst--Class-of-2029---Dispute-Resolution-Consulting---Multiple-Locations_R3806",
-      "Source": "Official ATS Workday:hl/Campus",
-      "Status": "Confirmed official posting"
-    },
-    {
-      "Company": "NERA Economic Consulting",
-      "Category": "Litigation, Antitrust & Damages",
-      "Title": "NERA Summer Internship (Summer 2028 Grads) (Multiple Locations)",
-      "Location": "6 Locations",
-      "Region": "Remote / Unspecified",
-      "URL": "https://mmc.wd1.myworkdayjobs.com/MMC/job/New-York---1166/NERA-Summer-Internship--Summer-2028-Grads---Multiple-Locations-_R_364008-1",
-      "Source": "Official ATS Workday:mmc/MMC",
-      "Status": "Confirmed official posting"
-    },
-    {
-      "Company": "NERA Economic Consulting",
-      "Category": "Litigation, Antitrust & Damages",
-      "Title": "NERA Summer Internship 2027 - London",
-      "Location": "London - St. Botolph",
-      "Region": "Europe",
-      "URL": "https://mmc.wd1.myworkdayjobs.com/MMC/job/London---St-Botolph/NERA-Summer-Intern-2027---London_R_363208",
-      "Source": "Official ATS Workday:mmc/MMC",
-      "Status": "Confirmed official posting"
-    },
-    {
-      "Company": "NERA Economic Consulting",
-      "Category": "Litigation, Antitrust & Damages",
-      "Title": "NERA: Internship (Berlin, Paris, and Frankfurt)",
-      "Location": "Paris - Euler",
-      "Region": "Europe",
-      "URL": "https://mmc.wd1.myworkdayjobs.com/MMC/job/Paris---Euler/NERA--Internship--Berlin-and-Frankfurt-_R_281719-1",
-      "Source": "Official ATS Workday:mmc/MMC",
-      "Status": "Confirmed official posting"
-    }
-  ]
+  "removed": []
 }
