@@ -1,5 +1,5 @@
 {
-  "searchedAt": "2026-12-29T20:42:19.408Z",
+  "searchedAt": "2026-12-30T20:09:47.276Z",
   "companies": [
     "Analysis Group",
     "Cornerstone Research",
@@ -325,16 +325,9 @@
       "company": "Compass Lexecon",
       "pageUrl": "https://www.compasslexecon.com/careers/students-graduates",
       "resolvedUrl": "https://www.compasslexecon.com/careers/students-graduates",
-      "pageOk": true,
-      "pageStatus": 200,
-      "atsTokens": {
-        "workday": [
-          {
-            "host": "fticonsulting.wd108.myworkdayjobs.com",
-            "site": "CompassLexeconCareers"
-          }
-        ]
-      },
+      "pageOk": false,
+      "pageStatus": 403,
+      "atsTokens": {},
       "unsupportedAts": [],
       "boards": [],
       "jobsSeen": 0,
@@ -612,13 +605,8 @@
         ]
       },
       "unsupportedAts": [],
-      "boards": [
-        {
-          "source": "Workday:stout/Stout-Experienced-Careers",
-          "jobsSeen": 39
-        }
-      ],
-      "jobsSeen": 39,
+      "boards": [],
+      "jobsSeen": 0,
       "relevantRoles": 0
     },
     {
@@ -644,13 +632,8 @@
         ]
       },
       "unsupportedAts": [],
-      "boards": [
-        {
-          "source": "Workday:stout/Stout-Experienced-Careers",
-          "jobsSeen": 39
-        }
-      ],
-      "jobsSeen": 39,
+      "boards": [],
+      "jobsSeen": 0,
       "relevantRoles": 0
     },
     {
@@ -1076,14 +1059,14 @@
       "boards": [
         {
           "source": "SmartRecruiters:JSHeldLLC",
-          "jobsSeen": 102
+          "jobsSeen": 100
         },
         {
           "source": "SmartRecruiters:external-referrals",
           "jobsSeen": 0
         }
       ],
-      "jobsSeen": 102,
+      "jobsSeen": 100,
       "relevantRoles": 0
     },
     {
@@ -1306,9 +1289,9 @@
     {
       "company": "Economic Insight",
       "pageUrl": "https://www.economic-insight.com/careers/",
-      "resolvedUrl": "https://www.economic-insight.com/careers/",
-      "pageOk": false,
-      "pageStatus": 0,
+      "resolvedUrl": "https://economic-insight.com/careers/",
+      "pageOk": true,
+      "pageStatus": 200,
       "atsTokens": {},
       "unsupportedAts": [],
       "boards": [],
@@ -1366,10 +1349,10 @@
       "boards": [
         {
           "source": "Pinpoint:auroraer.pinpointhq.com",
-          "jobsSeen": 66
+          "jobsSeen": 69
         }
       ],
-      "jobsSeen": 66,
+      "jobsSeen": 69,
       "relevantRoles": 6
     },
     {
@@ -1391,9 +1374,9 @@
     {
       "company": "Swiss Economics",
       "pageUrl": "https://www.swiss-economics.ch/career.html",
-      "resolvedUrl": "https://www.swiss-economics.ch/career",
-      "pageOk": true,
-      "pageStatus": 200,
+      "resolvedUrl": "https://www.swiss-economics.ch/career.html",
+      "pageOk": false,
+      "pageStatus": 0,
       "atsTokens": {},
       "unsupportedAts": [],
       "boards": [],
@@ -1717,13 +1700,9 @@
       "company": "Baringa",
       "pageUrl": "https://www.baringa.com/en/careers/experienced/",
       "resolvedUrl": "https://www.baringa.com/en/careers/experienced/",
-      "pageOk": true,
-      "pageStatus": 200,
-      "atsTokens": {
-        "greenhouse_eu": [
-          "baringa"
-        ]
-      },
+      "pageOk": false,
+      "pageStatus": 0,
+      "atsTokens": {},
       "unsupportedAts": [],
       "boards": [],
       "jobsSeen": 0,
@@ -2359,10 +2338,10 @@
       "boards": [
         {
           "source": "Workday:urban/Urban-Careers",
-          "jobsSeen": 6
+          "jobsSeen": 7
         }
       ],
-      "jobsSeen": 6,
+      "jobsSeen": 7,
       "relevantRoles": 0
     },
     {
@@ -2383,10 +2362,10 @@
       "boards": [
         {
           "source": "Workday:urban/Urban-Careers",
-          "jobsSeen": 6
+          "jobsSeen": 7
         }
       ],
-      "jobsSeen": 6,
+      "jobsSeen": 7,
       "relevantRoles": 0
     },
     {
@@ -3056,10 +3035,10 @@
       "boards": [
         {
           "source": "Workday:rsm/RSMCareers",
-          "jobsSeen": 180
+          "jobsSeen": 60
         }
       ],
-      "jobsSeen": 180,
+      "jobsSeen": 60,
       "relevantRoles": 0
     },
     {
@@ -3389,10 +3368,10 @@
       "boards": [
         {
           "source": "Workday:myhrabc/Global",
-          "jobsSeen": 200
+          "jobsSeen": 40
         }
       ],
-      "jobsSeen": 200,
+      "jobsSeen": 40,
       "relevantRoles": 0
     },
     {

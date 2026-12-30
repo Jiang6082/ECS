@@ -1,7 +1,7 @@
 # Closed / Removed Roles History
 
 Total closures recorded: 150
-Last updated: 2026-12-29T20:42:19.408Z
+Last updated: 2026-12-30T20:09:47.276Z
 
 Each role below was present in an earlier scan and absent in a later one. "Detected closed" is the first scan that no longer saw the posting; it actually came down sometime between the previous scan and that one. Roles later seen open again are annotated as reopened.
 
@@ -9,8 +9,8 @@ Each role below was present in an earlier scan and absent in a later one. "Detec
 
 ### 2026-12-28 (2)
 
-- **Houlihan Lokey (Dispute Resolution Consulting)** - [Summer 2028 Financial Analyst (Class of 2029), Dispute Resolution Consulting - Multiple Locations](https://hl.wd1.myworkdayjobs.com/Campus/job/Los-Angeles-CA-USA/Summer-2028-Financial-Analyst--Class-of-2029---Dispute-Resolution-Consulting---Multiple-Locations_R3806) - 2 Locations
-- **NERA Economic Consulting** - [NERA: Internship (Berlin, Paris, and Frankfurt)](https://mmc.wd1.myworkdayjobs.com/MMC/job/Paris---Euler/NERA--Internship--Berlin-and-Frankfurt-_R_281719-1) - Paris - Euler
+- **Houlihan Lokey (Dispute Resolution Consulting)** - [Summer 2028 Financial Analyst (Class of 2029), Dispute Resolution Consulting - Multiple Locations](https://hl.wd1.myworkdayjobs.com/Campus/job/Los-Angeles-CA-USA/Summer-2028-Financial-Analyst--Class-of-2029---Dispute-Resolution-Consulting---Multiple-Locations_R3806) - 2 Locations — _reopened 2026-12-30_
+- **NERA Economic Consulting** - [NERA: Internship (Berlin, Paris, and Frankfurt)](https://mmc.wd1.myworkdayjobs.com/MMC/job/Paris---Euler/NERA--Internship--Berlin-and-Frankfurt-_R_281719-1) - Paris - Euler — _reopened 2026-12-30_
 
 ### 2026-12-20 (1)
 

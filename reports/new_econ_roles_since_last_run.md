@@ -1,17 +1,17 @@
 # New Econ Consulting Roles Since Last Run
 
-Previous scan: 2026-12-28T23:18:16.974Z
-Current scan: 2026-12-29T20:42:19.408Z
-Previous rows: 55
-Current rows: 53
-New stable job URLs: 0
+Previous scan: 2026-12-29T20:42:19.408Z
+Current scan: 2026-12-30T20:09:47.276Z
+Previous rows: 53
+Current rows: 65
+New stable job URLs: 1
 No longer present: 0
 
 ## New Roles By Region
 
-### North America (0)
+### North America (1)
 
-_None._
+- **Grant Thornton (Transfer Pricing / Economics)** - [Valuation & Modeling Intern - Summer 2027](https://ehzq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/115706) - Houston, TX, United States - Confirmed official posting (Official ATS Oracle:ehzq/CX_1)
 
 ### Europe (0)
 

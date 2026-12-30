@@ -1,23 +1,23 @@
 # ECS Latest Econ Consulting Scan
 
-Last updated: 2026-12-29T20:42:19.408Z
+Last updated: 2026-12-30T20:09:47.276Z
 
 ## Summary
 
 - Firms searched: 232
 - Career pages checked: 235
-- Current internship roles: 53
-- Entry-level analyst roles: 18 ([list](econ_entry_level_roles.md))
-- New stable job URLs since previous scan: 0
+- Current internship roles: 65
+- Entry-level analyst roles: 26 ([list](econ_entry_level_roles.md))
+- New stable job URLs since previous scan: 1
 - No longer present since previous scan: 0
-- Firms with matching roles: 17
+- Firms with matching roles: 21
 - Confirmed no open postings: 7
-- Openings but no matching role: 23
-- Could not fully verify: 185
+- Openings but no matching role: 22
+- Could not fully verify: 182
 
 ## Internships By Practice Area
 
-- Litigation, Antitrust & Damages: 36
+- Litigation, Antitrust & Damages: 48
 - Policy & Research Economics: 5
 - Energy & Environmental Economics: 3
 - Competition & Regulatory (Europe): 3
@@ -27,9 +27,9 @@ Last updated: 2026-12-29T20:42:19.408Z
 
 ## New Roles Since Previous Scan
 
-### North America (0)
+### North America (1)
 
-_None._
+- **Grant Thornton (Transfer Pricing / Economics)** - [Valuation & Modeling Intern - Summer 2027](https://ehzq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/115706) - Houston, TX, United States
 
 ### Europe (0)
 
