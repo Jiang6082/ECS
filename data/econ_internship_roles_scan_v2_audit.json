@@ -1,5 +1,5 @@
 {
-  "searchedAt": "2026-12-30T20:09:47.276Z",
+  "searchedAt": "2026-12-31T20:28:45.115Z",
   "companies": [
     "Analysis Group",
     "Cornerstone Research",
@@ -605,8 +605,13 @@
         ]
       },
       "unsupportedAts": [],
-      "boards": [],
-      "jobsSeen": 0,
+      "boards": [
+        {
+          "source": "Workday:stout/Stout-Experienced-Careers",
+          "jobsSeen": 39
+        }
+      ],
+      "jobsSeen": 39,
       "relevantRoles": 0
     },
     {
@@ -640,8 +645,8 @@
       "company": "Stout",
       "pageUrl": "https://stout.wd5.myworkdayjobs.com/Stout-Careers",
       "resolvedUrl": "https://stout.wd5.myworkdayjobs.com/Stout-Careers",
-      "pageOk": false,
-      "pageStatus": 429,
+      "pageOk": true,
+      "pageStatus": 200,
       "atsTokens": {
         "workday": [
           {
@@ -680,8 +685,17 @@
       "unsupportedAts": [
         "taleo"
       ],
-      "boards": [],
-      "jobsSeen": 0,
+      "boards": [
+        {
+          "source": "Workday:hl/Lateral",
+          "jobsSeen": 83
+        },
+        {
+          "source": "Workday:hl/Corporate",
+          "jobsSeen": 19
+        }
+      ],
+      "jobsSeen": 102,
       "relevantRoles": 0
     },
     {
@@ -1349,10 +1363,10 @@
       "boards": [
         {
           "source": "Pinpoint:auroraer.pinpointhq.com",
-          "jobsSeen": 69
+          "jobsSeen": 66
         }
       ],
-      "jobsSeen": 69,
+      "jobsSeen": 66,
       "relevantRoles": 6
     },
     {
@@ -1374,9 +1388,9 @@
     {
       "company": "Swiss Economics",
       "pageUrl": "https://www.swiss-economics.ch/career.html",
-      "resolvedUrl": "https://www.swiss-economics.ch/career.html",
-      "pageOk": false,
-      "pageStatus": 0,
+      "resolvedUrl": "https://www.swiss-economics.ch/career",
+      "pageOk": true,
+      "pageStatus": 200,
       "atsTokens": {},
       "unsupportedAts": [],
       "boards": [],
@@ -1726,10 +1740,10 @@
       "boards": [
         {
           "source": "Greenhouse:baringa",
-          "jobsSeen": 98
+          "jobsSeen": 97
         }
       ],
-      "jobsSeen": 98,
+      "jobsSeen": 97,
       "relevantRoles": 0
     },
     {
@@ -2348,8 +2362,8 @@
       "company": "Urban Institute",
       "pageUrl": "https://urban.wd115.myworkdayjobs.com/Urban-Careers/",
       "resolvedUrl": "https://urban.wd115.myworkdayjobs.com/Urban-Careers/",
-      "pageOk": true,
-      "pageStatus": 200,
+      "pageOk": false,
+      "pageStatus": 429,
       "atsTokens": {
         "workday": [
           {
@@ -3032,13 +3046,8 @@
         ]
       },
       "unsupportedAts": [],
-      "boards": [
-        {
-          "source": "Workday:rsm/RSMCareers",
-          "jobsSeen": 60
-        }
-      ],
-      "jobsSeen": 60,
+      "boards": [],
+      "jobsSeen": 0,
       "relevantRoles": 0
     },
     {
@@ -3235,8 +3244,8 @@
       "company": "IQVIA (HEOR)",
       "pageUrl": "https://iqvia.wd1.myworkdayjobs.com/IQVIA/",
       "resolvedUrl": "https://iqvia.wd1.myworkdayjobs.com/IQVIA/",
-      "pageOk": true,
-      "pageStatus": 200,
+      "pageOk": false,
+      "pageStatus": 429,
       "atsTokens": {
         "workday": [
           {
@@ -3365,13 +3374,8 @@
         ]
       },
       "unsupportedAts": [],
-      "boards": [
-        {
-          "source": "Workday:myhrabc/Global",
-          "jobsSeen": 40
-        }
-      ],
-      "jobsSeen": 40,
+      "boards": [],
+      "jobsSeen": 0,
       "relevantRoles": 0
     },
     {

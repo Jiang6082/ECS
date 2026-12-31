@@ -1,17 +1,17 @@
 # New Econ Consulting Roles Since Last Run
 
-Previous scan: 2026-12-29T20:42:19.408Z
-Current scan: 2026-12-30T20:09:47.276Z
-Previous rows: 53
-Current rows: 65
-New stable job URLs: 1
-No longer present: 0
+Previous scan: 2026-12-30T20:09:47.276Z
+Current scan: 2026-12-31T20:28:45.115Z
+Previous rows: 65
+Current rows: 51
+New stable job URLs: 0
+No longer present: 1
 
 ## New Roles By Region
 
-### North America (1)
+### North America (0)
 
-- **Grant Thornton (Transfer Pricing / Economics)** - [Valuation & Modeling Intern - Summer 2027](https://ehzq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/115706) - Houston, TX, United States - Confirmed official posting (Official ATS Oracle:ehzq/CX_1)
+_None._
 
 ### Europe (0)
 
@@ -47,4 +47,4 @@ _None._
 
 ## No Longer Present
 
-_None._
+- **FTI Consulting (Economic Consulting)** - [Intern, Risk & Investigations](https://fticonsulting.wd108.myworkdayjobs.com/FTIConsultingCareers/job/Singapore-Singapore/Intern--Risk---Investigations_JR261777-1)

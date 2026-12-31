@@ -1,11 +1,15 @@
 # Closed / Removed Roles History
 
-Total closures recorded: 150
-Last updated: 2026-12-30T20:09:47.276Z
+Total closures recorded: 151
+Last updated: 2026-12-31T20:28:45.115Z
 
 Each role below was present in an earlier scan and absent in a later one. "Detected closed" is the first scan that no longer saw the posting; it actually came down sometime between the previous scan and that one. Roles later seen open again are annotated as reopened.
 
 ## Closures By Date Detected
+
+### 2026-12-31 (1)
+
+- **FTI Consulting (Economic Consulting)** - [Intern, Risk & Investigations](https://fticonsulting.wd108.myworkdayjobs.com/FTIConsultingCareers/job/Singapore-Singapore/Intern--Risk---Investigations_JR261777-1) - Singapore, Singapore
 
 ### 2026-12-28 (2)
 
