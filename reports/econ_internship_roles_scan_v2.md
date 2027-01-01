@@ -1,10 +1,10 @@
 # Econ Consulting Internship Scan v2
 
-Scanned: 2026-12-31T20:28:45.115Z
+Scanned: 2027-01-01T20:46:41.955Z
 Firms searched: 232
 Career pages checked: 235
 Internship roles/leads retained: 51
-Entry-level analyst roles (separate report): 19
+Entry-level analyst roles (separate report): 20
 
 Scope: litigation/antitrust economics, competition & regulatory economics, policy & research economics, energy economics, transfer pricing & valuation, Big-4 economics practices, health economics / HEOR, and macro research consultancies. Target: internships, summer analyst/associate/consultant programs, placements and vacation schemes for the 2027 cycle (undated postings kept).
 
@@ -113,6 +113,7 @@ _None._
 - Acumen
 - AlixPartners
 - Analysys Mason
+- Ankura
 - Avalere Health
 - Axiom Economics
 - Baringa
@@ -147,7 +148,6 @@ No official source was enumerated (email-only applications, unsupported ATS, or 
 - Analysis & Inference
 - Analysis Group
 - Andersen (Transfer Pricing)
-- Ankura
 - Appleseed
 - Applied Economics Consulting Group
 - Ashenfelter & Ashmore

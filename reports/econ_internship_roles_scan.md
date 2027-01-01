@@ -1,10 +1,10 @@
 # Econ Consulting Internship Scan (v1: ATS boards)
 
-Scanned: 2026-12-31T20:28:23.218Z
+Scanned: 2027-01-01T20:46:20.643Z
 Firms in universe: 232
-Firms with at least one live ATS board: 46
+Firms with at least one live ATS board: 48
 Internship roles: 51
-Entry-level analyst roles: 19
+Entry-level analyst roles: 20
 
 Criteria: open posting on an official ATS board; internship / summer analyst / summer associate / placement wording; economics-consulting function (large multi-practice firms must also match an economics, disputes, transfer-pricing, policy or HEOR keyword); excludes PhD/MBA/JD-only, recruiting events, and titles dated for past cycles.
 
@@ -64,6 +64,7 @@ Criteria: open posting on an official ATS board; internship / summer analyst / s
 
 ## Entry-Level Analyst Roles
 
+- **Ankura** — [University Associate, Disputes & Economics - Intellectual Property (Ann Arbor - Jan 2027)](https://ankura.wd5.myworkdayjobs.com/Ankura/job/Ann-Arbor-MI/University-Associate--Disputes---Economics---Intellectual-Property--Ann-Arbor---Jan-2027-_R105201) — Ann Arbor, MI (Official ATS Workday:ankura/Ankura)
 - **Aurora Energy Research** — [2028 Graduate Analyst Opportunity (Tokyo)](https://careers.auroraer.com/en/postings/36016ed0-32b1-44ac-8d33-0f5ae74932c9) — Tokyo, Japan (Official ATS Pinpoint:careers.auroraer.com)
 - **Aurora Energy Research** — [Research Associate](https://careers.auroraer.com/en/postings/f564f5e6-867d-4bed-92ec-7b8ca70ffe31) — Tokyo, Japan (Official ATS Pinpoint:careers.auroraer.com)
 - **Aurora Energy Research** — [Research Associate, ASEAN (Vietnamese or Thai Speaking)](https://careers.auroraer.com/en/postings/85a6b607-ad7e-4028-a9ec-b0dc1c627e43) — Singapore (Official ATS Pinpoint:careers.auroraer.com)
@@ -91,10 +92,8 @@ Criteria: open posting on an official ATS board; internship / summer analyst / s
 - Bates White
 - Berkeley Research Group
 - Intensity
-- Ankura
 - Guidehouse
 - Kroll
-- Stout
 - Houlihan Lokey (Dispute Resolution Consulting)
 - Global Economics Group
 - Greylock McKinnon Associates

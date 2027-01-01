@@ -1,6 +1,6 @@
 # Current Econ Consulting Roles Not In Your Tracker
 
-Current scan: 2026-12-31T20:28:45.115Z
+Current scan: 2027-01-01T20:46:41.955Z
 Historical tracker URLs: 0
 Current roles absent from tracker: 51
 

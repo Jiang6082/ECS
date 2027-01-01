@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-12-31T20:28:23.218Z",
+  "scannedAt": "2027-01-01T20:46:20.643Z",
   "results": [
     {
       "company": "Analysis Group",
@@ -70,7 +70,7 @@
           "Location": "Madrid, Spain",
           "URL": "https://fticonsulting.wd108.myworkdayjobs.com/CompassLexeconCareers/job/Madrid-Spain/Intern---Competition-Practice---Madrid_JR261344",
           "Source": "Official ATS Workday:fticonsulting/CompassLexeconCareers",
-          "PostedAt": "Posted 24 Days Ago",
+          "PostedAt": "Posted 25 Days Ago",
           "Notes": "timing not stated in title"
         },
         {
@@ -171,12 +171,12 @@
           "source": "Greenhouse:charlesriverassociates",
           "origin": "seeded",
           "ok": true,
-          "count": 91
+          "count": 90
         }
       ],
-      "jobsSeen": 91,
+      "jobsSeen": 90,
       "rejected": {
-        "not an internship or entry-level role": 57,
+        "not an internship or entry-level role": 56,
         "non-economics practice": 10,
         "PhD/MBA/JD-only": 2,
         "non-economics function": 15
@@ -485,12 +485,12 @@
           "source": "Workday:fticonsulting/FTIConsultingCareers",
           "origin": "seeded",
           "ok": true,
-          "count": 219
+          "count": 220
         }
       ],
-      "jobsSeen": 219,
+      "jobsSeen": 220,
       "rejected": {
-        "non-economics practice": 80,
+        "non-economics practice": 81,
         "non-economics function": 39,
         "outside firm scope (econ)": 76,
         "not an internship or entry-level role": 22
@@ -504,7 +504,7 @@
           "Location": "2 Locations",
           "URL": "https://fticonsulting.wd108.myworkdayjobs.com/FTIConsultingCareers/job/Frankfurt-Germany/Praktikant--m-w-d---Valuation---IP_JR260651",
           "Source": "Official ATS Workday:fticonsulting/FTIConsultingCareers",
-          "PostedAt": "Posted 8 Days Ago",
+          "PostedAt": "Posted 9 Days Ago",
           "Notes": "timing not stated in title"
         },
         {
@@ -560,9 +560,9 @@
           "count": 74
         },
         {
-          "source": "workday:secretariat.wd5.myworkdayjobs.com/Secretariat_careers",
+          "source": "Workday:secretariat/Secretariat_careers",
           "origin": "seeded",
-          "ok": false,
+          "ok": true,
           "count": 0
         }
       ],
@@ -632,15 +632,32 @@
       "category": "Litigation, Antitrust & Damages",
       "boards": [
         {
-          "source": "workday:ankura.wd5.myworkdayjobs.com/Ankura",
+          "source": "Workday:ankura/Ankura",
           "origin": "seeded",
-          "ok": false,
-          "count": 0
+          "ok": true,
+          "count": 40
         }
       ],
-      "jobsSeen": 0,
-      "rejected": {},
-      "matches": []
+      "jobsSeen": 40,
+      "rejected": {
+        "outside firm scope (econ)": 23,
+        "non-economics function": 5,
+        "non-economics practice": 10,
+        "not an internship or entry-level role": 1
+      },
+      "matches": [
+        {
+          "Company": "Ankura",
+          "Category": "Litigation, Antitrust & Damages",
+          "Track": "Entry-level",
+          "Title": "University Associate, Disputes & Economics - Intellectual Property (Ann Arbor - Jan 2027)",
+          "Location": "Ann Arbor, MI",
+          "URL": "https://ankura.wd5.myworkdayjobs.com/Ankura/job/Ann-Arbor-MI/University-Associate--Disputes---Economics---Intellectual-Property--Ann-Arbor---Jan-2027-_R105201",
+          "Source": "Official ATS Workday:ankura/Ankura",
+          "PostedAt": "Posted 25 Days Ago",
+          "Notes": "timing: 2027"
+        }
+      ]
     },
     {
       "company": "AlixPartners",
@@ -690,20 +707,24 @@
       "category": "Transfer Pricing & Valuation",
       "boards": [
         {
-          "source": "workday:stout.wd5.myworkdayjobs.com/Stout-Student-Careers",
+          "source": "Workday:stout/Stout-Student-Careers",
           "origin": "seeded",
-          "ok": false,
-          "count": 0
+          "ok": true,
+          "count": 1
         },
         {
-          "source": "workday:stout.wd5.myworkdayjobs.com/Stout-Careers",
+          "source": "Workday:stout/Stout-Careers",
           "origin": "seeded",
-          "ok": false,
-          "count": 0
+          "ok": true,
+          "count": 40
         }
       ],
-      "jobsSeen": 0,
-      "rejected": {},
+      "jobsSeen": 41,
+      "rejected": {
+        "outside firm scope (econ)": 25,
+        "not an internship or entry-level role": 15,
+        "non-economics function": 1
+      },
       "matches": []
     },
     {
@@ -2104,13 +2125,13 @@
           "source": "Oracle:egpy/JoinAbt",
           "origin": "seeded",
           "ok": true,
-          "count": 20
+          "count": 19
         }
       ],
-      "jobsSeen": 20,
+      "jobsSeen": 19,
       "rejected": {
         "outside firm scope (econ)": 14,
-        "recruiting event / talent pool": 4,
+        "recruiting event / talent pool": 3,
         "non-economics function": 2
       },
       "matches": []
@@ -2845,18 +2866,18 @@
           "source": "Oracle:ebqb/CX_1001",
           "origin": "seeded",
           "ok": true,
-          "count": 44
+          "count": 46
         },
         {
           "source": "Oracle:ebqb/BDOEntryLevelCareers",
           "origin": "seeded",
           "ok": true,
-          "count": 649
+          "count": 651
         }
       ],
-      "jobsSeen": 693,
+      "jobsSeen": 697,
       "rejected": {
-        "outside firm scope (econ)": 614,
+        "outside firm scope (econ)": 618,
         "non-economics practice": 12,
         "non-economics function": 41,
         "not an internship or entry-level role": 20
@@ -3165,7 +3186,7 @@
           "Location": "London - Lime Street",
           "URL": "https://trinitylifesciences.wd108.myworkdayjobs.com/Trinity/job/London---Lime-Street/Summer-Associate---Value--Access-and-Pricing---London--Hybrid-_JR100935",
           "Source": "Official ATS Workday:trinitylifesciences/Trinity",
-          "PostedAt": "Posted 9 Days Ago",
+          "PostedAt": "Posted 10 Days Ago",
           "Notes": "timing: Summer"
         }
       ]

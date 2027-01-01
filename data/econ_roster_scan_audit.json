@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-31T20:30:01.115Z",
-  "scanStartedAt": "2026-12-31T20:28:45.115Z",
+  "generatedAt": "2027-01-01T20:48:00.810Z",
+  "scanStartedAt": "2027-01-01T20:46:41.955Z",
   "sourceRosterEntries": 232,
   "canonicalCompanies": 232,
   "counts": {
     "matching-role-found": 17,
     "confirmed-no-open-postings": 7,
-    "confirmed-openings-no-matching-role": 22,
-    "could-not-fully-verify": 186
+    "confirmed-openings-no-matching-role": 23,
+    "could-not-fully-verify": 185
   },
   "companies": [
     {
@@ -228,7 +228,7 @@
         "Ankura"
       ],
       "category": "Litigation, Antitrust & Damages",
-      "status": "could-not-fully-verify",
+      "status": "confirmed-openings-no-matching-role",
       "careerPages": [
         "https://ankura.com/job-openings"
       ],
@@ -294,7 +294,7 @@
         "https://www.stout.com/en/careers/search",
         "https://stout.wd5.myworkdayjobs.com/Stout-Careers"
       ],
-      "livePages": 3,
+      "livePages": 2,
       "attemptedPages": 3,
       "jobsSeen": 39,
       "relevantRoles": 0
@@ -311,7 +311,7 @@
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 102,
+      "jobsSeen": 19,
       "relevantRoles": 0
     },
     {
@@ -1516,7 +1516,7 @@
         "https://www.baringa.com/en/careers/experienced/",
         "https://job-boards.greenhouse.io/baringa"
       ],
-      "livePages": 2,
+      "livePages": 3,
       "attemptedPages": 3,
       "jobsSeen": 97,
       "relevantRoles": 0
@@ -2319,7 +2319,7 @@
         "https://urban.wd115.myworkdayjobs.com/Urban-Careers/",
         "https://www.urban.org/tags/job-opportunities"
       ],
-      "livePages": 2,
+      "livePages": 3,
       "attemptedPages": 3,
       "jobsSeen": 7,
       "relevantRoles": 0
@@ -2952,7 +2952,7 @@
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 649,
+      "jobsSeen": 651,
       "relevantRoles": 3
     },
     {
@@ -3148,7 +3148,7 @@
         "https://jobs.iqvia.com/en",
         "https://iqvia.wd1.myworkdayjobs.com/IQVIA/"
       ],
-      "livePages": 0,
+      "livePages": 1,
       "attemptedPages": 2,
       "jobsSeen": 0,
       "relevantRoles": 0
@@ -3270,7 +3270,7 @@
       ],
       "livePages": 1,
       "attemptedPages": 1,
-      "jobsSeen": 0,
+      "jobsSeen": 140,
       "relevantRoles": 0
     },
     {

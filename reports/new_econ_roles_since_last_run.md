@@ -1,11 +1,11 @@
 # New Econ Consulting Roles Since Last Run
 
-Previous scan: 2026-12-30T20:09:47.276Z
-Current scan: 2026-12-31T20:28:45.115Z
-Previous rows: 65
+Previous scan: 2026-12-31T20:28:45.115Z
+Current scan: 2027-01-01T20:46:41.955Z
+Previous rows: 51
 Current rows: 51
 New stable job URLs: 0
-No longer present: 1
+No longer present: 2
 
 ## New Roles By Region
 
@@ -47,4 +47,5 @@ _None._
 
 ## No Longer Present
 
-- **FTI Consulting (Economic Consulting)** - [Intern, Risk & Investigations](https://fticonsulting.wd108.myworkdayjobs.com/FTIConsultingCareers/job/Singapore-Singapore/Intern--Risk---Investigations_JR261777-1)
+- **FTI Consulting (Economic Consulting)** - [2027 Intern (Energy), Economic Regulation Advisory](https://fticonsulting.wd108.myworkdayjobs.com/FTIConsultingCareers/job/Paris-France/XMLNAME-2027-Intern--Energy---Economic-Regulation-Advisory_JR260063)
+- **Berkeley Research Group** - [Summer Economist- 2027](https://thinkbrg.wd5.myworkdayjobs.com/BRG_External_Career_Site/job/Washington-DC/Economist-Intern--2027_JR101164)

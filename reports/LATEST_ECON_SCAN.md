@@ -1,19 +1,19 @@
 # ECS Latest Econ Consulting Scan
 
-Last updated: 2026-12-31T20:28:45.115Z
+Last updated: 2027-01-01T20:46:41.955Z
 
 ## Summary
 
 - Firms searched: 232
 - Career pages checked: 235
 - Current internship roles: 51
-- Entry-level analyst roles: 19 ([list](econ_entry_level_roles.md))
+- Entry-level analyst roles: 20 ([list](econ_entry_level_roles.md))
 - New stable job URLs since previous scan: 0
-- No longer present since previous scan: 1
+- No longer present since previous scan: 2
 - Firms with matching roles: 17
 - Confirmed no open postings: 7
-- Openings but no matching role: 22
-- Could not fully verify: 186
+- Openings but no matching role: 23
+- Could not fully verify: 185
 
 ## Internships By Practice Area
 
@@ -65,7 +65,8 @@ _None._
 
 ## No Longer Present
 
-- **FTI Consulting (Economic Consulting)** - [Intern, Risk & Investigations](https://fticonsulting.wd108.myworkdayjobs.com/FTIConsultingCareers/job/Singapore-Singapore/Intern--Risk---Investigations_JR261777-1) - Singapore, Singapore
+- **FTI Consulting (Economic Consulting)** - [2027 Intern (Energy), Economic Regulation Advisory](https://fticonsulting.wd108.myworkdayjobs.com/FTIConsultingCareers/job/Paris-France/XMLNAME-2027-Intern--Energy---Economic-Regulation-Advisory_JR260063) - Paris, France
+- **Berkeley Research Group** - [Summer Economist- 2027](https://thinkbrg.wd5.myworkdayjobs.com/BRG_External_Career_Site/job/Washington-DC/Economist-Intern--2027_JR101164) - 2 Locations
 
 ## Full Reports
 

@@ -1,12 +1,13 @@
 # Entry-Level Econ Consulting Analyst Roles
 
-Scanned: 2026-12-31T20:28:45.115Z
-Roles: 19
+Scanned: 2027-01-01T20:46:41.955Z
+Roles: 20
 
 Full-time analyst / research analyst / associate roles aimed at new graduates, found on the same official boards as the internship scan.
 
-### North America (10)
+### North America (11)
 
+- **Ankura** - [University Associate, Disputes & Economics - Intellectual Property (Ann Arbor - Jan 2027)](https://ankura.wd5.myworkdayjobs.com/Ankura/job/Ann-Arbor-MI/University-Associate--Disputes---Economics---Intellectual-Property--Ann-Arbor---Jan-2027-_R105201) - Ann Arbor, MI - Confirmed official posting (Official ATS Workday:ankura/Ankura): timing: 2027
 - **BDO (Transfer Pricing)** - [Tax Associate, Transfer Pricing - Summer 2027 (Atlanta)](https://ebqb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BDOEntryLevelCareers/job/14014) - Atlanta, GA, United States - Confirmed official posting (Official ATS Oracle:ebqb/BDOEntryLevelCareers): timing: Summer 2027
 - **BDO (Transfer Pricing)** - [Tax Associate, Transfer Pricing - Summer 2027 (Cleveland)](https://ebqb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BDOEntryLevelCareers/job/13710) - Cleveland, OH, United States; Akron, OH, United States - Confirmed official posting (Official ATS Oracle:ebqb/BDOEntryLevelCareers): timing: Summer 2027
 - **Econ One** - [Analyst](https://apply.workable.com/econ-one-research/j/A1BEA22C5F/) - San Diego, California, United States - Confirmed official posting (Official ATS Workable:econ-one-research): timing not stated in title
